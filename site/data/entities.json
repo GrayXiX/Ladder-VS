@@ -9,8 +9,12 @@
           "id": "lotm-original-creator",
           "name": "Original Creator (Oldest One, Primordial Chaos)",
           "kind": "character",
-          "standing": ["2-D+", "3-A-Low"],
-          "force": ["Universe level: creator and destroyer of its universe"],
+          "standing": ["8-B"],
+          "force": [
+            "The named absolute: 'No existence can surpass this level, and this level can only have one being' (Cite Book|2|1090)",
+            "Creator and destroyer of its universe; the Exception to all rules, able to make the impossible happen (Cite Book|1|1261, 2|1089)",
+            "Tears apart Sefirot and Uniquenesses that normally cannot be divided, copied or destroyed, and unmakes even the Indestructible (Cite Book|2|1089, 2|1161)"
+          ],
           "speed": ["Omnipresent by imprint within its Setting"],
           "durability": ["Indestructible spiritual imprint; cannot be surpassed within its Setting"],
           "range": ["One Setting: the whole universe, its Reality, Spirit World and Astral World"],
@@ -37,8 +41,59 @@
           ],
           "weakness": "Asleep and split; its will weakens, and the convergence instinct can move it. Its actions are unpredictable even to itself.",
           "depth": "Above the Sequence; holds all Pillars and Great Old Ones under it",
-          "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator'. The wiki gives no tier. The standing is our reading, not the wiki's.",
+          "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator' and its numbered novel citations. The wiki gives no tier. Revised from the first-pass 2-D+ / 3-A-Low reading to 8-B: the cosmology names an absolute whose level no existence can surpass (Cite Book|2|1090, 2|1089), so §5 of 00-ladder-draft.md places both the being and its cosmology at 8-B, with 2-C-High as the Setting's structural spine. Our Ladder reading, not a wiki tier. Full write-up: research/scaling/04-lotm-cosmology.md.",
           "image": "assets/img/original-creator.webp"
+        },
+        {
+          "id": "lotm-universe",
+          "name": "Lord of Mysteries Universe",
+          "kind": "cosmology",
+          "standing": ["8-B", "2-C-High"],
+          "force": [
+            "One universe founded from Primordial Chaos by the Original Creator, who fused himself into it and made up all of existence (Cite Book|1|18, 1|1261, 1|1262)",
+            "The Original Creator is its maker and destroyer and can make the impossible happen (Cite Book|2|1089)",
+            "Great Old Ones directly represent aspects of the universe; Reality-oriented symbolisms have an immediate effect of a star system or a black hole's radiation zone, spreading wider over time (Cite Book|1|1370, 2|1165)"
+          ],
+          "speed": [
+            "The Spirit World does not distinguish directions and past, present and future can intersect there, so travel and information retrieval need not follow ordinary spatial order (Cite Book|1|387)"
+          ],
+          "durability": [
+            "Reality is the foundation of the universe and would eternally exist unless everything ended; its Pillar possesses Indestructibility (Cite Book|2|1164)",
+            "Sefirot and Uniquenesses cannot be divided, copied or destroyed except by encountering the Original Creator (Cite Book|2|1089)",
+            "Pillars' wills cannot be shattered even by another Pillar"
+          ],
+          "range": [
+            "One boundless universe: the Physical World with at least eleven dimensions of space plus the Cosmos beyond, home to many civilizations and Outer Deities (Cite Book|2|1168, 1|1370, 2|1162)",
+            "The Spirit World completely overlaps Reality and converges all information (Cite Book|1|387)",
+            "The Astral World contains all authorities and symbolism in the universe (Cite Book|1|1376)",
+            "Attached realms such as the Underworld attach to one of the three levels rather than being separate worlds (Cite Book|2|30)"
+          ],
+          "stamina": [
+            "Sustained by the three Pillars and the fading will of the Original Creator in the Astral Barrier; the barrier deteriorates and the Fourth Pillar ends the cosmic cycle (Cite Book|2|1090, 2|1106, 1|1271, 2|1091)"
+          ],
+          "intelligence": [
+            "Spirit World as convergence of all information, source of divination and prophecy (Cite Book|1|387, 1|1270)",
+            "Astral World as the seat of abstract symbolism and authorities (Cite Book|1|1376)",
+            "Nine Sefirot, sixteen Uniquenesses and 22 Pathways as structured sources of authority; the Original Creator as the amalgamation of all concepts and symbols, mad and lucid at once (Cite Book|2|1088, 2|1089)"
+          ],
+          "hax": [
+            "Conceptual Manipulation / Symbolism Manipulation: Astral concepts sustain ideas even when their Reality reflections vanish (Cite Book|1|1376)",
+            "Information Manipulation: Spirit World as convergence of all information, with past, present and future intersecting (Cite Book|1|387)",
+            "Spatial / Dimensional Manipulation: at least eleven spatial dimensions; Spirit World travel ignoring ordinary direction; Astral space as only concept and symbolism of space (Cite Book|2|1168, 1|387)",
+            "Time Manipulation / Fate Manipulation: River of Fate woven from symbols, its essence infinite disorder; even Pillars can only mitigate it (Cite Book|1|1374, 2|1171, 1|1241)",
+            "Law Manipulation / Reality Warping / Resistance Negation: the Original Creator as Exception to all rules, tearing apart Sefirot and unmaking the Indestructible (Cite Book|2|1089, 2|1161)",
+            "Madness Manipulation (Type 3) / Corruption: Disorder and Madness as bottom-layer rules of the world (Cite Book|1|1193, 2|1118)",
+            "Immortality (Types 4, 8) / Resurrection / Fusionism: indestructible spiritual imprint in every Sefirah, Uniqueness and Beyonder Characteristic, driven by the Convergence instinct (Cite Book|1|1261, 1|1271, 2|1090)",
+            "Omnipresence (immanent): the Oldest One alive in everyone's bodies (Cite Book|1|1308)"
+          ],
+          "resist": [
+            "Reality resists and dissipates Mysticism",
+            "Indestructibility of Reality's Pillar, and indivisibility/indestructibility of Sefirot and Uniquenesses, against all but the Original Creator, the Fourth Pillar and an overextended Chaos Primogenitor (Cite Book|2|1161, 2|1089)"
+          ],
+          "weakness": "Disorder and Madness are bottom-layer rules that even Pillars can only mitigate; Fate remains unmastered even by its own Goddess (Cite Book|2|1171); the Law of Convergence pulls high-ranked fragments back toward the Original Creator (Cite Book|1|1272, 1|1369); the Astral Barrier formed from a fading will is deteriorating (Cite Book|2|1090). The named absolute is asleep and split.",
+          "depth": "One Setting of three overlapping fundamental planes plus attached realms; nine Sefirot, sixteen Uniquenesses, 22 Pathways, three Pillars and a hidden Fourth Pillar; one immanent named absolute (8-B). Structural spine 2-C-High; no Tier 3/4/5/6/7 claimed.",
+          "notes": "Scaled from the Lord of Mysteries Fandom wiki pages 'Physical World', 'Spirit World', 'Astral World', 'Pillars', 'Pre-Epoch', 'Cosmos', 'River of Fate', 'Sefirot', 'Above the Sequence', 'Original Creator' and 'Fourth Pillar', with their numbered novel citations. 8-B is our Ladder reading of the named absolute per 00-ladder-draft.md §5 ('A cosmology with an absolute is 8-B'); 2-C-High is the three-aspect structural spine (spatiotemporal structure, information, concept and symbol). Not a wiki tier. Full write-up: research/scaling/04-lotm-cosmology.md.",
+          "image": "assets/img/lotm-universe.webp"
         },
         {
           "id": "tensura-rimuru-tempest",
