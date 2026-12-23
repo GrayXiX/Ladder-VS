@@ -14,28 +14,31 @@
   let VSBW = [];
   let TYPES = {};
   let TERMS = [];
+  let ENTITIES = [];
 
   const PROFILE_KEY = "ladder.profiles.v1";
   const FIELDS = ["standing", "force", "speed", "durability", "range", "stamina", "intelligence", "hax", "resist"];
   const SPEEDS = ["Below Human", "Human", "Peak Human", "Superhuman", "Supersonic", "Hypersonic", "Relativistic", "FTL", "Immeasurable", "Infinite", "Transfinite"];
   const RANGES = ["Personal", "Local", "Planetary", "Stellar", "Galactic", "Universal", "Multiversal", "Frame", "Totality", "Unreachable"];
-  const INTELLIGENCES = ["Low", "Average", "Above Average", "Gifted", "Genius", "Supergenius", "Nigh-Omniscient", "Omniscient"];
+  const INTELLIGENCES = ["Low", "Average", "Above Average", "Gifted", "Genius", "Supergenius", "Nigh-Omniscent", "Omniscient"];
 
   const draft = {};
   const chipUI = {};
-  let SHARED = [];
+  let profileSearch = "";
+  let profileKindFilter = "all";
 
   /* ---------- data ---------- */
 
   async function boot() {
     try {
-      const [tiers, hax, psw, vsbw, types, terms] = await Promise.all([
+      const [tiers, hax, psw, vsbw, types, terms, entities] = await Promise.all([
         fetch("data/tiers.json").then((r) => r.json()),
         fetch("data/hax.json").then((r) => r.json()),
         fetch("data/psw.json").then((r) => r.json()),
         fetch("data/vsbw.json").then((r) => r.json()),
         fetch("data/hax-types.json").then((r) => r.json()),
         fetch("data/terms.json").then((r) => r.json()),
+        fetch("data/entities.json").then((r) => r.json()).catch(() => ({ groups: [] })),
       ]);
       TIERS = tiers.tiers;
       HAX = hax.groups;
@@ -43,6 +46,7 @@
       VSBW = vsbw.groups;
       TYPES = types.types || {};
       TERMS = terms.groups || [];
+      ENTITIES = (entities.groups || []).flatMap((g) => g.items);
     } catch (err) {
       $("main").innerHTML =
         '<p class="err">The data could not be loaded. Open the site over HTTP: run <code>python3 -m http.server 8000 --bind 127.0.0.1</code> in the <code>site</code> folder and open <code>http://127.0.0.1:8000</code>.</p>';
@@ -53,9 +57,9 @@
     renderTerms();
     renderHax("");
     renderDatalists();
+    renderEntities();
     initChipFields();
     renderProfiles();
-    loadShared();
     wire();
     route();
   }
@@ -111,6 +115,8 @@
         </tbody>
       </table>`;
   }
+
+  /* ---------- terms ---------- */
 
   function renderTerms() {
     $("#terms").innerHTML = TERMS.map(
@@ -195,7 +201,73 @@
     fillDatalist("hax-names", names);
   }
 
-  /* ---------- chip fields ---------- */
+  /* ---------- entities (cards + home) ---------- */
+
+  function renderEntities() {
+    const cards = document.getElementById("profile-cards");
+    if (!cards) return;
+
+    const q = profileSearch.trim().toLowerCase();
+    const list = ENTITIES.filter((e) => {
+      const match = !q || (e.name + " " + (e.standing || "") + " " + (e.force || "")).toLowerCase().includes(q);
+      if (!match) return false;
+      if (profileKindFilter === "all") return true;
+      return e.kind === profileKindFilter;
+    });
+
+    cards.innerHTML = list.length
+      ? list.map((e) => entityCardHTML(e)).join("")
+      : '<p class="muted">No profile matches your search.</p>';
+  }
+
+  function entityCardHTML(e) {
+    const kind = e.kind === "cosmology" ? "cosmology" : "character";
+    const image = e.image || "assets/img/placeholder.svg";
+    const alt = esc(e.name) + " profile image";
+    return `
+      <article class="entity-card" data-id="${esc(e.id)}" role="button" tabindex="0" aria-label="Open ${esc(e.name)}">
+        <div class="entity-image-wrap">
+          <img class="entity-image" src="${esc(image)}" alt="${alt}">
+          <span class="entity-image-fallback">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><path d="M5 21v-4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4"/></svg>
+            <span>${kind}</span>
+          </span>
+        </div>
+        <div class="entity-footer">
+          <h3>${esc(e.name)}</h3>
+          <div class="standing">${esc(e.standing || "unplaced")}</div>
+          <div class="kind">${esc(kind === "cosmology" ? "Cosmology" : "Character")}</div>
+        </div>
+      </article>`;
+  }
+
+  function initChipFields() {
+    document.querySelectorAll(".chipfield").forEach((cf) => {
+      const field = cf.dataset.field;
+      draft[field] = [];
+      chipUI[field] = { chips: cf.querySelector(".chips"), input: cf.querySelector(".chip-input") };
+      chipUI[field].chips.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("button[data-i]");
+        if (!btn) return;
+        draft[field].splice(Number(btn.dataset.i), 1);
+        paintChips(field);
+      });
+      chipUI[field].input.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter" || ev.key === ",") {
+          ev.preventDefault();
+          addChip(field, ev.target.value);
+          ev.target.value = "";
+        }
+      });
+    });
+  }
+
+  function addChip(field, value) {
+    const v = String(value || "").trim().replace(/,$/, "").trim();
+    if (!v || !draft[field] || draft[field].includes(v)) return;
+    draft[field].push(v);
+    paintChips(field);
+  }
 
   function paintChips(field) {
     const ui = chipUI[field];
@@ -208,34 +280,6 @@
       .join("");
   }
 
-  function addChip(field, value) {
-    const v = String(value || "").trim().replace(/,$/, "").trim();
-    if (!v || !draft[field] || draft[field].includes(v)) return;
-    draft[field].push(v);
-    paintChips(field);
-  }
-
-  function initChipFields() {
-    document.querySelectorAll(".chipfield").forEach((cf) => {
-      const field = cf.dataset.field;
-      draft[field] = [];
-      chipUI[field] = { chips: cf.querySelector(".chips"), input: cf.querySelector(".chip-input") };
-      chipUI[field].chips.addEventListener("click", (e) => {
-        const btn = e.target.closest("button[data-i]");
-        if (!btn) return;
-        draft[field].splice(Number(btn.dataset.i), 1);
-        paintChips(field);
-      });
-      chipUI[field].input.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === ",") {
-          e.preventDefault();
-          addChip(field, e.target.value);
-          e.target.value = "";
-        }
-      });
-    });
-  }
-
   function clearChipFields() {
     FIELDS.forEach((f) => {
       draft[f] = [];
@@ -243,7 +287,7 @@
     });
   }
 
-  /* ---------- profiles ---------- */
+  /* ---------- profiles (local) ---------- */
 
   function getProfiles() {
     try {
@@ -259,16 +303,24 @@
     renderProfiles();
   }
 
-  const chipList = (v) => {
+  function chipList(v) {
     const arr = Array.isArray(v) ? v : String(v || "").split(",");
     return arr
       .map((s) => String(s).trim())
       .filter(Boolean)
       .map((s) => `<span class="chip">${esc(s)}</span>`)
       .join(" ");
-  };
+  }
 
-  function profileCard(p, shared) {
+  function renderProfiles() {
+    const box = $("#profiles");
+    const list = getProfiles();
+    box.innerHTML = list.length
+      ? list.map((p) => profileCardHTML(p, false)).join("")
+      : '<p class="muted">No profile yet. Add one above.</p>';
+  }
+
+  function profileCardHTML(p, shared) {
     const rows = [
       ["Standing", p.standing],
       ["Force", p.force],
@@ -284,6 +336,7 @@
       <article class="profile${shared ? " shared" : ""}">
         ${shared ? '<span class="tag">shared</span>' : `<button class="del" data-id="${esc(p.id)}" title="Delete">delete</button>`}
         <h3>${esc(p.name)}</h3>
+        <div class="standing">${esc(p.standing || "unplaced")}</div>
         <dl>
           ${rows.map(([k, v]) => `<dt>${k}</dt><dd>${chipList(v)}</dd>`).join("")}
           ${p.weakness ? `<dt>Weakness</dt><dd>${esc(p.weakness)}</dd>` : ""}
@@ -293,30 +346,117 @@
       </article>`;
   }
 
-  function renderProfiles() {
-    const list = getProfiles();
-    const box = $("#profiles");
-    box.innerHTML = list.length
-      ? list.map((p) => profileCard(p, false)).join("")
-      : '<p class="muted">No profile yet. Add one above.</p>';
-    const sharedBox = $("#shared-profiles");
-    if (sharedBox) {
-      sharedBox.innerHTML = SHARED.length
-        ? SHARED.map((p) => profileCard(p, true)).join("")
-        : '<p class="muted">No shared profile yet.</p>';
+  /* ---------- modal ---------- */
+
+  function openProfile(e) {
+    const id = e.currentTarget ? e.currentTarget.dataset.id : e;
+    const entity = ENTITIES.find((x) => x.id === id);
+    if (!entity) {
+      const p = getProfiles().find((x) => x.id === id);
+      if (!p) return;
+      fillModalProfile(p);
+      return;
     }
+    fillModalEntity(entity);
   }
 
-  async function loadShared() {
-    try {
-      const r = await fetch("profiles/shared.json");
-      if (!r.ok) return;
-      const list = await r.json();
-      SHARED = Array.isArray(list) ? list : [];
-      renderProfiles();
-    } catch {
-      /* no shared profiles served */
+  function fillModalEntity(e) {
+    const kind = e.kind === "cosmology" ? "cosmology" : "character";
+    $("#modal-name").textContent = e.name;
+    $("#modal-kind").textContent = esc(kind === "cosmology" ? "Cosmology" : "Character");
+    $("#modal-standing").innerHTML = e.standing ? `<span class="chip">${esc(e.standing)}</span>` : "";
+    const img = $("#modal-image");
+    img.src = e.image || "assets/img/placeholder.svg";
+    img.classList.remove("ready");
+    img.onload = () => img.classList.add("ready");
+    img.onerror = () => img.classList.remove("ready");
+
+    const rows = [
+      ["Force", e.force],
+      ["Speed", e.speed],
+      ["Durability", e.durability],
+      ["Range", e.range],
+      ["Stamina", e.stamina],
+      ["Intelligence", e.intelligence],
+      ["Hax", e.hax],
+      ["Resists", e.resist],
+      ["Weakness", e.weakness],
+      ["Depth / Type", e.depth],
+      ["Notes", e.notes],
+    ].filter(([, v]) => v);
+
+    $("#modal-dl").innerHTML = rows
+      .map(
+        ([k, v]) => `<dt>${esc(k)}</dt><dd>${chipList(v)}</dd>`
+      )
+      .join("");
+
+    $("#profile-modal").hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function fillModalProfile(p) {
+    $("#modal-name").textContent = p.name;
+    $("#modal-kind").textContent = "";
+    $("#modal-standing").innerHTML = p.standing ? `<span class="chip">${esc(p.standing)}</span>` : "";
+    const img = $("#modal-image");
+    img.src = p.image || "assets/img/placeholder.svg";
+    img.classList.remove("ready");
+    img.onload = () => img.classList.add("ready");
+    img.onerror = () => img.classList.remove("ready");
+
+    const rows = [
+      ["Force", p.force],
+      ["Speed", p.speed],
+      ["Durability", p.durability],
+      ["Range", p.range],
+      ["Stamina", p.stamina],
+      ["Intelligence", p.intelligence],
+      ["Hax", p.hax],
+      ["Resists", p.resist],
+      ["Weakness", p.weakness],
+      ["Depth / Type", p.depth],
+      ["Notes", p.notes],
+    ].filter(([, v]) => (Array.isArray(v) ? v.length : v));
+
+    $("#modal-dl").innerHTML = rows
+      .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${chipList(v)}</dd>`)
+      .join("");
+
+    $("#profile-modal").hidden = false;
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal() {
+    $("#profile-modal").hidden = true;
+    document.body.style.overflow = "";
+    $("#modal-image").src = "";
+  }
+
+  /* ---------- profile form ---------- */
+
+  function renderStandingOptions() {
+    const sel = $("#p-standing");
+    let html = '<option value="">- none -</option>';
+    for (const t of TIERS) {
+      for (const b of t.brackets) {
+        html += `<option value="${esc(b.id)}">${esc(b.id)} - ${esc(b.name)}</option>`;
+        if (b.low) html += `<option value="${esc(b.id)}-Low">${esc(b.id)}-Low - ${esc(b.name)}</option>`;
+        if (b.high) html += `<option value="${esc(b.id)}-High">${esc(b.id)}-High - ${esc(b.name)}</option>`;
+        if (b.plus) html += `<option value="${esc(b.id)}+">${esc(b.id)}+ - ${esc(b.name)}</option>`;
+      }
     }
+    sel.innerHTML = html;
+  }
+
+  function renderDatalists() {
+    fillDatalist("standing-names", standingLabels());
+    fillDatalist("speed-names", SPEEDS);
+    fillDatalist("range-names", RANGES);
+    fillDatalist("intelligence-names", INTELLIGENCES);
+    const names = [];
+    HAX.forEach((g) => g.items.forEach((it) => names.push(it.name)));
+    fillDatalist("hax-names", names);
   }
 
   /* ---------- wiring ---------- */
@@ -324,11 +464,48 @@
   function wire() {
     $("#hax-search").addEventListener("input", (e) => renderHax(e.target.value));
 
+    $("#profile-search").addEventListener("input", (e) => {
+      profileSearch = e.target.value;
+      renderEntities();
+    });
+    $("#profile-clear").addEventListener("click", () => {
+      $("#profile-search").value = "";
+      profileSearch = "";
+      renderEntities();
+    });
+
+    $("#profile-filter").addEventListener("change", (e) => {
+      profileKindFilter = e.target.value;
+      renderEntities();
+    });
+
+    document.getElementById("profile-cards").addEventListener("click", (ev) => {
+      const card = ev.target.closest(".entity-card");
+      if (card) openProfile(card.dataset.id);
+    });
+    document.getElementById("profile-cards").addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault();
+        const card = ev.target.closest(".entity-card");
+        if (card) openProfile(card.dataset.id);
+      }
+    });
+
+    $("#profile-modal .modal-close").addEventListener("click", closeModal);
+    $("#profile-modal").addEventListener("click", (ev) => {
+      if (ev.target === $("#profile-modal")) closeModal();
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && !$("#profile-modal").hidden) closeModal();
+    });
+
     $("#profile-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const data = {
         id: Date.now() + "-" + Math.random().toString(36).slice(2, 7),
         name: $("#p-name").value.trim(),
+        kind: $("#p-kind").value,
+        image: $("#p-image").value.trim(),
         weakness: $("#p-weakness").value.trim(),
         depth: $("#p-depth").value.trim(),
         notes: $("#p-notes").value.trim(),
@@ -388,15 +565,16 @@
   /* ---------- routing ---------- */
 
   function route() {
-    const name = (location.hash || "#ladder").slice(1);
-    const known = ["ladder", "terms", "hax", "profiles", "about"];
-    const view = known.includes(name) ? name : "ladder";
+    const name = (location.hash || "#home").slice(1);
+    const known = ["home", "ladder", "terms", "hax", "profiles", "about"];
+    const view = known.includes(name) ? name : "home";
     document.querySelectorAll(".view").forEach((el) => {
       el.hidden = el.id !== "view-" + view;
     });
     document.querySelectorAll("#nav a").forEach((a) => {
       a.classList.toggle("active", a.dataset.view === view);
     });
+    if (view === "profiles") renderEntities();
     window.scrollTo(0, 0);
   }
 

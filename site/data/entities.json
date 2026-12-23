@@ -1,0 +1,46 @@
+{
+  "title": "Shared profiles",
+  "note": "Shared entity profiles shown as cards on the Profiles page. Local profiles (added in the browser) appear alongside them.",
+  "groups": [
+    {
+      "group": "Shared profiles",
+      "items": [
+        {
+          "id": "lotm-original-creator",
+          "name": "Original Creator (Oldest One, Primordial Chaos)",
+          "kind": "character",
+          "standing": ["2-D+", "3-A-Low"],
+          "force": ["Universe level: creator and destroyer of its universe"],
+          "speed": ["Omnipresent by imprint within its Setting"],
+          "durability": ["Indestructible spiritual imprint; cannot be surpassed within its Setting"],
+          "range": ["One Setting: the whole universe, its Reality, Spirit World and Astral World"],
+          "stamina": ["Eternal while in slumber; its will can weaken, its spirit does not"],
+          "intelligence": ["All concepts and symbols: nigh-omniscient within its Setting, and mad"],
+          "hax": [
+            "All Authorities and all Pathways",
+            "All Sefirot",
+            "Reality Warping",
+            "Conceptual Manipulation",
+            "Law Manipulation",
+            "Fate Manipulation",
+            "Madness Manipulation (Type 3)",
+            "Fusionism",
+            "Resurrection",
+            "Immortality (Types 4, 8)",
+            "Omnipresence",
+            "Resistance Negation",
+            "Power Bestowal"
+          ],
+          "resist": [
+            "All rules within its Setting: it is the exception to them",
+            "Division, copying and destruction of what it holds"
+          ],
+          "weakness": "Asleep and split; its will weakens, and the convergence instinct can move it. Its actions are unpredictable even to itself.",
+          "depth": "Above the Sequence; holds all Pillars and Great Old Ones under it",
+          "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator'. The wiki gives no tier. The standing is our reading, not the wiki's.",
+          "image": "assets/img/original-creator.png"
+        }
+      ]
+    }
+  ]
+}

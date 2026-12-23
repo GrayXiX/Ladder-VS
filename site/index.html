@@ -15,12 +15,16 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <h1>The Ladder</h1>
+      <div class="brand" onclick="app.show('home')">
+        <span class="mark">▱</span>
+        <span class="name">The Ladder</span>
+      </div>
       <p class="sub">A general standing scale for cosmologies and the beings in them.</p>
       <nav id="nav" aria-label="Views">
+        <a href="#home" data-view="home">Home</a>
         <a href="#ladder" data-view="ladder">Ladder</a>
-        <a href="#terms" data-view="terms">Terms</a>
         <a href="#hax" data-view="hax">Hax</a>
+        <a href="#terms" data-view="terms">Terms</a>
         <a href="#profiles" data-view="profiles">Profiles</a>
         <a href="#about" data-view="about">About</a>
       </nav>
@@ -28,6 +32,36 @@
   </header>
 
   <main class="wrap">
+    <section id="view-home" class="view" aria-label="Home">
+      <div class="hero">
+        <h1 class="hero-title">The Ladder</h1>
+        <p class="hero-line">A general standing scale for cosmologies and the beings in them.</p>
+      </div>
+
+      <div class="home-grid">
+        <div class="home-card">
+          <h2>Ladder</h2>
+          <p class="muted">Eight tiers of standing, each with brackets and grades.</p>
+          <button class="chip primary" onclick="app.show('ladder')">Open the Ladder</button>
+        </div>
+        <div class="home-card">
+          <h2>Hax</h2>
+          <p class="muted">Abilities that bypass statistics. 265 entries.</p>
+          <button class="chip primary" onclick="app.show('hax')">Open the Hax index</button>
+        </div>
+        <div class="home-card">
+          <h2>Terms</h2>
+          <p class="muted">What each word means, not the scaling shorthand.</p>
+          <button class="chip primary" onclick="app.show('terms')">Open Terms</button>
+        </div>
+        <div class="home-card">
+          <h2>Profiles</h2>
+          <p class="muted">Beings and cosmologies with standing, force and hax.</p>
+          <button class="chip primary" onclick="app.show('profiles')">Open Profiles</button>
+        </div>
+      </div>
+    </section>
+
     <section id="view-ladder" class="view" aria-label="The ladder">
       <p class="lead">Each tier is one more framework taken as a whole. A grade is a position in a spread, never a rank of a being.</p>
 
@@ -40,7 +74,7 @@
           <li><b>High</b> is the most of the bracket.</li>
           <li><b>+</b> is the limit of the bracket: the point at which a thing has all the bracket can give and begins to be read as the next.</li>
         </ul>
-        <p><b>+ is not "stronger than High" as a rank.</b> It is the last position inside the bracket. And no addition of lower things reaches a higher tier: the jump between tiers is a new framework, not more of the old one. This is why a profile can say "4-A, High" and another "5-A, Low" without the first being "almost" the second.</p>
+        <p><b>+ is not "stronger than High" as a rank.</b> It is the last position inside the bracket. And no addition of lower things reaches a higher tier: the jump between tiers is a new framework, not more of the old one.</p>
       </div>
 
       <div id="ladder"></div>
@@ -69,11 +103,43 @@
     <section id="view-profiles" class="view" aria-label="Profiles" hidden>
       <p class="lead">A profile records standing, force and hax separately. Every field except the name can hold several values: a character can have more than one standing, speed or hax. Profiles are kept in this browser and can be exported as JSON.</p>
 
+      <div class="entity-grid">
+        <div class="search-box" style="grid-column: 1 / -1;">
+          <span class="search-icon">🔍</span>
+          <input id="profile-search" class="search" type="search" placeholder="Search profiles and cosmologies by name, standing, force..." autocomplete="off">
+          <button id="profile-clear" class="ghost" style="padding:.4rem .7rem; font-size:.9rem;">Clear</button>
+        </div>
+
+        <div class="filters" style="grid-column: 1 / -1;">
+          <label style="font-size:.9rem; color:var(--muted);">Filter</label>
+          <select id="profile-filter" style="padding:.4rem .6rem; border-radius:8px; border:1px solid var(--line); background:#0f131b; color:var(--text); font:inherit;">
+            <option value="all">All profiles</option>
+            <option value="character">Characters</option>
+            <option value="cosmology">Cosmologies</option>
+          </select>
+        </div>
+
+        <div id="profile-cards" class="card-grid"></div>
+
+        <div class="muted" style="grid-column: 1 / -1; margin-top:.6rem;">
+          Profiles are kept in your browser (<code>localStorage</code>) and can be exported as JSON. Shared profiles live in <code>profiles/shared.json</code>.
+        </div>
+      </div>
+
       <form id="profile-form" class="card form">
         <h2>Add a profile</h2>
         <div class="grid">
           <label>Name
             <input id="p-name" name="name" required placeholder="Name">
+          </label>
+          <label>Type
+            <select id="p-kind" name="kind">
+              <option value="character">Character</option>
+              <option value="cosmology">Cosmology</option>
+            </select>
+          </label>
+          <label>Image file name (e.g. oc.png)
+            <input id="p-image" name="image" placeholder="assets/img/oc.png">
           </label>
           <label>Weakness
             <input id="p-weakness" name="weakness" placeholder="where it fails">
@@ -115,12 +181,6 @@
       <datalist id="speed-names"></datalist>
       <datalist id="range-names"></datalist>
       <datalist id="intelligence-names"></datalist>
-
-      <div id="profiles" class="profiles"></div>
-
-      <h2 class="section-title">Shared profiles</h2>
-      <p class="muted">Read-only entries loaded from <code>profiles/shared.json</code>. Add your own by editing that file in the repo.</p>
-      <div id="shared-profiles" class="profiles"></div>
     </section>
 
     <section id="view-about" class="view" aria-label="About" hidden>
@@ -176,6 +236,38 @@
     <span>The Ladder · working draft</span>
     <span>One vocabulary, two columns.</span>
   </footer>
+
+  <div id="profile-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="modal-close" aria-label="Close profile">×</button>
+    <div class="modal-inner">
+      <div class="modal-card">
+        <div class="modal-header">
+          <div class="modal-image-wrap">
+            <img id="modal-image" class="modal-image" alt="Profile image">
+            <span class="modal-badge" id="modal-badge"></span>
+          </div>
+          <div class="modal-text">
+            <h2 id="modal-name"></h2>
+            <div class="modal-standing" id="modal-standing"></div>
+            <p class="modal-kind" id="modal-kind"></p>
+          </div>
+        </div>
+        <dl class="modal-dl">
+          <dt>Force</dt><dd id="modal-force"></dd>
+          <dt>Speed</dt><dd id="modal-speed"></dd>
+          <dt>Durability</dt><dd id="modal-durability"></dd>
+          <dt>Range</dt><dd id="modal-range"></dd>
+          <dt>Stamina</dt><dd id="modal-stamina"></dd>
+          <dt>Intelligence</dt><dd id="modal-intelligence"></dd>
+          <dt>Hax</dt><dd id="modal-hax"></dd>
+          <dt>Resists</dt><dd id="modal-resist"></dd>
+          <dt>Weakness</dt><dd id="modal-weakness"></dd>
+          <dt>Depth / Type</dt><dd id="modal-depth"></dd>
+          <dt>Notes</dt><dd id="modal-notes"></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
 
   <script src="assets/app.js"></script>
 </body>
