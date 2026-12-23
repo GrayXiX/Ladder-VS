@@ -15,10 +15,10 @@
 <body>
   <header class="top">
     <div class="wrap">
-      <div class="brand" onclick="app.show('home')">
+      <a class="brand" href="#home">
         <span class="mark">▱</span>
         <span class="name">The Ladder</span>
-      </div>
+      </a>
       <p class="sub">A general standing scale for cosmologies and the beings in them.</p>
       <nav id="nav" aria-label="Views">
         <a href="#home" data-view="home">Home</a>
@@ -42,22 +42,22 @@
         <div class="home-card">
           <h2>Ladder</h2>
           <p class="muted">Eight tiers of standing, each with brackets and grades.</p>
-          <button class="chip primary" onclick="app.show('ladder')">Open the Ladder</button>
+          <a class="chip primary" href="#ladder">Open the Ladder</a>
         </div>
         <div class="home-card">
           <h2>Hax</h2>
           <p class="muted">Abilities that bypass statistics. 265 entries.</p>
-          <button class="chip primary" onclick="app.show('hax')">Open the Hax index</button>
+          <a class="chip primary" href="#hax">Open the Hax index</a>
         </div>
         <div class="home-card">
           <h2>Terms</h2>
           <p class="muted">What each word means, not the scaling shorthand.</p>
-          <button class="chip primary" onclick="app.show('terms')">Open Terms</button>
+          <a class="chip primary" href="#terms">Open Terms</a>
         </div>
         <div class="home-card">
           <h2>Profiles</h2>
           <p class="muted">Beings and cosmologies with standing, force and hax.</p>
-          <button class="chip primary" onclick="app.show('profiles')">Open Profiles</button>
+          <a class="chip primary" href="#profiles">Open Profiles</a>
         </div>
       </div>
     </section>
@@ -122,9 +122,12 @@
         <div id="profile-cards" class="card-grid"></div>
 
         <div class="muted" style="grid-column: 1 / -1; margin-top:.6rem;">
-          Profiles are kept in your browser (<code>localStorage</code>) and can be exported as JSON. Shared profiles live in <code>profiles/shared.json</code>.
+          Shared profiles live in <code>data/entities.json</code>. Profiles you add here are kept in your browser (<code>localStorage</code>) and can be exported as JSON.
         </div>
       </div>
+
+      <h2>Your profiles</h2>
+      <div id="profiles" class="profiles"></div>
 
       <form id="profile-form" class="card form">
         <h2>Add a profile</h2>
@@ -237,7 +240,7 @@
     <span>One vocabulary, two columns.</span>
   </footer>
 
-  <div id="profile-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div id="profile-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" hidden>
     <button class="modal-close" aria-label="Close profile">×</button>
     <div class="modal-inner">
       <div class="modal-card">
@@ -252,7 +255,7 @@
             <p class="modal-kind" id="modal-kind"></p>
           </div>
         </div>
-        <dl class="modal-dl">
+        <dl id="modal-dl" class="modal-dl">
           <dt>Force</dt><dd id="modal-force"></dd>
           <dt>Speed</dt><dd id="modal-speed"></dd>
           <dt>Durability</dt><dd id="modal-durability"></dd>

@@ -191,16 +191,6 @@
     return out;
   }
 
-  function renderDatalists() {
-    fillDatalist("standing-names", standingLabels());
-    fillDatalist("speed-names", SPEEDS);
-    fillDatalist("range-names", RANGES);
-    fillDatalist("intelligence-names", INTELLIGENCES);
-    const names = [];
-    HAX.forEach((g) => g.items.forEach((it) => names.push(it.name)));
-    fillDatalist("hax-names", names);
-  }
-
   /* ---------- entities (cards + home) ---------- */
 
   function renderEntities() {
@@ -218,6 +208,11 @@
     cards.innerHTML = list.length
       ? list.map((e) => entityCardHTML(e)).join("")
       : '<p class="muted">No profile matches your search.</p>';
+    cards.querySelectorAll(".entity-image").forEach((img) => {
+      img.addEventListener("load", () => img.classList.add("ready"));
+      img.addEventListener("error", () => img.classList.remove("ready"));
+      if (img.complete && img.naturalWidth) img.classList.add("ready");
+    });
   }
 
   function entityCardHTML(e) {
@@ -314,6 +309,7 @@
 
   function renderProfiles() {
     const box = $("#profiles");
+    if (!box) return;
     const list = getProfiles();
     box.innerHTML = list.length
       ? list.map((p) => profileCardHTML(p, false)).join("")
@@ -360,94 +356,61 @@
     fillModalEntity(entity);
   }
 
-  function fillModalEntity(e) {
-    const kind = e.kind === "cosmology" ? "cosmology" : "character";
-    $("#modal-name").textContent = e.name;
-    $("#modal-kind").textContent = esc(kind === "cosmology" ? "Cosmology" : "Character");
-    $("#modal-standing").innerHTML = e.standing ? `<span class="chip">${esc(e.standing)}</span>` : "";
+  function fillModal(data, kindLabel) {
+    $("#modal-name").textContent = data.name;
+    $("#modal-kind").textContent = kindLabel || "";
+    $("#modal-badge").textContent = kindLabel || "";
+    const standing = data.standing;
+    $("#modal-standing").innerHTML = standing
+      ? chipList(standing)
+      : "";
     const img = $("#modal-image");
-    img.src = e.image || "assets/img/placeholder.svg";
+    img.src = data.image || "assets/img/placeholder.svg";
     img.classList.remove("ready");
     img.onload = () => img.classList.add("ready");
     img.onerror = () => img.classList.remove("ready");
 
     const rows = [
-      ["Force", e.force],
-      ["Speed", e.speed],
-      ["Durability", e.durability],
-      ["Range", e.range],
-      ["Stamina", e.stamina],
-      ["Intelligence", e.intelligence],
-      ["Hax", e.hax],
-      ["Resists", e.resist],
-      ["Weakness", e.weakness],
-      ["Depth / Type", e.depth],
-      ["Notes", e.notes],
-    ].filter(([, v]) => v);
-
-    $("#modal-dl").innerHTML = rows
-      .map(
-        ([k, v]) => `<dt>${esc(k)}</dt><dd>${chipList(v)}</dd>`
-      )
-      .join("");
-
-    $("#profile-modal").hidden = false;
-    document.body.style.overflow = "hidden";
-  }
-
-  function fillModalProfile(p) {
-    $("#modal-name").textContent = p.name;
-    $("#modal-kind").textContent = "";
-    $("#modal-standing").innerHTML = p.standing ? `<span class="chip">${esc(p.standing)}</span>` : "";
-    const img = $("#modal-image");
-    img.src = p.image || "assets/img/placeholder.svg";
-    img.classList.remove("ready");
-    img.onload = () => img.classList.add("ready");
-    img.onerror = () => img.classList.remove("ready");
-
-    const rows = [
-      ["Force", p.force],
-      ["Speed", p.speed],
-      ["Durability", p.durability],
-      ["Range", p.range],
-      ["Stamina", p.stamina],
-      ["Intelligence", p.intelligence],
-      ["Hax", p.hax],
-      ["Resists", p.resist],
-      ["Weakness", p.weakness],
-      ["Depth / Type", p.depth],
-      ["Notes", p.notes],
+      ["Force", data.force],
+      ["Speed", data.speed],
+      ["Durability", data.durability],
+      ["Range", data.range],
+      ["Stamina", data.stamina],
+      ["Intelligence", data.intelligence],
+      ["Hax", data.hax],
+      ["Resists", data.resist],
+      ["Weakness", data.weakness],
+      ["Depth / Type", data.depth],
+      ["Notes", data.notes],
     ].filter(([, v]) => (Array.isArray(v) ? v.length : v));
 
     $("#modal-dl").innerHTML = rows
       .map(([k, v]) => `<dt>${esc(k)}</dt><dd>${chipList(v)}</dd>`)
       .join("");
 
-    $("#profile-modal").hidden = false;
+    const modal = $("#profile-modal");
+    modal.hidden = false;
+    modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
   }
 
+  function fillModalEntity(e) {
+    fillModal(e, e.kind === "cosmology" ? "Cosmology" : "Character");
+  }
+
+  function fillModalProfile(p) {
+    fillModal(p, p.kind === "cosmology" ? "Cosmology" : "Character");
+  }
+
   function closeModal() {
-    $("#profile-modal").hidden = true;
+    const modal = $("#profile-modal");
+    modal.hidden = true;
+    modal.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
     $("#modal-image").src = "";
   }
 
   /* ---------- profile form ---------- */
-
-  function renderStandingOptions() {
-    const sel = $("#p-standing");
-    let html = '<option value="">- none -</option>';
-    for (const t of TIERS) {
-      for (const b of t.brackets) {
-        html += `<option value="${esc(b.id)}">${esc(b.id)} - ${esc(b.name)}</option>`;
-        if (b.low) html += `<option value="${esc(b.id)}-Low">${esc(b.id)}-Low - ${esc(b.name)}</option>`;
-        if (b.high) html += `<option value="${esc(b.id)}-High">${esc(b.id)}-High - ${esc(b.name)}</option>`;
-        if (b.plus) html += `<option value="${esc(b.id)}+">${esc(b.id)}+ - ${esc(b.name)}</option>`;
-      }
-    }
-    sel.innerHTML = html;
-  }
 
   function renderDatalists() {
     fillDatalist("standing-names", standingLabels());
@@ -522,11 +485,14 @@
       requestAnimationFrame(clearChipFields);
     });
 
-    $("#profiles").addEventListener("click", (e) => {
-      const btn = e.target.closest(".del");
-      if (!btn) return;
-      setProfiles(getProfiles().filter((p) => String(p.id) !== btn.dataset.id));
-    });
+    const localBox = $("#profiles");
+    if (localBox) {
+      localBox.addEventListener("click", (e) => {
+        const btn = e.target.closest(".del");
+        if (!btn) return;
+        setProfiles(getProfiles().filter((p) => String(p.id) !== btn.dataset.id));
+      });
+    }
 
     $("#export").addEventListener("click", () => {
       const blob = new Blob([JSON.stringify(getProfiles(), null, 2)], { type: "application/json" });
