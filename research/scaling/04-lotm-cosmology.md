@@ -113,10 +113,7 @@ universe proper-class content or nested multiverses of Settings.
   Contagion (`Laws of Mysticism`) are laws *within* its mysticism, not a
   definitional order over every possible world-space.
 
-## 4. The top rung: `8-B Absolute`
-
-The cosmology names an absolute, and §5 of `00-ladder-draft.md` is explicit:
-"A cosmology with an absolute is 8-B."
+## 4. The ultimate within the Setting, and why not Tier 8
 
 `Original Creator` states: "The Original Creator represents the ultimate,
 chaos, beginning and end, the unknowable and undiscussable. **No existence can
@@ -132,26 +129,40 @@ encountering Him (`Cite Book|2|1089`), and the indestructible Mother Goddess of
 Depravity can still be undone by Him who makes the impossible happen
 (`Cite Book|2|1161`, `Cite Book|2|1164`).
 
-This is `8-B`, **not `8-A`**: the absolute is immanent, not outside every
-framework. The Creator "fused himself completely into the universe and made up
-all of existence" (`Cite Book|1|18`), and His indestructible spiritual imprint
-resides within all Sefirot, Uniquenesses and Beyonder Characteristics
-(`Cite Book|1|1261`, `Cite Book|1|1271`). His will weakens in slumber and He is
+That is ultimacy **inside** this one Setting, not a Tier 8 Limit. Tier 8 is
+"Stands outside every framework" (`00-ladder-draft.md`, §3), and
+`02-definitions.md` §6 defines the Absolute as "the one that has no framework
+over it... the name for what is one and unrelated." The Original Creator is one,
+but it is neither unrelated nor free of a framework: it "fused himself
+completely into the universe and made up all of existence" (`Cite Book|1|18`),
+and His indestructible spiritual imprint resides within all Sefirot,
+Uniquenesses and Beyonder Characteristics (`Cite Book|1|1261`,
+`Cite Book|1|1271`). It is bound by its own Division and Convergence instincts
+and the bottom-layer rules of Disorder and Madness (`Cite Book|2|1090`,
+`Cite Book|1|1193`, `Cite Book|2|1118`), and even Pillars can only mitigate Fate
+(`Cite Book|1|1241`, `Cite Book|2|1118`). His will weakens in slumber and He is
 split into personas, but His Spirit remains indestructible and seeks to reawaken
 (`Cite Book|1|1271`); when the Fourth Pillar brings about the end of the
 universe, the Chaos Primogenitor becomes the nascent Original Creator of the
-next universe — a distinct being, not a second absolute of this one
+next universe — a distinct being, not a second ultimate of this one
 (`Chaos Primogenitor`, `Cite Book|2|1156-1157`, `Cite Wechat|coi|19`).
 
-**Cosmology standing:** **`8-B`**, with **`2-C-High`** as its structural spine.
-The `8-B` rung is the named absolute; `2-C-High` is the three-aspect world it
-constitutes and pervades.
+So `8-B` is withheld, even though §5 of `00-ladder-draft.md` says "A cosmology
+with an absolute is 8-B": that sentence is read together with the Terms'
+requirement that the Absolute be "one and unrelated" with "no framework over
+it", which an immanent exception to one world's rules does not satisfy.
+`8-A` is likewise withheld: nothing here is outside every framework in absolute
+non-relation.
+
+**Cosmology standing:** **`2-C-High`**. The Original Creator's own standing as a
+being is **`2-C+`** — all three Aspects exhausted and the bracket's limit,
+touching `2-D`, still inside the one Setting.
 
 ## 5. Cosmology profile block
 
 | Field | Reading |
 |---|---|
-| **Standing** | `8-B` (named absolute), structural spine `2-C-High` |
+| **Standing** | `2-C-High` (three Aspects, uncountable end); no Tier 3–8 |
 | **Force** | One universe founded from Primordial Chaos and divided into three overlapping planes; the Original Creator is its maker and destroyer and can make the impossible happen (`Cite Book|1|18`, `Cite Book|1|1261`, `Cite Book|2|1089`). Great Old Ones directly represent aspects of the universe; Reality-bound symbolisms have a star-system-scale immediate effect that spreads over time (`Cite Book|1|1370`, `Cite Book|2|1165`). |
 | **Speed** | The Spirit World does not distinguish directions and past, present and future can intersect there, so travel and information retrieval across it need not follow ordinary spatial order (`Cite Book|1|387`). No scan-backed claim of a speed statistic beyond that. |
 | **Durability** | Reality is the foundation of the universe and would eternally exist unless everything ended; the Mother Goddess of Depravity as its Pillar is Indestructible except before the Original Creator, the Fourth Pillar, or an overextended Chaos Primogenitor (`Cite Book|2|1164`, `Cite Book|2|1161`). Sefirot and Uniquenesses cannot be divided, copied or destroyed except by the Original Creator (`Cite Book|2|1089`). |
@@ -223,15 +234,15 @@ Names follow `01-hax-index.md`; type schemes follow `site/data/hax-types.json`.
   `site/data/entities.json` gave `2-D+` with a `3-A-Low` caveat. That reading
   treated the three planes as approaching four Aspects and the imprints across
   Sefirot/Uniquenesses as a reach into a few Settings. The cosmology sources
-  show three Aspects of **one** Setting and a named absolute whose level "no
-  existence can surpass" (`Cite Book|2|1090`). Under §5 of `00-ladder-draft.md`,
-  both the cosmology and the Original Creator are placed at `8-B`. The
-  `lotm-original-creator` card has been revised from `2-D+` / `3-A-Low` to `8-B`
-  to match.
+  show three Aspects of **one** Setting and an immanent ultimate whose level "no
+  existence can surpass" (`Cite Book|2|1090`). The `lotm-original-creator` card
+  is now **`2-C+`**: the bracket's limit inside the three-Aspect Setting, with
+  `2-D+` and `3-A-Low` dropped, and `8-B` withheld per §4.
 - **Rimuru Tempest (`2-C-High`, `3-A-Low`).** Rimuru's bracket and grade coincide
-  with the *structural spine* of the Lord of Mysteries universe (`2-C-High`),
-  but neither reaches its `8-B` absolute. Rimuru remains far below the Original
-  Creator, and below Veldanava in his own setting (`03-rimuru-tempest.md`).
+  with the Lord of Mysteries universe's standing (`2-C-High`), while the
+  Original Creator stands at that bracket's limit (`2-C+`) as the Setting's
+  Exception. Rimuru remains far below the Original Creator, and below Veldanava
+  in his own setting (`03-rimuru-tempest.md`).
 
 ## 8. Open points
 

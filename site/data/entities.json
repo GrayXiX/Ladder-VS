@@ -9,9 +9,9 @@
           "id": "lotm-original-creator",
           "name": "Original Creator (Oldest One, Primordial Chaos)",
           "kind": "character",
-          "standing": ["8-B"],
+          "standing": ["2-C+"],
           "force": [
-            "The named absolute: 'No existence can surpass this level, and this level can only have one being' (Cite Book|2|1090)",
+            "Ultimate within its one Setting: 'No existence can surpass this level, and this level can only have one being' (Cite Book|2|1090) - within-Setting ultimacy, not a Tier 8 Limit",
             "Creator and destroyer of its universe; the Exception to all rules, able to make the impossible happen (Cite Book|1|1261, 2|1089)",
             "Tears apart Sefirot and Uniquenesses that normally cannot be divided, copied or destroyed, and unmakes even the Indestructible (Cite Book|2|1089, 2|1161)"
           ],
@@ -41,14 +41,14 @@
           ],
           "weakness": "Asleep and split; its will weakens, and the convergence instinct can move it. Its actions are unpredictable even to itself.",
           "depth": "Above the Sequence; holds all Pillars and Great Old Ones under it",
-          "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator' and its numbered novel citations. The wiki gives no tier. Revised from the first-pass 2-D+ / 3-A-Low reading to 8-B: the cosmology names an absolute whose level no existence can surpass (Cite Book|2|1090, 2|1089), so §5 of 00-ladder-draft.md places both the being and its cosmology at 8-B, with 2-C-High as the Setting's structural spine. Our Ladder reading, not a wiki tier. Full write-up: research/scaling/04-lotm-cosmology.md.",
+          "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator' and its numbered novel citations. The wiki gives no tier. 2-C+ is our Ladder reading: it exhausts all three Aspects of its one universe and is the Exception to its rules (Cite Book|2|1090, 2|1089), but it is fused into that universe and bound by its own instincts and Fate, so it is not the Ladder's Absolute ('one and unrelated', 'no framework over it') and 8-B is withheld. The earlier 2-D+ / 3-A-Low first-pass labels are dropped because the cosmology has three Aspects, not four, and no plurality of Settings. Full write-up: research/scaling/04-lotm-cosmology.md.",
           "image": "assets/img/original-creator.webp"
         },
         {
           "id": "lotm-universe",
           "name": "Lord of Mysteries Universe",
           "kind": "cosmology",
-          "standing": ["8-B", "2-C-High"],
+          "standing": ["2-C-High"],
           "force": [
             "One universe founded from Primordial Chaos by the Original Creator, who fused himself into it and made up all of existence (Cite Book|1|18, 1|1261, 1|1262)",
             "The Original Creator is its maker and destroyer and can make the impossible happen (Cite Book|2|1089)",
@@ -91,8 +91,8 @@
             "Indestructibility of Reality's Pillar, and indivisibility/indestructibility of Sefirot and Uniquenesses, against all but the Original Creator, the Fourth Pillar and an overextended Chaos Primogenitor (Cite Book|2|1161, 2|1089)"
           ],
           "weakness": "Disorder and Madness are bottom-layer rules that even Pillars can only mitigate; Fate remains unmastered even by its own Goddess (Cite Book|2|1171); the Law of Convergence pulls high-ranked fragments back toward the Original Creator (Cite Book|1|1272, 1|1369); the Astral Barrier formed from a fading will is deteriorating (Cite Book|2|1090). The named absolute is asleep and split.",
-          "depth": "One Setting of three overlapping fundamental planes plus attached realms; nine Sefirot, sixteen Uniquenesses, 22 Pathways, three Pillars and a hidden Fourth Pillar; one immanent named absolute (8-B). Structural spine 2-C-High; no Tier 3/4/5/6/7 claimed.",
-          "notes": "Scaled from the Lord of Mysteries Fandom wiki pages 'Physical World', 'Spirit World', 'Astral World', 'Pillars', 'Pre-Epoch', 'Cosmos', 'River of Fate', 'Sefirot', 'Above the Sequence', 'Original Creator' and 'Fourth Pillar', with their numbered novel citations. 8-B is our Ladder reading of the named absolute per 00-ladder-draft.md §5 ('A cosmology with an absolute is 8-B'); 2-C-High is the three-aspect structural spine (spatiotemporal structure, information, concept and symbol). Not a wiki tier. Full write-up: research/scaling/04-lotm-cosmology.md.",
+          "depth": "One Setting of three overlapping fundamental planes plus attached realms; nine Sefirot, sixteen Uniquenesses, 22 Pathways, three Pillars and a hidden Fourth Pillar; one immanent ultimate within the Setting. No Tier 3/4/5/6/7/8 claimed.",
+          "notes": "Scaled from the Lord of Mysteries Fandom wiki pages 'Physical World', 'Spirit World', 'Astral World', 'Pillars', 'Pre-Epoch', 'Cosmos', 'River of Fate', 'Sefirot', 'Above the Sequence', 'Original Creator' and 'Fourth Pillar', with their numbered novel citations. 2-C-High is our Ladder reading (three overlapping aspects: spatiotemporal structure, information, concept and symbol; uncountable end). 8-B is withheld: the Original Creator is immanent in its universe and bound by its own instincts and Fate, while 02-definitions.md defines the Absolute as 'one and unrelated' with 'no framework over it'. Not a wiki tier. Full write-up: research/scaling/04-lotm-cosmology.md.",
           "image": "assets/img/lotm-universe.webp"
         },
         {
