@@ -1,0 +1,239 @@
+# The Ladder: a general standing scale
+
+A scale for cosmologies and the beings in them. Working draft, third pass,
+23 Dec 2026. It is not about any one cosmology, and it uses no one cosmology's
+names.
+
+## 0. Status
+
+The spine is agreed. This pass makes it general, adds Low / High / + to every
+rung, and settles the open points from the know-how of the VS Battles Wiki and
+the Power Scaling Wiki. The grades are still a draft.
+
+## 1. What is measured
+
+Three things are recorded separately.
+
+- **Standing.** How many frameworks a thing reaches as a whole. This is the
+  ladder.
+- **Force.** What it can do where it stands: energy, speed, durability, range.
+- **Hax.** The kind of act it can perform on what it reaches: what it can
+  sever, bind, parse, define, resist. Section 7.
+
+No one of the three implies another. A high-standing thing can have no force and
+no hax; a low-standing thing can have hax that decides an encounter.
+
+## 2. Notation
+
+A label is **Tier-Bracket-Grade**: `2-D-High`, `6-B`, `1-A-Low`.
+
+- **Tier**: the number, 1 to 8.
+- **Bracket**: the letter, a register inside the tier.
+- **Grade**: `Low`, plain (written with nothing), `High`, or `+`.
+
+The grades are defined in each tier's own table. The common rule: Low is the
+least of the bracket, High the most, `+` the limit of the bracket, one step short
+of the next. A grade is a position in a spread, never a rank of a being.
+
+The ladder counts upward: 1 is the lowest, 8 the highest. The labels use the
+VSBW style, but the direction is reversed, because the building starts from the
+lowest thing.
+
+## 3. The spine
+
+| Tier | Name | One-line definition |
+|---|---|---|
+| 1 | Local | Reaches within one setting, and not the setting as a whole |
+| 2 | Setting | Is one complete world, with its own laws, history and inside |
+| 3 | Collection | Reaches many settings that share one foundation |
+| 4 | Frame | Reaches a whole architecture of settings, with what judges and centers them |
+| 5 | Totality | Reaches every frame as one |
+| 6 | Modes | Reaches the totality in one mode of holding |
+| 7 | Upper Orders | Stands above the totality's definition or depth |
+| 8 | Limit | Stands outside every framework |
+
+## 4. Tier by tier
+
+### Tier 1 - Local
+
+A Local thing exists inside one setting and is bounded by it. It can act on the
+part of the setting around it. It cannot reach the setting as a whole.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 1-A Neighbourhood | a city or region a thing acts in | one object or small place | a whole continent | the whole setting seen from a part, touching 2 |
+| 1-B World | a civilization reaching its planet's whole | a city-state | a planetary civilization | a world at the limit of its own energy, touching 2 |
+| 1-C Cosmic | a civilization reaching one star | a star | a galaxy | a galaxy at the limit of one setting, touching 2 |
+
+What it is not: not the setting (2); not a rule of the setting; not a layer above
+it. Its bracket is reach, not rank: a 1-C is not more real than a 1-A.
+
+### Tier 2 - Setting
+
+A Setting is one complete world: a whole with its own laws, constants, history
+and inside. It is the first thing on the ladder that is a whole and not a part.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 2-A One aspect | a world with one aspect | bounded | uncountable | at the limit of one aspect, touching 2-B |
+| 2-B Two aspects | two aspects overlapping in one world | bounded | uncountable | touching 2-C |
+| 2-C Three aspects | three aspects | bounded | uncountable | touching 2-D |
+| 2-D Four aspects | the most a world is drafted with | bounded | uncountable | a four-aspect world whose content is a proper class and which holds its own multiverses, touching 3 |
+
+What it is not: not a collection of worlds (3); not a layer above them (6); not
+its own blueprint - the blueprint is a complete mode, at 6-E.
+
+### Tier 3 - Collection
+
+A Collection is many Settings sharing one foundation.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 3-A Cluster | a few settings sharing a rule | one setting | many | at the limit of a cluster, touching 3-B |
+| 3-B Family | every setting written in one foundation | the smallest family | the largest | all of a foundation, touching 3-C |
+| 3-C Range | every setting of one size, across foundations | the smallest | the largest | all sizes at once, touching 3-D |
+| 3-D Whole array | every setting available at this level | one foundation | every foundation | the whole array with its judging side, touching 4 |
+
+What it is not: not one setting (2); not the frame that centers the collection
+(4). A collection is many, and it has no Center of its own.
+
+### Tier 4 - Frame
+
+A Frame is a whole architecture of Settings, with what judges and centers them.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 4-A Structure | the settings and what judges them | the settings | the judging side | both as one |
+| 4-B Interior | the frame turning back toward its source | the simplest kernel | the total measure | the deepest turning |
+| 4-C Center | the point where all of it converges | one expression of it | every expression | the center as one |
+| 4-D Whole | everything above as one architecture | one setting's expression | all expressions | at the limit of one frame, touching 5 |
+
+What it is not: not a region inside a setting (1-3); not a layer that holds every
+frame (5); not a rank over the settings it contains.
+
+### Tier 5 - Totality
+
+A Totality reaches every Frame as one.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 5-A Plurality | many frames | one frame | every frame | at the limit of plurality |
+| 5-B As one | the frames held by one joint | one joint | every joint | the whole as one |
+| 5-C Center | the one center | one expression | every expression | the center as one |
+| 5-D Complete | every frame, center, judge and content | one part | every part | at the limit of the totality, touching 6 |
+
+What it is not: not one frame (4); not a mode in which the totality is held (6);
+not what instantiates it, which is in none of its items.
+
+### Tier 6 - Modes
+
+A Mode reaches the Totality in one mode of holding. These are general ways a
+whole can be held, not one cosmology's list.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 6-A Actual | the whole as it stands | one item | every item | the whole as it stands, at its limit |
+| 6-B Structural | the whole as structure, under its faces | one face | every face | the whole under every face at once, touching 6-C |
+| 6-C Historical | the whole as what occurred, with weight | one occurrence | every occurrence | the whole carried, touching 6-D |
+| 6-D Doxastic | the whole as what is believed, weighed | one belief | every belief | the whole weighed, touching 6-E |
+| 6-E Complete | the whole as a finished blueprint | one blueprint | every blueprint | at the limit of completion, touching 7 |
+
+The letters are the order of founding, not a strength order. 6-E is not more
+powerful than 6-A; it stands on more.
+
+### Tier 7 - Upper Orders
+
+An Upper Order stands above the Totality's definition or depth.
+
+| Bracket | Plain | Low | High | + |
+|---|---|---|---|---|
+| 7-A Definition | the total lattice of definitions | the outer face | the middle | the deepest region |
+| 7-B Depth | what stands above definition | one depth | a depth | all depths as one |
+
+The relative order of 7-A and 7-B is Open.
+
+### Tier 8 - Limit
+
+| Bracket | Plain | Grades |
+|---|---|---|
+| 8-A Outside | outside every framework, absolute non-relation | Low: outside one framework. Plain: outside every framework. High: absolute non-relation |
+| 8-B Absolute | the absolute, where a cosmology names one | No grades. A `+` would claim something beyond the absolute |
+
+## 5. How to place a cosmology
+
+1. Find its lowest unit: what is one world in it?
+2. Climb: one world (2), many worlds (3), an architecture with a judge and a center (4), every architecture as one (5).
+3. Ask in what mode the whole is held (6).
+4. Ask what stands above it: a definitional order, a depth, a limit (7-8).
+5. For each rung, ask what is taken: a part, the whole, both sides, or the limit.
+6. Write the highest tier the cosmology as a whole reaches, with its bracket and grade, and record the lower ones it includes.
+
+A single-world cosmology is 2. A multiverse of worlds is 3 or 4. A cosmology with a framework above its worlds is 4. A cosmology that holds every possible world-space is 5. A cosmology with a definitional order above that is 7. A cosmology with an absolute is 8-B.
+
+## 6. How to place a being
+
+A being's profile is a block, not one tier. The fields follow the standard format the wikis use, adapted:
+
+| Field | What it holds |
+|---|---|
+| Standing | Tier-Bracket-Grade |
+| Attack Potency / Force | what it can destroy or affect, in its world's own unit |
+| Speed | how fast it acts |
+| Durability | what it withstands |
+| Range | how far its acts reach |
+| Stamina | how long it sustains them |
+| Intelligence | how it understands what it acts on |
+| Hax / Abilities | the families of Section 7 |
+| Resistances | what its constitution refuses |
+| Weaknesses | where it fails |
+| Depth or Type | a separate field, where the cosmology has one |
+
+The Depth or Type field is not ranked against Standing. The wikis keep Range and Powers as separate statistics, and so does this ladder. A being's Standing is what it can reach; a cosmology's is what it contains. They use one vocabulary and are recorded in two columns.
+
+## 7. The Hax Profile
+
+Hax is the kind of act a thing can perform on what it reaches. It is a second profile beside Standing, not a higher tier. The know-how is the wikis': attack potency and durability answer force; hax bypasses one or more statistics; resistance is a constitution that refuses a hax; layers decide which constitution wins when two meet.
+
+| Hax family | Acts on | Typical reach | What resists it |
+|---|---|---|---|
+| Force | matter, energy, processes | Local and Setting | durability, range, speed |
+| Form-hax | borders, relations, internal constitution, generative patterns | the Form's reachable expression | another Form's concept, a Ward, a higher standing |
+| Weave-hax | perception, holding, rewriting, being | a run or a whole frame | a higher Weave, a Ward, a Bound Word |
+| Property-hax | the properties everything carries, and their uniqueness | 9th Weave or a Form 0 | a Form 0, a Given's governance, property-independence |
+| Structural-hax | Counts: parse, Bind | the grammar's layer | another holder's hold, a gap |
+| Definition-hax | definitions: define, erase | the definitional lattice | sufficient conceptual density, the outside |
+
+**Resistance** is not a power level. It is what a thing's constitution refuses. A physical law refuses a contradiction; a statement refuses an untrue word by being nothing; a bound content refuses a second binding.
+
+**Layers.** When A's hax meets B's resistance, the higher tier does not decide. Compare, in order:
+
+1. **Standing.** Can A reach B at all? If not, no hax follows.
+2. **Constitution.** Which hax family meets which resistance?
+3. **Environment.** Which region, ground or level of abstraction are they in?
+4. **Result.** State what happens, and mark what is unknown.
+
+**Potency, range, precision.** Potency is how deep the act goes; range is how far it reaches; precision is how exactly it selects. They vary independently.
+
+**Failure states.** A hax can fail in four ways: pretending to what one is not; reaching past what one can contain; a border that resists; and no count that takes the content. Each is a different failure and none is a lower tier.
+
+## 8. How the open points are settled
+
+The know-how of the VS Battles Wiki and the Power Scaling Wiki answers the four points I had left open. They are not authority here; they are how the field does it.
+
+| Open | What the wikis do | What the ladder does |
+|---|---|---|
+| The grade rule | Sub-tiers are defined per tier by that tier's own criterion (C, B, A, Low, High, +). Above a point the tiers are "completely discontinuous" with the lower ones, so no extension or add-up of lower things reaches the next | The same. Each tier defines its own grades. `+` is the limit of the bracket. No grade is reached by adding lower tiers |
+| The full hax list | An open index of ability pages, each defined, with resistances beside them. Hax is a catch-all for abilities that bypass one or more statistics | An open index, not a closed table. Each family is defined and the list grows by entry |
+| Beings and cosmologies in one column or two | Character profiles and cosmology pages are separate, and use one tier vocabulary. A character's tier is what they can affect, create or destroy; a cosmology's is what it contains | Two columns, one vocabulary |
+| Type or depth beside the ladder | Separate profile statistics - Range, Powers, Abilities - not ranked against the tier | Separate fields, never ranked against Standing |
+
+The discontinuity rule is the important one. It says the ladder is not an
+arithmetic of power: a higher tier is not "more" of a lower one, it is another
+framework reached. So Low / High / + can be defined inside a tier, and no `+`
+reaches the next tier by accumulation.
+
+## 9. Open
+
+- The per-tier criteria are drafted, not final.
+- The full hax index is not written.
+- The tier names are working names.

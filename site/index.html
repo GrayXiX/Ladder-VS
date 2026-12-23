@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Ladder - a general standing scale</title>
+  <meta name="description" content="A general standing scale for cosmologies and the beings in them.">
+  <meta property="og:title" content="The Ladder">
+  <meta property="og:description" content="A general standing scale for cosmologies and the beings in them.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>The Ladder</h1>
+      <p class="sub">A general standing scale for cosmologies and the beings in them.</p>
+      <nav id="nav" aria-label="Views">
+        <a href="#ladder" data-view="ladder">Ladder</a>
+        <a href="#terms" data-view="terms">Terms</a>
+        <a href="#hax" data-view="hax">Hax</a>
+        <a href="#profiles" data-view="profiles">Profiles</a>
+        <a href="#about" data-view="about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="view-ladder" class="view" aria-label="The ladder">
+      <p class="lead">Each tier is one more framework taken as a whole. A grade is a position in a spread, never a rank of a being.</p>
+
+      <div class="card notice">
+        <h2>How to read a label</h2>
+        <p>A label is <b>Tier-Bracket-Grade</b>: <code>2-D-High</code>.</p>
+        <ul>
+          <li><b>Low</b> is the least of the bracket.</li>
+          <li><b>Plain</b> (written with nothing) is the bracket itself.</li>
+          <li><b>High</b> is the most of the bracket.</li>
+          <li><b>+</b> is the limit of the bracket: the point at which a thing has all the bracket can give and begins to be read as the next.</li>
+        </ul>
+        <p><b>+ is not "stronger than High" as a rank.</b> It is the last position inside the bracket. And no addition of lower things reaches a higher tier: the jump between tiers is a new framework, not more of the old one. This is why a profile can say "4-A, High" and another "5-A, Low" without the first being "almost" the second.</p>
+      </div>
+
+      <div id="ladder"></div>
+
+      <details class="ref">
+        <summary>References: the wikis' own ladders</summary>
+        <p class="muted">Each is shown in its own tiers and its own order. Neither is translated into the Ladder.</p>
+        <h3>The Power Scaling Wiki ladder</h3>
+        <div id="psw"></div>
+        <h3>The VS Battles Wiki tiers</h3>
+        <div id="vsbw"></div>
+      </details>
+    </section>
+
+    <section id="view-terms" class="view" aria-label="Terms" hidden>
+      <p class="lead">What each word means, in the philosophical sense and not the scaling shorthand.</p>
+      <div id="terms"></div>
+    </section>
+
+    <section id="view-hax" class="view" aria-label="Hax index" hidden>
+      <p class="lead">Abilities that bypass one or more statistics. Hax is not a tier: it is a second profile beside standing. Where an ability has types or levels, they are defined under it.</p>
+      <input id="hax-search" class="search" type="search" placeholder="Search an ability, a type or a definition..." autocomplete="off">
+      <div id="hax"></div>
+    </section>
+
+    <section id="view-profiles" class="view" aria-label="Profiles" hidden>
+      <p class="lead">A profile records standing, force and hax separately. Every field except the name can hold several values: a character can have more than one standing, speed or hax. Profiles are kept in this browser and can be exported as JSON.</p>
+
+      <form id="profile-form" class="card form">
+        <h2>Add a profile</h2>
+        <div class="grid">
+          <label>Name
+            <input id="p-name" name="name" required placeholder="Name">
+          </label>
+          <label>Weakness
+            <input id="p-weakness" name="weakness" placeholder="where it fails">
+          </label>
+          <label>Depth or Type
+            <input id="p-depth" name="depth" placeholder="a separate field, never ranked against standing">
+          </label>
+        </div>
+
+        <h3>Standing and force</h3>
+        <div class="grid chipgrid">
+          <div class="field"><span class="field-label">Standing</span><div class="chipfield" data-field="standing" data-list="standing-names"><div class="chips"></div><input class="chip-input" list="standing-names" placeholder="Add a tier, press Enter"></div></div>
+          <div class="field"><span class="field-label">Force</span><div class="chipfield" data-field="force"><div class="chips"></div><input class="chip-input" placeholder="Add a force, press Enter"></div></div>
+          <div class="field"><span class="field-label">Speed</span><div class="chipfield" data-field="speed" data-list="speed-names"><div class="chips"></div><input class="chip-input" list="speed-names" placeholder="Add a speed, press Enter"></div></div>
+          <div class="field"><span class="field-label">Durability</span><div class="chipfield" data-field="durability"><div class="chips"></div><input class="chip-input" placeholder="Add a durability, press Enter"></div></div>
+          <div class="field"><span class="field-label">Range</span><div class="chipfield" data-field="range" data-list="range-names"><div class="chips"></div><input class="chip-input" list="range-names" placeholder="Add a range, press Enter"></div></div>
+          <div class="field"><span class="field-label">Stamina</span><div class="chipfield" data-field="stamina"><div class="chips"></div><input class="chip-input" placeholder="Add a stamina, press Enter"></div></div>
+          <div class="field"><span class="field-label">Intelligence</span><div class="chipfield" data-field="intelligence" data-list="intelligence-names"><div class="chips"></div><input class="chip-input" list="intelligence-names" placeholder="Add an intelligence, press Enter"></div></div>
+          <div class="field"><span class="field-label">Hax</span><div class="chipfield" data-field="hax" data-list="hax-names"><div class="chips"></div><input class="chip-input" list="hax-names" placeholder="Add a hax, press Enter"></div></div>
+          <div class="field"><span class="field-label">Resistances</span><div class="chipfield" data-field="resist" data-list="hax-names"><div class="chips"></div><input class="chip-input" list="hax-names" placeholder="Add a resistance, press Enter"></div></div>
+        </div>
+
+        <label class="wide">Notes
+          <textarea id="p-notes" name="notes" rows="3" placeholder="Anything that does not fit a field"></textarea>
+        </label>
+
+        <div class="actions">
+          <button type="submit" class="primary">Save profile</button>
+          <button type="reset" class="ghost">Clear</button>
+          <button type="button" id="export" class="ghost">Export JSON</button>
+          <label class="file">Import JSON
+            <input type="file" id="import" accept="application/json">
+          </label>
+        </div>
+      </form>
+
+      <datalist id="hax-names"></datalist>
+      <datalist id="standing-names"></datalist>
+      <datalist id="speed-names"></datalist>
+      <datalist id="range-names"></datalist>
+      <datalist id="intelligence-names"></datalist>
+
+      <div id="profiles" class="profiles"></div>
+
+      <h2 class="section-title">Shared profiles</h2>
+      <p class="muted">Read-only entries loaded from <code>profiles/shared.json</code>. Add your own by editing that file in the repo.</p>
+      <div id="shared-profiles" class="profiles"></div>
+    </section>
+
+    <section id="view-about" class="view" aria-label="About" hidden>
+      <div class="card prose">
+        <h2>About the Ladder</h2>
+        <p>The Ladder is a general standing scale. It places a cosmology by what it contains, and a being by what it can reach, in one vocabulary and in two columns. It is not a ranking of fiction. It is a way of writing down what a thing is and what it can do, so that two entries can be compared without either being flattened into a single number.</p>
+
+        <h3>What is recorded</h3>
+        <p>Three things are recorded separately, because they answer different questions.</p>
+        <ul>
+          <li><b>Standing</b> - how many frameworks a thing reaches as a whole. This is the ladder. A being that reaches only within its world stands low; one whose reach takes in a whole architecture of worlds stands higher. Standing is not force.</li>
+          <li><b>Force</b> - what it can do where it stands: attack potency, speed, durability, range, stamina, intelligence. Force is measured in its own world's units, and it is one field of a profile.</li>
+          <li><b>Hax</b> - the kind of act it can perform on what it reaches: severing, binding, parsing, defining, resisting. Hax bypasses statistics, and it is not a tier.</li>
+        </ul>
+
+        <h3>The notation</h3>
+        <p>A label is Tier-Bracket-Grade, such as <code>2-D-High</code>. The tier is one of the eight; the bracket is a register inside it; the grade is Low, plain, High, or +. Low is the least of the bracket, High the most, and + is the limit - the point at which a thing has all the bracket can give and begins to be read as the next. + is not a rank above High; it is the last position inside the bracket.</p>
+        <p>Tiers are discontinuous above a point. No addition of lower things reaches a higher tier: the jump is a new framework, not more of the old one. That is why a low grade of a high tier can be beyond a high grade of a lower one, and why "almost" is not a relation between tiers.</p>
+
+        <h3>How a matchup is settled</h3>
+        <ol>
+          <li>Write both profiles: standing, force, hax, resistances.</li>
+          <li>Check reach. A lower-standing thing cannot affect a higher-standing one without a named channel - a bleed, a projection, a translation, a true name, belief.</li>
+          <li>Check constitution. Which hax meets which resistance? A resistance is a constitution that refuses an act, not a higher statistic.</li>
+          <li>Check environment. A region, a ground or a level of abstraction can reverse the outcome.</li>
+          <li>Never write "wins because higher tier". Write "reaches by X; the outcome of X is Y".</li>
+        </ol>
+
+        <h3>Hax, resistance and layers</h3>
+        <p>Hax is a catch-all for abilities that ignore or bypass one or more of a target's statistics, rendering them irrelevant. Resistance is what a thing's constitution refuses. A layer is one further bypass: a hax with two layers works past a resistance that stopped a hax with one. Potency is how deep an act goes, range is how far it reaches, and precision is how exactly it selects. They vary independently, and a high showing in one is not a high showing in another.</p>
+
+        <h3>Two columns, one vocabulary</h3>
+        <p>A cosmology is placed by what it contains: a world, a collection, an architecture, a totality, the modes in which the totality is held, and whatever stands above it in definition or depth. A being is placed by what it can reach. The same tier names are used for both, and a cosmology's entry and a being's entry are not the same kind of claim. This is why the site keeps them apart.</p>
+
+        <h3>What the Ladder is not</h3>
+        <ul>
+          <li>Not a hierarchy of importance. A grade is a position, not a rank of a being.</li>
+          <li>Not a claim that a higher tier always wins. Hax, resistance, speed and environment decide encounters.</li>
+          <li>Not a complete list of abilities. The hax index is open-ended, and every entry can grow.</li>
+          <li>Not another system's units. Each reference is shown in its own tiers, and none is translated into the Ladder.</li>
+        </ul>
+
+        <h3>The references</h3>
+        <p>The index draws its know-how from the VS Battles Wiki and the Power Scaling Wiki: hax as a bypass of statistics, resistance as a constitution, layers as repeated bypasses, and sub-tiers defined per tier by that tier's own criterion. Their ladders are shown in their own labels and their own order. The Ladder is this project's own, and where it differs from them, it says so.</p>
+
+        <h3>Status</h3>
+        <p>Working draft. The tier grades are proposed, not final. The hax index is a first pass and is meant to grow. The full rules are in <code>research/scaling/</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>The Ladder · working draft</span>
+    <span>One vocabulary, two columns.</span>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

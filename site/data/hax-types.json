@@ -1,0 +1,41 @@
+{
+  "note": "Type schemes for abilities that have them. Immortality, Regeneration, Madness Manipulation and Acausality are the source wiki's own types, shortened. The wiki's pages carry the full wording.",
+  "types": {
+    "Immortality": [
+      {"type": "Type 1", "name": "Eternal Life", "definition": "Cannot die of natural causes such as age or illness, but can be killed."},
+      {"type": "Type 2", "name": "Resilient Immortality", "definition": "Survives otherwise lethal injuries indefinitely without needing to heal. Can be bypassed by severe enough damage."},
+      {"type": "Type 3", "name": "Via Regeneration", "definition": "Regenerates from lethal wounds. Its effectiveness is the regeneration level."},
+      {"type": "Type 4", "name": "Via Reincarnation or Resurrection", "definition": "Returns in another body, or restores itself later in time."},
+      {"type": "Type 5", "name": "Deathless Immortality", "definition": "Unbound by conventional life or death, or does not exist at all, so it cannot be killed traditionally. Usually needs something like existence erasure."},
+      {"type": "Type 6", "name": "Parasitic", "definition": "Abandons bodies and transfers its consciousness to another body or a backup."},
+      {"type": "Type 7", "name": "Undead", "definition": "Cannot die because it is technically already dead. Includes continuing as a spiritual entity."},
+      {"type": "Type 8", "name": "Reliant Immortality", "definition": "Immortal through a being, object, place or concept. It loses the benefit if that is lost."},
+      {"type": "Type 9", "name": "Transcendental Immortality", "definition": "The true self exists independently of the plane where it could be killed."}
+    ],
+    "Regeneration": [
+      {"type": "Low", "name": "Low", "definition": "Heals normal wounds at an accelerated rate."},
+      {"type": "Mid-Low", "name": "Mid-Low", "definition": "Heals severe burns and deep injuries that would leave large scars."},
+      {"type": "High-Low", "name": "High-Low", "definition": "Regenerates severed fingers, toes or ears, minor organ damage; may reattach limbs."},
+      {"type": "Low-Mid", "name": "Low-Mid", "definition": "Regenerates lost limbs, limited brain damage, severe organ damage, fatal wounds, bisection."},
+      {"type": "Mid", "name": "Mid", "definition": "Regenerates from decapitation or severe brain damage."},
+      {"type": "High-Mid", "name": "High-Mid", "definition": "Regenerates from being cut or blown to pieces, brain included, or from a small piece."},
+      {"type": "Low-High", "name": "Low-High", "definition": "Regenerates from having no solid body left: fluids, or a single cell."},
+      {"type": "Mid-High", "name": "Mid-High", "definition": "Regenerates from all biology incinerated: ash, dust, smoke, vapor, plasma."},
+      {"type": "High", "name": "High", "definition": "Regenerates from scattered molecules, atoms, sub-atomic particles or pure energy."},
+      {"type": "Low-Godly", "name": "Low-Godly", "definition": "Restores the body from disembodied consciousness: soul, mind or another non-physical aspect."},
+      {"type": "Mid-Godly", "name": "Mid-Godly", "definition": "Regenerates from the erasure of body, mind and soul."},
+      {"type": "High-Godly", "name": "High-Godly", "definition": "Regenerates after the erasure of body, mind, soul and at least one other fundamental aspect, such as narrative, history or information."}
+    ],
+    "Madness Manipulation": [
+      {"type": "Type 1", "name": "Biology", "definition": "Drives a target insane through the body: the brain, chemicals, toxins. Resisted by biological resistance; beings without ordinary biology are immune."},
+      {"type": "Type 2", "name": "Mind Manipulation", "definition": "Attacks the mind directly to drive it insane. Resisted by mind resistance."},
+      {"type": "Type 3", "name": "Cognition", "definition": "Drives others insane as a side effect of its nature: perceiving it is enough. Extreme forms can kill. Ignored by those who can comprehend what is naturally extreme."}
+    ],
+    "Acausality": [
+      {"type": "Type 1", "name": "Time Paradox Immunity", "definition": "Immune to changes in the past and to standard temporal paradoxes, but still vulnerable in the present."},
+      {"type": "Type 2", "name": "Temporal Singularity", "definition": "Exists only in the present, not in the past or future, so it resists changes to the past, precognition and fate manipulation at those points."},
+      {"type": "Type 3", "name": "Temporal Permanence", "definition": "Other versions of itself from other times or worlds can survive its destruction and act in its place."},
+      {"type": "Type 4", "name": "Irregular Causality", "definition": "Operates on a different and irregular system of cause and effect, with resistances that depend on what it shows."}
+    ]
+  }
+}

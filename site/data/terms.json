@@ -1,0 +1,50 @@
+{
+  "title": "Terms",
+  "note": "The philosophical sense, not the scaling shorthand.",
+  "groups": [
+    {
+      "group": "Units",
+      "items": [
+        {"term": "World / Setting", "definition": "A maximal whole with its own laws, contents and inside, and nothing of its kind outside it that would be part of it. It is a unit of what there is, not a location in a larger world. Two Settings are distinguished by their laws, constants, history and contents, not by coordinates in one space."},
+        {"term": "Part / Local", "definition": "A proper part of one Setting. It is not a smaller Setting: the relation is part to whole, not small to large."},
+        {"term": "Collection", "definition": "A plurality of Settings under a common foundation, with no center or judge of its own. It is a many considered as a range, not a one with an inside."},
+        {"term": "Frame", "definition": "The least whole with many Settings, a judging aspect (what can be said or proved about them), and a center where they converge and are fixed. It is an architecture, not a world: it has no inside of its own, and it is not one of its Settings."},
+        {"term": "Totality", "definition": "Every Frame taken as one: the whole of a domain held as one by a joint that makes it one. It is not a member of itself and not the set of its members."},
+        {"term": "Mode", "definition": "A determination of how a content is held, not of what it is. Modes are ordered by founding, not by degree, and a later mode is not stronger. The five: actual, structural, historical, doxastic, complete."}
+      ]
+    },
+    {
+      "group": "Structure",
+      "items": [
+        {"term": "Aspect", "definition": "A respect in which one whole is intelligible, distinguished formally and not really. Two Aspects of one thing are not two things and not two copies; they overlap in the same thing, and neither is a removable part. Examples: spatial and temporal structure, information, concept and symbol."},
+        {"term": "Register", "definition": "One of the four faces under which a content is held: meaning, kind, address, difference. A register is not a part of the content; it is the face under which a count takes it."},
+        {"term": "Bracket", "definition": "The letter in a label: the register inside a tier, as in 2-D."},
+        {"term": "Grade", "definition": "Low, plain, High or +: the position inside a bracket. + is the bracket's limit, not a rank above High."},
+        {"term": "Reach", "definition": "The size of a Setting's fundamental domain, counted by what can hold it: bounded, countable, uncountable but set-sized, or a proper class. It is a coordinate, not power."},
+        {"term": "Instantiation", "definition": "One complete occurrence of a structure, individuated by something the structure itself does not carry. Two instantiations can hold the same structure and differ only in identity."},
+        {"term": "School", "definition": "The foundation a structure is written in: its primitive objects and relations. It is a language of inscription, not an axis of reality; one structure can be written in several."}
+      ]
+    },
+    {
+      "group": "Time",
+      "items": [
+        {"term": "Sequence", "definition": "The order of before and after. It is not in the content as such; it is what holding one thread of history adds to a whole."},
+        {"term": "Duration", "definition": "How long a process takes, measured in a Setting's own time."},
+        {"term": "Occurrence", "definition": "The event held as substance. It is not in time: the layer that carries it has no time of its own to put it in."},
+        {"term": "Separate times", "definition": "Each Setting has its own time, because time is an Aspect of its own spatiotemporal structure and its history is its own thread. Two times are separate when they belong to different maximal wholes, and no third time contains both. Within one Setting, the dimensionality can be transfinite, so one world can have several temporal axes."},
+        {"term": "Now", "definition": "For a Setting, the position on its held thread. For the completion layer, not a moment in a sequence but the current state of each thing, updated when the thing changes."}
+      ]
+    },
+    {
+      "group": "Order and limit",
+      "items": [
+        {"term": "Field", "definition": "An order with several independent axes and no rank. Two things can be near on one axis and far on another."},
+        {"term": "Center", "definition": "A point where a Frame's contents converge and are fixed. It is structural, not spatial, and it is not a ruler."},
+        {"term": "Nearness / Distance", "definition": "Nearness is the overlap of complete positions; distance is the cost of translating between them. Neither is travel."},
+        {"term": "Upper Order", "definition": "What stands above a Totality's definition or depth: a total lattice of definitions, or a depth passing through it."},
+        {"term": "Limit", "definition": "What stands outside every framework: outside (absolute non-relation), or the absolute (the one a cosmology names)."},
+        {"term": "Absolute", "definition": "The one that has no framework over it. It is not a tier above outside; it is the name for what is one and unrelated."}
+      ]
+    }
+  ]
+}

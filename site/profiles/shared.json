@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sample-wanderer",
+    "name": "Sample: the Wanderer",
+    "standing": ["3-C-High"],
+    "force": ["Multi-Galaxy level"],
+    "speed": ["Immeasurable"],
+    "durability": ["Multi-Galaxy level"],
+    "range": ["Universal"],
+    "stamina": ["Endless"],
+    "intelligence": ["Gifted"],
+    "hax": ["Spatial Manipulation", "Precognition", "Concept-Act"],
+    "resist": ["Mind Manipulation", "Time Stop"],
+    "weakness": "None at this standing",
+    "depth": "Depth: Reverie",
+    "notes": "A sample entry showing every field. Replace it with your own."
+  }
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="The Ladder">
+  <rect width="64" height="64" rx="14" fill="#0d0f13"/>
+  <g stroke="#c9a227" stroke-linecap="round" fill="none">
+    <path d="M24 14v36M40 14v36" stroke-width="4" opacity=".85"/>
+    <path d="M18 19h28M18 32h28M18 45h28" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+{
+  "title": "The VS Battles Wiki tiers",
+  "source": "vsbattles.fandom.com",
+  "note": "The wiki's own labels, lowest to highest, as its tier menu groups them. The names of each tier are the wiki's; see its Tiering System page.",
+  "groups": [
+    {"tier": "11", "labels": ["11-C", "11-B", "11-A"]},
+    {"tier": "10", "labels": ["10-C", "10-B", "10-A"]},
+    {"tier": "9", "labels": ["9-C", "9-B", "9-A"]},
+    {"tier": "8", "labels": ["8-C", "High 8-C", "8-B", "8-A"]},
+    {"tier": "7", "labels": ["Low 7-C", "7-C", "High 7-C", "Low 7-B", "7-B", "7-A", "High 7-A"]},
+    {"tier": "6", "labels": ["6-C", "High 6-C", "Low 6-B", "6-B", "High 6-B", "6-A", "High 6-A"]},
+    {"tier": "5", "labels": ["5-C", "Low 5-B", "5-B", "5-A", "High 5-A"]},
+    {"tier": "4", "labels": ["Low 4-C", "4-C", "High 4-C", "4-B", "4-A"]},
+    {"tier": "3", "labels": ["3-C", "3-B", "3-A", "High 3-A"]},
+    {"tier": "2", "labels": ["Low 2-C", "2-C", "2-B", "2-A"]},
+    {"tier": "1", "labels": ["Low 1-C", "1-C", "High 1-C", "Low 1-B", "1-B", "High 1-B", "Low 1-A", "1-A", "High 1-A"]},
+    {"tier": "0", "labels": ["0"]}
+  ]
+}

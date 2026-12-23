@@ -1,0 +1,18 @@
+{
+  "title": "The Power Scaling Wiki ladder",
+  "source": "power-scaling.com/tiering-system",
+  "note": "Kept for reference beside the Ladder. Lower numbers are stronger on this one.",
+  "tiers": [
+    {"tier": "11", "name": "Lower Dimensional", "sub": ["11-C point (0-D)", "11-B line (1-D)", "11-A plane (2-D)"]},
+    {"tier": "10", "name": "Mundane", "sub": ["10-C below average human", "10-B average human", "10-A athlete"]},
+    {"tier": "9", "name": "Structural", "sub": ["9-C street", "9-B wall", "9-A room / small building"]},
+    {"tier": "8", "name": "Urban", "sub": ["8-C building", "High 8-C large building", "8-B city block", "8-A multi-city block"]},
+    {"tier": "7", "name": "Nuclear", "sub": ["Low 7-C small town", "7-C town", "High 7-C large town", "Low 7-B small city", "7-B city", "7-A mountain", "High 7-A large mountain"]},
+    {"tier": "6", "name": "Tectonic", "sub": ["6-C island", "High 6-C large island", "Low 6-B small country", "6-B country", "High 6-B large country", "6-A continent", "High 6-A multi-continent"]},
+    {"tier": "5", "name": "Celestial", "sub": ["5-C moon", "Low 5-B small planet", "5-B planet", "5-A large planet", "High 5-A dwarf star"]},
+    {"tier": "4", "name": "Stellar", "sub": ["Low 4-C small star", "4-C star", "High 4-C large star", "4-B solar system", "4-A multi-solar system"]},
+    {"tier": "3", "name": "Cosmic", "sub": ["3-C galaxy", "3-B multi-galaxy", "3-A universe", "High 3-A infinite universe"]},
+    {"tier": "2", "name": "Macrocosmic", "sub": ["Low 2-C universe+ (4-D)", "2-C low multiverse", "2-B multiverse", "2-A multiverse+"]},
+    {"tier": "1", "name": "Extra Dimensional", "sub": ["Low 1-C 5-6-D", "1-C 7-9-D", "High 1-C 10-11-D", "Low 1-B 12-D", "1-B 13-D and above", "High 1-B infinite-D", "Low 1-A", "1-A", "High 1-A", "1-S extraverse"]}
+  ]
+}
