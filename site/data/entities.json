@@ -39,6 +39,110 @@
           "depth": "Above the Sequence; holds all Pillars and Great Old Ones under it",
           "notes": "Scaled from the Lord of Mysteries Fandom wiki page 'Original Creator'. The wiki gives no tier. The standing is our reading, not the wiki's.",
           "image": "assets/img/original-creator.webp"
+        },
+        {
+          "id": "tensura-rimuru-tempest",
+          "name": "Rimuru Tempest (Ultimate Slime, Chaos Creator)",
+          "kind": "character",
+          "standing": ["2-C-High", "3-A-Low"],
+          "force": [
+            "Information-destroying ultimate energy that destroys information itself (LN Vol 16 Ch 2); the same energy Veldanava used to create worlds (Vol 21 Epilogue)",
+            "Abyss Annihilation can tear down dimensions and wipe out stars if miscontrolled (Vol 15 Ch 5)",
+            "Light-speed, haki-cloaked Megiddo - Revised reaching past the material body; True Dragon superiority in every physical category (LN Vol 8.5 p. 157)",
+            "Existence points: 8,681,123 at True Dragon Release (Vol 16), 171,157,789 (Vol 16), 251,000,000+ (Vol 23); Disaster official, Catastrophe actual"
+          ],
+          "speed": [
+            "Light-speed attack (Megiddo - Revised)",
+            "Instant Motion, Teleport, Time Warp and Spacetime Connection via Spacetime Domination (Vol 16 Ch 2)",
+            "Acts in a stopped world by transferring existence between infons (Digital nature, Vol 19 Ch 4); Ciel's calculation-type powers raise reaction time (Vol 16)"
+          ],
+          "durability": [
+            "Multidimensional Barrier: 'Absolute Defense' against physical, elemental and emission attacks, above Uriel's Absolute Guard; adapts to analysed attacks (Vol 16)",
+            "Physical, spiritual, natural, abnormal-condition and pain nullification; holy-demonic attack resistance",
+            "True Dragons are unaffected by rule-enforcing abilities even with consent (Vol 19 Interlude)",
+            "Infinite Regeneration restores material, spiritual and astral bodies and the soul, and persists under spiritron suppression with more magicule input (Vol 7 Ch 6)",
+            "Caveat: Nihility Collapse damages Rimuru himself (Vol 21 Ch 3)"
+          ],
+          "range": [
+            "Infinite internal size of Imaginary Space (Vol 21 Epilogue)",
+            "Soul Gluttony ignores space and time for anything perceivable (Vol 19 Ch 4)",
+            "Interdimensional travel and Spacetime Connection; Argos stratospheric lenses with zero-latency data link; Universal Perception implied at tens of kilometres (Vol 6 Ch 1)"
+          ],
+          "stamina": [
+            "Very large magicule/EP pool (251,000,000+ in Vol 23), shared across parallel bodies with a 10% EP collateral per other body (Vol 14 Ch 4, Vol 15 Ch 1)",
+            "Nihility Collapse requires Ciel for full control and Imaginary Space to store its energy (Vol 16 Ch 2, Vol 21 Epilogue)"
+          ],
+          "intelligence": [
+            "Supergenius with an integrated Manas (Ciel) who takes on calculation-type powers and blocks mind or memory reading even by True Dragons",
+            "All of Creation reads any non-concealed, perceivable phenomenon with a basic understanding (Vol 1 Ch 1); Analytical Appraisal, Skill Creation, Duplication and Storage",
+            "Master swordsman trained by Hakurou, matching Veldanava in pure skill"
+          ],
+          "hax": [
+            "Information Manipulation / Information Erasure (Nihility Collapse, Vol 16 Ch 2)",
+            "Durability Negation via information-level attack; absorption of unstoppable attacks and indestructible objects by Imaginary Space (Vol 15 Ch 2, Vol 19 Ch 3-4, Vol 22 Ch 3)",
+            "Spatial Manipulation, Time Manipulation, Time Stop, Portal Creation (Spacetime Domination, Vol 16 Ch 2)",
+            "Dimensional Storage / Pocket World Creation: infinite, timeless Chaos World that cuts off information even from Parallel Existence (Vol 15 Epilogue, Vol 21 Epilogue)",
+            "Power Absorption / Soul Manipulation: Soul Gluttony instantly devours anything perceivable, ignoring space and time, including the soul; strong targets need weakening (Vol 19 Ch 4, Vol 23 Ch 3-5)",
+            "Forcefield Creation / Invulnerability (adaptive Multidimensional Barrier, Vol 16)",
+            "Regeneration (at least Low-Godly: material, spiritual, astral bodies and soul, Vol 7 Ch 6)",
+            "Immortality (Types 1, 3, 4: True Dragon resurrection, regeneration, reincarnation with full memories)",
+            "Abstract Existence / Digital nature: transfer of existence between infons in stopped time (Vol 19 Ch 4)",
+            "Shapeshifting / Body Control (Universal Shapeshift, Vol 17 Ch 2)",
+            "Duplication / Multilocation / Hive Mind (Multiple Parallel Existence, True Dragon Release, Vol 22 Ch 1, Vol 23 Ch 1)",
+            "Power Mimicry / Power Bestowal / Skill Creation (Shub-Niggurath, Vol 16 Ch 2, Vol 20 Ch 4)",
+            "Law Manipulation (held via Skill Storage/Duplication, Vol 5 Ch 5, Vol 6 Ch 2)"
+          ],
+          "resist": [
+            "Physical, spiritual, natural, abnormal-condition and pain nullification; holy-demonic attack resistance",
+            "Rule-enforcing abilities (True Dragon nature, Vol 19 Interlude)",
+            "Mind and memory reading, even by True Dragons (Ciel)",
+            "Stopped time (Digital nature); spiritron suppression of regeneration (Vol 7 Ch 6)"
+          ],
+          "weakness": "Nihility Collapse injures Rimuru himself and needs Ciel plus Imaginary Space storage (Vol 21 Ch 3, Epilogue). Soul Gluttony fails on strong living targets until they are weakened (Vol 19 Ch 4, Vol 23 Ch 5). Universal Perception is disrupted by magicule purification and oversaturation (Vol 7 Ch 6, Vol 19 Ch 1). Parallel Existence is not used to full potential (Vol 22 Ch 1) and costs 10% EP collateral. Rimuru is not the architect of the wider many-world foundation.",
+          "depth": "True Dragon (Ultimate slime), Special S, Digital nature, Manas host (Ciel), Catastrophe actual; not ranked against Standing",
+          "notes": "Scaled from the legit Tensei Shitara Slime Datta Ken Fandom wiki and its LN volume/chapter scan citations. 2-C-High (three overlapping aspects: spatiotemporal structure, information, law/concept; uncountable infinite Imaginary Space) is our Ladder reading, not a wiki tier. 3-A-Low is a reach caveat through shared infons, soul corridors and True Dragon Release, not command of the many worlds. Full write-up: research/scaling/03-rimuru-tempest.md.",
+          "image": "assets/img/rimuru-tempest.webp"
+        },
+        {
+          "id": "tensura-central-world",
+          "name": "Central World and Veldanava's Many Worlds",
+          "kind": "cosmology",
+          "standing": ["4-A-High", "3-B-High"],
+          "force": [
+            "Veldanava used Nihility Collapse to found the Central World and other Dimensions and Parallel Worlds, then established their laws (Veldanava Background, LN Vol 16 Epilogue, Vol 22 Prologue, Vol 23 Ch 5)",
+            "Central World's main planet withstands attacks that would destroy a star system (Central World, LN Vol 23 Ch 2)"
+          ],
+          "speed": [
+            "Interdimensional travel by key or the Heaven Tower; Samsara circulates souls across all Dimensions and all Worlds (Heavenly Star Palace, LN Vol 18 Ch 3; Veldanava)"
+          ],
+          "durability": [
+            "Central World is protected by Veldanava, Divine Tree, Heaven Tower, Mediators, Demon Lords and Chosen Heroes; it heals dimensional ruptures quickly (LN Vol 16 Epilogue, Vol 18 Ch 3-4, Vol 20 Ch 1)",
+            "Heavenly Star Palace is isolated from all other universes yet adjacent to them (LN Vol 18 Ch 3)"
+          ],
+          "range": [
+            "Central World, other material and spiritual worlds (Elemental Realm, Daemon Realm, Earth), other Chaos worlds (Imaginary Space), Parallel Worlds of other Dimensions, and the Heavenly Star Palace"
+          ],
+          "stamina": [
+            "Sustained by Veldanava's foundational laws and the cycle of Samsara; no stated end to the architecture"
+          ],
+          "intelligence": [
+            "Veldanava, the Seven Angels of Origin, the Mediators and the Manas-level administrators govern law and order across the worlds (LN Vol 18 Ch 1, Vol 16 Prologue)"
+          ],
+          "hax": [
+            "Information-level creation and destruction (Nihility Collapse, Veldanava)",
+            "Law Manipulation and law establishment across worlds (LN Vol 18 Ch 1)",
+            "Samsara: reincarnation and soul circulation across all Dimensions and Worlds",
+            "Pocket world and infinite containment (Imaginary Space, LN Vol 21 Epilogue)",
+            "Interdimensional isolation and adjacency (Heavenly Star Palace, LN Vol 18 Ch 3)"
+          ],
+          "resist": [
+            "True Dragons are immune to rule-enforcing abilities even with consent (LN Vol 19 Interlude)",
+            "Central World's main planet withstands star-system-destroying attacks (LN Vol 23 Ch 2)"
+          ],
+          "weakness": "The exact number of Dimensions and Parallel Worlds is never given. Veldanava gave up most of his power, split into creator and destroyer wills, and was eventually devoured by Ivaragé/Luvelgé, so the founding side is not an unbroken standing above the worlds.",
+          "depth": "Frame: many Settings with a judging side (laws, Seven Angels of Origin, Mediators, Samsara) and a Center (Veldanava, Heavenly Star Palace); 4-C is also readable from the Center, and no 5 is claimed",
+          "notes": "Scaled from the Tensei Shitara Slime Datta Ken Fandom wiki pages 'World', 'Central World', 'Heavenly Star Palace', 'Veldanava' and 'True Dragon'. 4-A-High is our Ladder reading of the whole architecture, gathering the 3-B-High collection of Veldanava's worlds; it is not a wiki tier. Full write-up: research/scaling/03-rimuru-tempest.md.",
+          "image": "assets/img/central-world.webp"
         }
       ]
     }
