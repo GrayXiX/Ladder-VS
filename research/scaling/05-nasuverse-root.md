@@ -42,6 +42,9 @@ standings below are our reading under `00-ladder-draft.md`,
   Remnant* Salem Section 8: Final Knot; *Cosmos in the Lostbelt* Imaginary
   Scramble, Great Void Sea Battle Idle Talk 1 and 3, Final Act.
 
+Short forms used below: *FGO* = *Fate/Grand Order*, *KnK* = *Kara no Kyoukai*,
+*Mahoyo* = *Mahoutsukai no Yoru*; Ch = Chapter, § = Section.
+
 ## 2. What is one world in it
 
 The lowest unit is **one planet with its covering layers of reality**, not one
@@ -229,8 +232,8 @@ what is unnameable in itself, not a named entity occupying a place in a world.
 and `tiers.json` define `8-B` as "the one that has no framework over it; the
 name for what is one and unrelated", with no grades and no `+`. The Root is
 outside the World and outside time, prior to all phenomena and every framework,
-a member of nothing and the origin and return of all things; no framework stands
-over it. It is **not `8-A`**: `8-A` (Relative) is "supreme within one Setting
+a member of no framework and the origin and return of all things; no framework
+stands over it. It is **not `8-A`**: `8-A` (Relative) is "supreme within one Setting
 or Frame: no framework over it inside that whole", which describes an immanent
 named ultimate *of* a world. Compare `lotm-original-creator`: that being is
 `8-A-Low` because it "fused himself completely into the universe and made up
