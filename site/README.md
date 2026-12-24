@@ -57,8 +57,8 @@ imported as JSON. Every field except the name can hold several values: a
 character can have more than one standing, speed or hax. Nothing is sent
 anywhere.
 
-Shared profiles are read-only entries in `profiles/shared.json`. Edit that file
-in the repo and every visitor sees them; the sample in it shows the format.
+Shared profiles are read-only entries in `data/entities.json`. Edit that file
+in the repo and every visitor sees them; the entries there show the format.
 
 ## Status
 

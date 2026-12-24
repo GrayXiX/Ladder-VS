@@ -19,12 +19,16 @@ The wiki uses they/them for Rimuru. This profile follows that convention.
 ## 2. The cosmology in one paragraph
 
 Veldanava, the first True Dragon, awoke as a formless omnipotent and omniscient Will
-in a world with no beginning or end, then split into creator and destroyer wills
-and used the information-destroying energy later called Nihility Collapse to found
-the Central World and a number of other Dimensions and Parallel Worlds, with laws,
-the Seven Angels of Origin, Mediators and a soul cycle (Samsara) circulating souls
-through all of them (`Veldanava`, Background, citing `LN Vol 16 Epilogue`,
-`Vol 22 Prologue`, `Vol 23 Ch 5`, `Vol 18 Ch 1`). The Central World is one Chaos
+in a world with no beginning or end, then split into creator and destroyer wills.
+He used the information-destroying energy later called Nihility Collapse in the
+initial act of world creation (`LN Vol 21 Epilogue`) and the miracle Beginning Eden
+to found the Central World, losing access to Nihility Collapse and to his
+omniscience and omnipotence in doing so (`Beginning Eden`, `LN Vol 23 Ch 4`).
+Afterwards he created other Dimensions, the Worlds inside them and the laws that
+govern them without the exact mechanism being stated, establishing the Seven
+Angels of Origin to manage that Order and a soul cycle (Samsara) circulating souls
+through all Dimensions and all Worlds (`Veldanava`, Background, citing
+`LN Vol 16 Epilogue`, `Vol 22 Prologue`, `Vol 23 Ch 5`, `Vol 18 Ch 1`). The Central World is one Chaos
 World blending material and spiritual properties; other worlds are material
 (such as Earth), spiritual (Elemental Realm, Daemon Realm) or chaotic (Imaginary
 Space) (`World`; `Central World`). The Heavenly Star Palace is a sphere under
@@ -38,7 +42,7 @@ energy and an infinite world of his own.
 
 ## 3. Standing
 
-**`2-C-High`**, with a **`3-A-Low`** reach caveat.
+**`2-C-High`** (plain).
 
 Reading:
 - **Tier 2 (Setting), not Tier 1 (Local).** Rimuru does not merely act in a
@@ -60,26 +64,28 @@ Reading:
   (`Imaginary Space`, `LN Vol 21 Epilogue`), so the bracket is taken at its
   uncountable end. It is not `+`: Rimuru's held world does not have a proper
   class of content with its own nested multiverses, which is the `2-D+` rule.
-- **Caveat `3-A-Low`.** Rimuru's reach is not closed inside one world. His
-  information-level hax, soul corridors, Ciel's infon-based processing,
-  interdimensional travel, and True Dragon Release (loaning the power of Veldora,
-  Velgrynd, Velzard and Velgaia) connect him to a few settings sharing one
-  foundation: the Central World, the Elemental and Daemon Realms, and the
-  Heavenly Star Palace (`LN Vol 18 Ch 3`, `Vol 23 Ch 1`). He never creates or
-  governs the collection as a whole. That belongs to Veldanava, whose founded
-  architecture (many worlds + a judging and centering side) is placed as
-  `4-A-High` in the companion cosmology profile. `3-A-Low` is a reach note, not
-  a claim that Rimuru commands the many worlds.
+- **No Tier 3 caveat.** An earlier draft carried a `3-A-Low` reach caveat through
+  shared infons, soul corridors and True Dragon Release. Under the strict reading
+  it is dropped: `3-A-Low` means "one setting" of a cluster, so it adds nothing
+  beyond `2-C-High`; reaching a few settings would be plain `3-A`, yet none of
+  the cited pages shows Rimuru acting in the Elemental Realm, Daemon Realm or
+  Heavenly Star Palace (entry to the last is by a special key or the Heaven Tower
+  guarded by Dagruel; `Heavenly Star Palace`, `LN Vol 18 Ch 3`). Rimuru acts
+  inside the Central World and holds his own Imaginary Space; sealing Luvelgé
+  (who had sought to destroy the Multiverse) is an act of that containment, not
+  reach over the many-world collection. Veldanava's founded architecture (many
+  Settings + judging side + Center) is placed at `4-A+` in the companion
+  cosmology profile.
 
 ## 4. Profile block
 
 | Field | Reading |
 |---|---|
-| **Standing** | `2-C-High` (`3-A-Low` reach caveat) |
+| **Standing** | `2-C-High` (plain) |
 | **Force** | Information-destroying ultimate energy (Nihility Collapse) capable of destroying information itself; Veldanava used the same energy to create worlds (`LN Vol 16 Ch 2`, `Vol 21 Epilogue`). Abyss Annihilation can tear down dimensions and wipe out stars if miscontrolled (`LN Vol 15 Ch 5`). Megiddo - Revised delivers a light-speed, haki-cloaked beam that reaches past the material body (`Megiddo`). True Dragons are overwhelmingly superior in physical strength, mana, computation, magicule quantity, defence, offence and speed (`LN Vol 8.5 p. 157`). Existence points rise from 8,681,123 at True Dragon Release (`Vol 16`) to 171,157,789 (`Vol 16`) and 251,000,000+ (`Vol 23`). Official threat rating Disaster, actual Catastrophe. |
 | **Speed** | Attack at the speed of light (Megiddo - Revised). Instant Motion, Teleport, Time Warp and Spacetime Leap through Spacetime Domination (`LN Vol 16 Ch 2`). Acts inside a stopped world by transferring existence between infons as a Digital nature (`LN Vol 19 Ch 4`); Ciel's absorbed calculation-type powers raise reaction time (`End of the Game`). No scan-backed claim of infinite or omnipresent speed. |
 | **Durability** | Multidimensional Barrier gives "Absolute Defense", foolproof against physical, elemental and emission-type attacks and above Uriel's Absolute Guard; analysed attacks can be blocked by adjusting the barrier (`LN Vol 16`). Six current tolerances: Physical Attack Nullification, Spiritual Attack Nullification, Natural Effects Nullification, Abnormal Condition Nullification, Pain Nullification and Holy-Demonic Attack Resistance (`Abilities & gear`). True Dragons are unaffected by rule-enforcing abilities even when they consent (`LN Vol 19 Interlude`). Infinite Regeneration restores material, spiritual and astral bodies and the soul, and keeps working under spiritron interference with greater magicule input (`LN Vol 7 Ch 6`). Caveat: Nihility Collapse damages Rimuru himself (`LN Vol 21 Ch 3`). |
-| **Range** | Infinite internal size of Imaginary Space (`LN Vol 21 Epilogue`); Soul Gluttony ignores space and time for anything Rimuru can perceive (`LN Vol 19 Ch 4`); Spacetime Connection/Teleport and interdimensional travel (Heavenly Star Palace, Elemental/Daemon Realm); Argos surveillance via stratospheric water lenses with zero-latency data link (`Megiddo/Argos`). Ordinary perception (Universal Perception) is implied at tens of kilometres (`LN Vol 6 Ch 1`). Wide but not unbounded: strong targets still have to be weakened before they can be devoured. |
+| **Range** | Infinite internal size of Imaginary Space (`LN Vol 21 Epilogue`); Soul Gluttony ignores space and time for anything Rimuru can perceive (`LN Vol 19 Ch 4`); Spacetime Connection/Teleport through Spacetime Domination (`LN Vol 16 Ch 2`); Argos surveillance via stratospheric water lenses with zero-latency data link (`Megiddo/Argos`). Ordinary perception (Universal Perception) is implied at tens of kilometres (`LN Vol 6 Ch 1`). Wide but not unbounded: strong targets still have to be weakened before they can be devoured. |
 | **Stamina** | Very large and renewable magicule/EP pool (see Force), shared across parallel bodies with a 10% collateral per other body (`Parallel Existence`, `LN Vol 14 Ch 4`, `Vol 15 Ch 1`). Nihility Collapse requires Ciel (a Manas) for full control and Imaginary Space to store its energy (`LN Vol 16 Ch 2`, `Vol 21 Epilogue`). No shown exhaustion ceiling in the cited volumes, but the pool is finite and accounted for, not inexhaustible by definition. |
 | **Intelligence** | Supergenius with an integrated Manas, Ciel, who absorbs calculation-type powers and protects Rimuru's deep psyche from mind or memory reading even by True Dragons (`Ciel`, `Abilities & gear`). All of Creation gains information on any non-concealed, perceivable phenomenon the user basically understands (`LN Vol 1 Ch 1`); Analytical Appraisal, Skill Analysis, Skill Creation, Duplication and Storage turn that data into new abilities (`LN Vol 16 Ch 2`). Master swordsman trained by Hakurou, matching Veldanava in pure skill (`Abilities & gear`). |
 | **Hax / Abilities** | See section 5, typed and cited. |
@@ -172,16 +178,22 @@ True Dragon Release (`LN Vol 23 Ch 1`) loans back the energy of Veldora,
 Velgrynd and Velzard (and Velgaia by Nucleation) and can be undone regardless of
 the dragon's consent, after which the energy returns to Rimuru. That is a
 temporary, reversible pooling of the four True Dragons' power, cited as part of
-Rimuru's Force and `3-A-Low` reach caveat, not as permanent ownership of their
+Rimuru's Force, not as reach over other Settings or permanent ownership of their
 worlds.
 
 ## 7. Open points
 
 - The exact number of Veldanava's Dimensions and Parallel Worlds is never given,
-  so the wider cosmology's Collection bracket (`3-B` vs `3-A`) is a read, not a
-  stated count; its judging and centering side is explicit (Seven Angels of
-  Origin, Mediators, Samsara, Heavenly Star Palace, Veldanava), which is why the
-  cosmology card is placed at Frame `4-A-High`.
+  so the wider cosmology's Collection bracket (`3-B-High`) is a read of "myriad
+  of other worlds" and "all Dimensions and all Worlds", not a stated count; its
+  judging and centering side is explicit (laws, Seven Angels of Origin with
+  Administrative Authority, Mediators, Samsara, Heavenly Star Palace, Veldanava),
+  which is why the cosmology card is placed at `4-A+` ("both as one"), with
+  `3-B-High` beneath and `4-C` readable from the Center. `4-D` is not claimed
+  because the Frame turning back toward its source (`4-B Interior`) is weakly
+  evidenced; no Tier 8 is claimed because the primordial Will gave up its
+  omnipotence on creating and Veldanava is permanently dead. All seven Angels of
+  Origin are corrupted (`LN Vol 16 Ch 1`).
 - No scan in this set establishes regeneration from complete body/mind/soul
   erasure, so Mid-Godly is withheld.
 - No scan in this set establishes speed beyond light for physical travel, so

@@ -238,11 +238,11 @@ Names follow `01-hax-index.md`; type schemes follow `site/data/hax-types.json`.
   existence can surpass" (`Cite Book|2|1090`). The `lotm-original-creator` card
   is now **`2-C+`**: the bracket's limit inside the three-Aspect Setting, with
   `2-D+` and `3-A-Low` dropped, and `8-B` withheld per §4.
-- **Rimuru Tempest (`2-C-High`, `3-A-Low`).** Rimuru's bracket and grade coincide
-  with the Lord of Mysteries universe's standing (`2-C-High`), while the
-  Original Creator stands at that bracket's limit (`2-C+`) as the Setting's
-  Exception. Rimuru remains far below the Original Creator, and below Veldanava
-  in his own setting (`03-rimuru-tempest.md`).
+- **Rimuru Tempest (`2-C-High`).** Rimuru's standing coincides with the Lord of
+  Mysteries universe's standing (`2-C-High`), while the Original Creator stands
+  at that bracket's limit (`2-C+`) as the Setting's Exception. Rimuru remains
+  below the Original Creator, and below Veldanava in his own setting
+  (`03-rimuru-tempest.md`).
 
 ## 8. Open points
 

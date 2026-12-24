@@ -99,7 +99,7 @@
           "id": "tensura-rimuru-tempest",
           "name": "Rimuru Tempest (Ultimate Slime, Chaos Creator)",
           "kind": "character",
-          "standing": ["2-C-High", "3-A-Low"],
+          "standing": ["2-C-High"],
           "force": [
             "Information-destroying ultimate energy that destroys information itself (LN Vol 16 Ch 2); the same energy Veldanava used to create worlds (Vol 21 Epilogue)",
             "Abyss Annihilation can tear down dimensions and wipe out stars if miscontrolled (Vol 15 Ch 5)",
@@ -155,16 +155,16 @@
           ],
           "weakness": "Nihility Collapse injures Rimuru himself and needs Ciel plus Imaginary Space storage (Vol 21 Ch 3, Epilogue). Soul Gluttony fails on strong living targets until they are weakened (Vol 19 Ch 4, Vol 23 Ch 5). Universal Perception is disrupted by magicule purification and oversaturation (Vol 7 Ch 6, Vol 19 Ch 1). Parallel Existence is not used to full potential (Vol 22 Ch 1) and costs 10% EP collateral. Rimuru is not the architect of the wider many-world foundation.",
           "depth": "True Dragon (Ultimate slime), Special S, Digital nature, Manas host (Ciel), Catastrophe actual; not ranked against Standing",
-          "notes": "Scaled from the legit Tensei Shitara Slime Datta Ken Fandom wiki and its LN volume/chapter scan citations. 2-C-High (three overlapping aspects: spatiotemporal structure, information, law/concept; uncountable infinite Imaginary Space) is our Ladder reading, not a wiki tier. 3-A-Low is a reach caveat through shared infons, soul corridors and True Dragon Release, not command of the many worlds. Full write-up: research/scaling/03-rimuru-tempest.md.",
+          "notes": "Scaled from the legit Tensei Shitara Slime Datta Ken Fandom wiki and its LN volume/chapter scan citations. 2-C-High (three overlapping aspects: spatiotemporal structure, information, law/concept; uncountable infinite Imaginary Space) is our Ladder reading, not a wiki tier. The former 3-A-Low reach caveat is dropped under the strict reading: Rimuru acts inside the Central World and commands his own Imaginary Space, but no cited page shows him acting across the Elemental Realm, Daemon Realm or Heavenly Star Palace, nor reaching Veldanava's collection of Settings as a whole. Full write-up: research/scaling/03-rimuru-tempest.md.",
           "image": "assets/img/rimuru-tempest.webp"
         },
         {
           "id": "tensura-central-world",
           "name": "Central World and Veldanava's Many Worlds",
           "kind": "cosmology",
-          "standing": ["4-A-High", "3-B-High"],
+          "standing": ["4-A+", "3-B-High"],
           "force": [
-            "Veldanava used Nihility Collapse to found the Central World and other Dimensions and Parallel Worlds, then established their laws (Veldanava Background, LN Vol 16 Epilogue, Vol 22 Prologue, Vol 23 Ch 5)",
+            "Veldanava used Nihility Collapse in the initial act of world creation and Beginning Eden to found the Central World, after which he created other Dimensions, their Worlds and their laws without the exact mechanism stated; he then established the Seven Angels of Origin to manage that Order (Veldanava Background, LN Vol 21 Epilogue, Vol 23 Ch 4, Vol 16 Epilogue)",
             "Central World's main planet withstands attacks that would destroy a star system (Central World, LN Vol 23 Ch 2)"
           ],
           "speed": [
@@ -181,7 +181,7 @@
             "Sustained by Veldanava's foundational laws and the cycle of Samsara; no stated end to the architecture"
           ],
           "intelligence": [
-            "Veldanava, the Seven Angels of Origin, the Mediators and the Manas-level administrators govern law and order across the worlds (LN Vol 18 Ch 1, Vol 16 Prologue)"
+            "Veldanava's laws, the Seven Angels of Origin (each holding Administrative Authority), the Mediators and Samsara govern law and soul circulation across the worlds (LN Vol 16 Epilogue, Ch 2, Prologue; Vol 18 Ch 1)"
           ],
           "hax": [
             "Information-level creation and destruction (Nihility Collapse, Veldanava)",
@@ -194,9 +194,9 @@
             "True Dragons are immune to rule-enforcing abilities even with consent (LN Vol 19 Interlude)",
             "Central World's main planet withstands star-system-destroying attacks (LN Vol 23 Ch 2)"
           ],
-          "weakness": "The exact number of Dimensions and Parallel Worlds is never given. Veldanava gave up most of his power, split into creator and destroyer wills, and was eventually devoured by Ivaragé/Luvelgé, so the founding side is not an unbroken standing above the worlds.",
-          "depth": "Frame: many Settings with a judging side (laws, Seven Angels of Origin, Mediators, Samsara) and a Center (Veldanava, Heavenly Star Palace); 4-C is also readable from the Center, and no 5 is claimed",
-          "notes": "Scaled from the Tensei Shitara Slime Datta Ken Fandom wiki pages 'World', 'Central World', 'Heavenly Star Palace', 'Veldanava' and 'True Dragon'. 4-A-High is our Ladder reading of the whole architecture, gathering the 3-B-High collection of Veldanava's worlds; it is not a wiki tier. Full write-up: research/scaling/03-rimuru-tempest.md.",
+          "weakness": "The exact number of Dimensions and Parallel Worlds is never given. All seven Angels of Origin are corrupted ('not a single uncorrupted Original remains', LN Vol 16 Ch 1), so the judging side is damaged. Veldanava gave up his omnipotence and omniscience in creating (Beginning Eden, LN Vol 23 Ch 4), split into creator and destroyer wills, and was permanently devoured by Ivaragé/Luvelgé, so no absolute stands over the Frame.",
+          "depth": "Frame: many Settings with a judging side (laws, Seven Angels of Origin, Mediators, Samsara) and a Center (Veldanava, Heavenly Star Palace); 4-C is also readable from the Center, and no 5 or 8 is claimed",
+          "notes": "Scaled from the Tensei Shitara Slime Datta Ken Fandom wiki pages 'World', 'Central World', 'Heavenly Star Palace', 'Veldanava', 'Beginning Eden', 'Seven Angels of Origin' and 'True Dragon'. 4-A+ ('both as one': the settings and what judges them) is our Ladder reading of the whole architecture, gathering the 3-B-High collection of Veldanava's worlds; it is not a wiki tier. No Tier 8: the primordial formless Will was omnipotent/omniscient 'essentially the world itself' but gave that up on creating, and Veldanava is permanently dead. Full write-up: research/scaling/03-rimuru-tempest.md.",
           "image": "assets/img/central-world.webp"
         }
       ]
