@@ -160,8 +160,8 @@ The relative order of 7-A and 7-B is Open.
 
 | Bracket | Plain | Grades |
 |---|---|---|
-| 8-A Outside | outside every framework, absolute non-relation | Low: outside one framework. Plain: outside every framework. High: absolute non-relation |
-| 8-B Absolute | the absolute, where a cosmology names one | No grades. A `+` would claim something beyond the absolute |
+| 8-A Relative | supreme within one Setting or Frame: no framework over it inside that whole | Low: supreme within one Setting. Plain: supreme within one Setting or Frame. High: supreme within one Frame or totality |
+| 8-B Absolute | the one that has no framework over it; the name for what is one and unrelated | No grades. A `+` would claim something beyond the absolute |
 
 ## 5. How to place a cosmology
 
@@ -172,7 +172,7 @@ The relative order of 7-A and 7-B is Open.
 5. For each rung, ask what is taken: a part, the whole, both sides, or the limit.
 6. Write the highest tier the cosmology as a whole reaches, with its bracket and grade, and record the lower ones it includes.
 
-A single-world cosmology is 2. A multiverse of worlds is 3 or 4. A cosmology with a framework above its worlds is 4. A cosmology that holds every possible world-space is 5. A cosmology with a definitional order above that is 7. A cosmology with an absolute is 8-B.
+A single-world cosmology is 2. A multiverse of worlds is 3 or 4. A cosmology with a framework above its worlds is 4. A cosmology that holds every possible world-space is 5. A cosmology with a definitional order above that is 7. An immanent named ultimate supreme within one Setting or Frame is 8-A (Relative); 8-B (Absolute) is reserved for what has no framework over it, 'one and unrelated', with no grades.
 
 ## 6. How to place a being
 

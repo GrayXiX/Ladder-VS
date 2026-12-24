@@ -7,6 +7,8 @@
     String(value ?? "").replace(/[&<>"']/g, (c) =>
       ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])
     );
+  const standingText = (v) =>
+    esc(Array.isArray(v) && v.length ? v.join(" · ") : (v || "unplaced"));
 
   let TIERS = [];
   let FRAMEWORK = null;
@@ -275,7 +277,7 @@
         </div>
         <div class="entity-footer">
           <h3>${esc(e.name)}</h3>
-          <div class="standing">${esc(e.standing || "unplaced")}</div>
+          <div class="standing">${standingText(e.standing)}</div>
           <div class="kind">${esc(kind === "cosmology" ? "Cosmology" : "Character")}</div>
         </div>
       </article>`;
@@ -377,7 +379,7 @@
       <article class="profile${shared ? " shared" : ""}">
         ${shared ? '<span class="tag">shared</span>' : `<button class="del" data-id="${esc(p.id)}" title="Delete">delete</button>`}
         <h3>${esc(p.name)}</h3>
-        <div class="standing">${esc(p.standing || "unplaced")}</div>
+        <div class="standing">${standingText(p.standing)}</div>
         <dl>
           ${rows.map(([k, v]) => `<dt>${k}</dt><dd>${chipList(v)}</dd>`).join("")}
           ${p.weakness ? `<dt>Weakness</dt><dd>${esc(p.weakness)}</dd>` : ""}

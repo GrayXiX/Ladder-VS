@@ -188,8 +188,9 @@ carries occurrence has no time of its own to put it in.
 **The separate times.** Each Setting has its own time, because time is an Aspect
 of its own spatiotemporal structure and its history is its own thread. There is
 no one time holding all Settings: two times are separate when they belong to
-different maximal wholes, and no third time contains both. In the grain this
-separation is instantiation-identity, not a gap in a single time. Within one
+different maximal wholes, and no third time contains both. Where a substrate of
+instantiation individuates Expanses, this separation is instantiation-identity,
+not a gap in a single time. Within one
 Setting, the dimensionality is a basis and can be transfinite, so one world can
 have more than one temporal axis: separate times inside one time.
 

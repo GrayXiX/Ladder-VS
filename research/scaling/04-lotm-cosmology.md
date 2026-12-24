@@ -113,7 +113,7 @@ universe proper-class content or nested multiverses of Settings.
   Contagion (`Laws of Mysticism`) are laws *within* its mysticism, not a
   definitional order over every possible world-space.
 
-## 4. The ultimate within the Setting, and why not Tier 8
+## 4. The ultimate within the Setting: 8-A-Low, not 8-B
 
 `Original Creator` states: "The Original Creator represents the ultimate,
 chaos, beginning and end, the unknowable and undiscussable. **No existence can
@@ -129,40 +129,42 @@ encountering Him (`Cite Book|2|1089`), and the indestructible Mother Goddess of
 Depravity can still be undone by Him who makes the impossible happen
 (`Cite Book|2|1161`, `Cite Book|2|1164`).
 
-That is ultimacy **inside** this one Setting, not a Tier 8 Limit. Tier 8 is
-"Stands outside every framework" (`00-ladder-draft.md`, §3), and
-`02-definitions.md` §6 defines the Absolute as "the one that has no framework
-over it... the name for what is one and unrelated." The Original Creator is one,
-but it is neither unrelated nor free of a framework: it "fused himself
-completely into the universe and made up all of existence" (`Cite Book|1|18`),
-and His indestructible spiritual imprint resides within all Sefirot,
-Uniquenesses and Beyonder Characteristics (`Cite Book|1|1261`,
-`Cite Book|1|1271`). It is bound by its own Division and Convergence instincts
-and the bottom-layer rules of Disorder and Madness (`Cite Book|2|1090`,
-`Cite Book|1|1193`, `Cite Book|2|1118`), and even Pillars can only mitigate Fate
+That is ultimacy **inside** this one Setting: under the corrected Tier 8,
+`8-A` is **Relative** ("supreme within one Setting or Frame: no framework over
+it inside that whole"), with `8-A-Low` = "supreme within one Setting". "No
+existence can surpass this level, and this level can only have one being"
+(`Cite Book|2|1090`) is exactly that position, so the Original Creator carries
+**`8-A-Low`** alongside its reach label.
+
+`8-B` is withheld. `02-definitions.md` §6 and `tiers.json` define the Absolute
+as "the one that has no framework over it... the name for what is one and
+unrelated", with no grades. The Original Creator is one, but it is neither
+unrelated nor free of a framework: it "fused himself completely into the
+universe and made up all of existence" (`Cite Book|1|18`), and His
+indestructible spiritual imprint resides within all Sefirot, Uniquenesses and
+Beyonder Characteristics (`Cite Book|1|1261`, `Cite Book|1|1271`). It is bound
+by its own Division and Convergence instincts and the bottom-layer rules of
+Disorder and Madness (`Cite Book|2|1090`, `Cite Book|1|1193`,
+`Cite Book|2|1118`), and even Pillars can only mitigate Fate
 (`Cite Book|1|1241`, `Cite Book|2|1118`). His will weakens in slumber and He is
-split into personas, but His Spirit remains indestructible and seeks to reawaken
-(`Cite Book|1|1271`); when the Fourth Pillar brings about the end of the
-universe, the Chaos Primogenitor becomes the nascent Original Creator of the
+split into personas, but His Spirit remains indestructible and seeks to
+reawaken (`Cite Book|1|1271`); when the Fourth Pillar brings about the end of
+the universe, the Chaos Primogenitor becomes the nascent Original Creator of the
 next universe — a distinct being, not a second ultimate of this one
-(`Chaos Primogenitor`, `Cite Book|2|1156-1157`, `Cite Wechat|coi|19`).
+(`Chaos Primogenitor`, `Cite Book|2|1156-1157`, `Cite Wechat|coi|19`). The old
+sentence in §5 of `00-ladder-draft.md` ("A cosmology with an absolute is 8-B")
+has been corrected to match this strict reading.
 
-So `8-B` is withheld, even though §5 of `00-ladder-draft.md` says "A cosmology
-with an absolute is 8-B": that sentence is read together with the Terms'
-requirement that the Absolute be "one and unrelated" with "no framework over
-it", which an immanent exception to one world's rules does not satisfy.
-`8-A` is likewise withheld: nothing here is outside every framework in absolute
-non-relation.
-
-**Cosmology standing:** **`2-C-High`**. The Original Creator's own standing as a
-being is **`2-C+`** — all three Aspects exhausted and the bracket's limit,
-touching `2-D`, still inside the one Setting.
+**Cosmology standing:** **`2-C-High`**; no Tier 3–8 for the setting as such.
+**Original Creator's standing:** **`2-C+`** (all three Aspects exhausted and the
+bracket's limit, touching `2-D`) **+ `8-A-Low`** (supreme within that one
+Setting). The 8-A-Low belongs to the being, not to the cosmology card.
 
 ## 5. Cosmology profile block
 
 | Field | Reading |
 |---|---|
-| **Standing** | `2-C-High` (three Aspects, uncountable end); no Tier 3–8 |
+| **Standing** | `2-C-High` (three Aspects, uncountable end); no Tier 3–8 for the cosmology. Its immanent ultimate carries `2-C+` + `8-A-Low` on the character card. |
 | **Force** | One universe founded from Primordial Chaos and divided into three overlapping planes; the Original Creator is its maker and destroyer and can make the impossible happen (`Cite Book|1|18`, `Cite Book|1|1261`, `Cite Book|2|1089`). Great Old Ones directly represent aspects of the universe; Reality-bound symbolisms have a star-system-scale immediate effect that spreads over time (`Cite Book|1|1370`, `Cite Book|2|1165`). |
 | **Speed** | The Spirit World does not distinguish directions and past, present and future can intersect there, so travel and information retrieval across it need not follow ordinary spatial order (`Cite Book|1|387`). No scan-backed claim of a speed statistic beyond that. |
 | **Durability** | Reality is the foundation of the universe and would eternally exist unless everything ended; the Mother Goddess of Depravity as its Pillar is Indestructible except before the Original Creator, the Fourth Pillar, or an overextended Chaos Primogenitor (`Cite Book|2|1164`, `Cite Book|2|1161`). Sefirot and Uniquenesses cannot be divided, copied or destroyed except by the Original Creator (`Cite Book|2|1089`). |
@@ -172,7 +174,7 @@ touching `2-D`, still inside the one Setting.
 | **Hax / Abilities** | See section 6. |
 | **Resist** | Reality resists and dissipates Mysticism (`Cite Wechat|giant_formulas|25`); the indestructibility of Reality's Pillar and the indivisibility/indestructibility of Sefirot and Uniquenesses hold against all but the named exceptions (`Cite Book|2|1161`, `Cite Book|2|1089`); Pillars' wills cannot be shattered even by another Pillar (`Cite Wechat|justiciar_abilities|11`). |
 | **Weakness** | Disorder and Madness are bottom-layer rules from the Original Creator that even Pillars can only mitigate, not escape (`Cite Book|1|1193`, `Cite Book|1|1387`, `Cite Book|2|1118`, `Cite Book|2|1169`); Fate remains unmastered even by its own Goddess (`Cite Book|2|1171`); the Law of Convergence pulls high-ranked fragments back toward the Original Creator (`Cite Book|1|1272`, `Cite Book|1|1369`); the Astral Barrier, formed from a fading will, is deteriorating (`Cite Book|2|1090`). The absolute is asleep and split. |
-| **Depth / Type** | Three overlapping fundamental planes plus attached realms; nine Sefirot, sixteen Uniquenesses, 22 Pathways, three Pillars and a hidden Fourth Pillar; one immanent named absolute. Not ranked against Standing. |
+| **Depth / Type** | Three overlapping fundamental planes plus attached realms; nine Sefirot, sixteen Uniquenesses, 22 Pathways, three Pillars and a hidden Fourth Pillar; one immanent named ultimate (`8-A-Low` on the Original Creator's card). Not ranked against Standing. |
 
 ## 6. Hax profile (general names, defined types)
 
