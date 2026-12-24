@@ -220,39 +220,294 @@
         },
         {
           "id": "grain-ops-first-layer",
-          "name": "The Grain — First Layer (OPS)",
+          "name": "The OPS — First Layer (Olyvium)",
           "kind": "cosmology",
           "standing": [],
           "force": [
-            "Carries raw: the layer of actualities, not a force scale"
+            "Constituted by NM (Nonmeta-Mathematics), the substrate categorially prior to mathematics; NM instantiates, the OPS is what has been instantiated",
+            "Holds infinon-many complete Expanses, each an Instantiation differing only in NM instantiation-identity",
+            "Two exhaustive kinds of instantiated actuality: Domain M (mathematical structures) and Domain MM (meta-mathematical actualities); no third kind"
           ],
           "speed": [
-            "Nothing sequential in its structural index: an address is not a moment"
+            "Fixation holds each Letter's causal thread as its only history; the structural index is not sequential"
           ],
           "durability": [
-            "Two kinds of actuality; no third kind is added by higher layers of holding"
+            "Every consistent mathematical structure and every meta-mathematical account of them, plus the Twilight Ground holding the inconsistent ones"
           ],
           "range": [
-            "The Expanse: actualities, the atlas and the bands; Provinces, tracts, Chambers, Letters, Cradles and Inscriptions"
+            "Three aspects: Provinces (4 Reaches x 8 Schools = 32, each with infinitely many Letters), Tribunal (4 Benches x 8 Voices = 32 Chambers), and Communion",
+            "Nine bands: Material, Primal, Specular, Informational, Notional, Empyrean, Malefic, Twisted, Abyssal; atlas, Cradles and the one Unvoided Realm"
           ],
           "stamina": [
-            "Sustained by the Nexus of Manifestation (NM), which instantiates actualities"
+            "Five Antrum Founts in the Center, one per Foundational Given, holding the infinon-many Instantiations together as one OPS"
           ],
           "intelligence": [
-            "Three Properties and Unique-Ness carried raw: Symbolism, Abstract-Ness, Individuality, Unique-Ness"
+            "Symbolism, Abstract-Ness and Individuality carried by everything in an Expanse, converging at the Unvoided Realm; perceived only at the 9th Weave and above"
           ],
           "hax": [
-            "Atlas and Tribunal: a cell-map of positions and a judging side with seats",
-            "Bands: first-layer tracts arrayed as a field, not a ladder (density and strain move independently)",
-            "Unvoided Realm: the first layer's one Center, structural and not a ruler"
+            "Fixation fixes every structure and Testimony as what it already is; Manifestation unfelt; Dissolution ends each Letter in its turn",
+            "Keystones are Province-things and Tribunal-facts at once; the Tribunal is the Provinces seen from outside the Provinces"
           ],
           "resist": [
-            "Actualities, Inscriptions and Letters stop at the first two layers",
-            "Higher layers of holding add no cell to the atlas and no seat to the Tribunal"
+            "An actuality is not its account: proof, model, computation and name are relations to it, not its source",
+            "A Letter holds Tegmark IVs and EMR universes as proper parts and never the whole Expanse",
+            "Higher layers add no Letter, actuality, Province, Chamber, Cradle or band"
           ],
-          "weakness": "No standing is assigned here: this is a structure-inventory entry read from codex citations, not a scaled feat set. The exact definitions of Apeirons, antrums, givens and Primordial Antrarchs are not present in the available repo text and remain Open.",
-          "depth": "First of five layers of holding (OPS, PTL, Occurrence, Belief, Completion); 'above' is founding, never rank. See the Terms page for the general philosophical definitions of each structure.",
-          "notes": "Structure inventory of the source cosmology's first layer, collected from citations in The_Ideation_Realm_First_Edition.md and research/ideation-realm/06-four-layers-reading.md: Expanse (actualities, atlas, bands), actualities (two kinds), Letters, Provinces, Chambers, Cradles, Inscriptions, NM, the Tribunal and the Unvoided Realm (the OPS's one Center). The Ideation Realm codex rules that a later layer is not a Letter, Province, Chamber, band or Cradle, adds no cell to the atlas and no seat to the Tribunal, and that the Unvoided Realm is in the OPS and is the OPS's mode, not a later layer's Center. Apeirons, antrums, givens and Primordial Antrarchs are tracked as unverified pending source definitions.",
+          "weakness": "No standing is assigned here: this is a structure inventory read from The_Official_OPS_Codex.docx, not a scaled feat set. 'Above' is founding, never rank.",
+          "depth": "First of five layers of holding (OPS, PTL, Occurrence, Belief, Completion); the outermost skin and the convergence point of all five.",
+          "notes": "General philosophical definitions of every structure are on the Terms page under 'Source-cosmology structures (OPS)'.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-letters",
+          "name": "Letters (Complete Reality Inscriptions)",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "A Letter is a mathematical structure written in one School at one Reach: a complete reality Inscription",
+            "Defined by its Corpus, Reach, School, physical laws, constants, dimensionality, initial condition, causal history, Kernel, Cradle, and up to four aspects (spatial-temporal structure, information, concept and symbol)"
+          ],
+          "speed": [
+            "A Letter's causal history is the one thread Fixation holds as its only history"
+          ],
+          "durability": [
+            "Differs from any other Letter in laws, constants, dimensionality, initial condition or history; its Kernel is the undivided point that makes its parts belong to one Letter"
+          ],
+          "range": [
+            "A single Letter can hold billions of galaxies, Tegmark IVs and EMR universes as proper parts — never the whole Expanse",
+            "A Province holds infinitely many Letters across Finite, Endless, Numberless and Overflowing Reaches; the Expanse contains every mathematically possible Letter"
+          ],
+          "stamina": [
+            "A Letter has one Cradle: the expression of the Unvoided Realm viewed from within that Letter"
+          ],
+          "intelligence": [
+            "Only a Letter has a Kernel; a civilization, a School, or a man is an Inscription but not a Letter"
+          ],
+          "hax": [
+            "A Letter whose origin is an Apeiron is proper-class and multi-layered; origin generates its constitution, while NM alone instantiates it"
+          ],
+          "resist": [
+            "A Letter is a written reality, not a place: space-stuff happens inside it",
+            "The Ladder's bracket letter (A-E) is a different sense — a register ordered by founding, not a complete reality"
+          ],
+          "weakness": "The codex's 'up to four aspects' is a feature of one Letter's definition, not a cap on the Ladder's Aspects.",
+          "depth": "OPS, Section VI and Section VIII; 'Monad' is the poetic name for the same thing.",
+          "notes": "The OPS is the lexicon and the PTL is the grammar: a Letter is the exact unit grammar holds as one. Scholar says Letter; poet says Monad.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-apeiron",
+          "name": "The Apeirons (Death of Monolith)",
+          "kind": "character",
+          "standing": [],
+          "force": [
+            "Beyond ordinary being, identity, determination or mathematical predication in description; instantiated by NM in its truest nature as an M or MM actuality, never a third kind and never NM",
+            "Each is its own kind of thing and an independent absolute architect (origin) of its own Letter's constitution"
+          ],
+          "speed": [
+            "Origin is not an event and has no first moment or before; 'birth' names origin, and nothing was ever not yet born"
+          ],
+          "durability": [
+            "An unusual or formless constitution does not erase actuality, and an account that cannot describe it does not make it less actual"
+          ],
+          "range": [
+            "A Letter has an Apeiron as its origin if and only if it is proper-class and multi-layered; the Expanse as a whole is not maximally relevant to any one Apeiron"
+          ],
+          "stamina": [
+            "Many distinct Apeirons, each the origin of its own Letter; none is a pattern for another and their natures do not rank them"
+          ],
+          "intelligence": [
+            "Instantiation is NM's alone: no Apeiron instantiates a Letter, and nothing instantiated does"
+          ],
+          "hax": [
+            "An Apeiron can hold an Antrum Fount as a Primordial Antrarch without changing its nature; Believe-Law reaches it as anything else instantiated, opposing it only where a Form's concept bears on a feature it has"
+          ],
+          "resist": [
+            "Not immune to everything simply by being called beyond everything: the referent, the instantiated actuality, and the account are kept apart"
+          ],
+          "weakness": "Origin is not rank: an Apeiron is not above an Antrarch. 'Independent' says only that the Letter's origin is not another being's.",
+          "depth": "OPS, Section I (The Apeiron, and Actuality; More Than One Apeiron; The Death of Monolith; Which Letters Have an Apeiron).",
+          "notes": "Not to be confused with NM: NM is not one of the Apeirons, authors no Letter's constitution, and defines no beginning or end.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-five-givens",
+          "name": "The Five Foundational Givens",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "Instantiation: that the thing is instantiated and held in the Expanse it is in",
+            "Symbolism: what the thing stands for",
+            "Attestation: that an account can bear on the thing",
+            "Abstract-Ness: what makes the abstract and concrete possible in the thing",
+            "Individuality: what makes the thing this thing and not another"
+          ],
+          "speed": [
+            "Constitutional axes, not events or sequence"
+          ],
+          "durability": [
+            "Given to every actuality; unified one per Antrum Fount across infinon-many Instantiations"
+          ],
+          "range": [
+            "The Five Givens and the Three Properties are stated separately: as Givens they name foundational axes unified at their Founts; as Properties they name what one particular thing carries"
+          ],
+          "stamina": [
+            "Expressed through fourteen Forms under the five Founts: Instantiation (Death, Time, Entrance), Symbolism (Light, Vision), Attestation (Darkness, Concealment, Folly), Abstract-Ness (Freedom, Destruction), Individuality (Fear, Malice, Disgust, Lust)"
+          ],
+          "intelligence": [
+            "Unique-Ness is kept apart from both: a carrier-specific nature concerning being sole of a kind or one of many"
+          ],
+          "hax": [
+            "At a Fount the Three Properties converge but stay what they are; they do not become Believe-Law"
+          ],
+          "resist": [
+            "Not five more Properties; they do not replace the Three"
+          ],
+          "weakness": "No standing claim: the Givens are constitutional axes of one Setting, not a power tier.",
+          "depth": "OPS, Section V and Section XX.",
+          "notes": "The shared names Symbolism, Abstract-Ness and Individuality are not a numerical merger of Given and Property.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-antrum-founts",
+          "name": "Antrum Founts and Antrums",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "Five Antrum Founts stand in the Unvoided Realm, one per Foundational Given: Instantiation, Symbolism, Attestation, Abstract-Ness, Individuality",
+            "A Fount is the locus where one Given is unified across infinon-many Instantiations, together with the Forms that express it"
+          ],
+          "speed": [
+            "Structural loci, not places with extent or sequence"
+          ],
+          "durability": [
+            "An Antrum Fount held by its resident Primordial Antrarch is an Antrum; when the seat empties it is a Fount again"
+          ],
+          "range": [
+            "A being that reaches the Center reaches every Instantiation; the five Founts are the joints where all Instantiations agree in one Given and make the OPS a single OPS"
+          ],
+          "stamina": [
+            "A Fount unifies the foundation, not the identities of its Forms: Death does not become Time, and Light and Vision are not the same act"
+          ],
+          "intelligence": [
+            "Not a physical place, mathematical structure, Testimony, or independent source of instantiation; NM instantiates"
+          ],
+          "hax": [
+            "From an Antrum, a Primordial Antrarch acts where the Three Properties converge, so a change reaches everything that draws on them across every Expanse — far more widely than the same act from a Cradle"
+          ],
+          "resist": [
+            "An 8th Weave being can perceive the Unvoided Realm from a Cradle, but perceiving the Center is not interacting with what converges there; that begins at the 9th Weave"
+          ],
+          "weakness": "Not a throne, palace or seat of power; the Antrum is a structural fact anchoring governance.",
+          "depth": "OPS, Section XX and Part Fifteen (Section LXX).",
+          "notes": "The fourteen Forms stand under the five Founts as differentiated expressions of the Givens, not as fourteen Founts.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-primordial-antrarch",
+          "name": "The Primordial Antrarchs",
+          "kind": "character",
+          "standing": [],
+          "force": [
+            "Resident Entanglers of the five Antrum Founts; one per Fount, at most five at one time",
+            "Each governs one Foundational Given through the Forms that express it across infinon-many Instantiations, carrying Believe-Law"
+          ],
+          "speed": [
+            "Governance through the one Center is not motion across Instantiations"
+          ],
+          "durability": [
+            "Constituted and instantiated by NM like everything in the OPS; not NM and not the source of NM"
+          ],
+          "range": [
+            "Reaches what the Given and its Forms bear on in every Instantiation, including the Three Properties of what lies within reach — not every aspect of every structure"
+          ],
+          "stamina": [
+            "Native to one home Instantiation; residence in the Antrum does not erase that fact"
+          ],
+          "intelligence": [
+            "A Form 0 can become an Antrarch by NM's instantiation alone and no act of any being, vacating their place as Form 0; an Apeiron can hold the seat without changing nature"
+          ],
+          "hax": [
+            "Believe-Law is the indivisible governing constitution by which the Given stands as what it is, without dependence on an external source; Antrarch of Instantiation (through Entrance, Time, Death), Symbolism (Light, Vision), Attestation (Darkness, Concealment, Folly), Abstract-Ness (Freedom, Destruction), Individuality (Fear, Malice, Disgust, Lust)"
+          ],
+          "resist": [
+            "Not a Form 0 made larger; not the holder of one Form; not made by strength, reach or accumulation"
+          ],
+          "weakness": [
+            "An Antrarch can become a True One, leaving the Antrum a Fount again until it has a resident; a True One's authority is another kind of authority, not a stronger one"
+          ],
+          "depth": "OPS, Section XXI, Part Fifteen and Section LXXIII.",
+          "notes": "Reaching an Apeiron is not altering it, and an Antrarch governs a Given in every Letter as in every other (Section LXXIII); origin is not rank.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-nine-bands",
+          "name": "The Nine Bands",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "NM-instantiated features of the Expanse, each with a physicality (what inhabitants meet) and an actuality (the fact that gives and underlies it)",
+            "Material: matter doing what matter does; Primal: living form at full intensity; Specular: reflection and correspondence as substance; Informational: testimonies as landscape"
+          ],
+          "speed": [
+            "Notional: pure concept, model, proof and Testimony as geography; Empyrean: ordered radiance and hierarchical law; Malefic: one Sight holding alone; Twisted: contradiction as working local law; Abyssal: least containable, Overflowing proper-class Inscriptions"
+          ],
+          "durability": [
+            "Each band has a place in the Provinces, a hearing in the Tribunal, and a Communion; no band is only Provinces or only Tribunal"
+          ],
+          "range": [
+            "The Provinces and Tribunal are the grid; the bands are where the country actually lies across it"
+          ],
+          "stamina": [
+            "Sorted by four measures: Ground (classical / paraconsistent), Property-density, Structure (Reaches and Schools), Strain (load on the Ground)"
+          ],
+          "intelligence": [
+            "Density and strain move independently: 'the nine are a field, not a ladder'"
+          ],
+          "hax": [
+            "Every band's actuality side is an actuality of kind M or MM, with no spatial extent, sequence or self-recognition"
+          ],
+          "resist": [
+            "No band's actuality is a degree of another's; Cradles stand above the nine bands and are not a tenth"
+          ],
+          "weakness": "Bands are tract patterns of one Expanse, not Ladder tiers or a strength ranking.",
+          "depth": "OPS, Parts Five to Eleven (Sections XXII-XXXV).",
+          "notes": "Empyrean, Malefic and Twisted are derived bands: they add no band, cell or seat of their own beyond the four measures.",
+          "image": "assets/img/placeholder.svg"
+        },
+        {
+          "id": "grain-unvoided-realm",
+          "name": "The Unvoided Realm (OPS Center)",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "The one structural Center of every Expanse: the point where all mathematical structures, all Testimony, all Letters and the Three Properties converge and are fixed",
+            "'Void' suggests absence; the Unvoided Realm is the most content-full region of the Expanse"
+          ],
+          "speed": [
+            "Dimensionless; not a spatial center and not a Letter within the Provinces"
+          ],
+          "durability": [
+            "Fixation holds every structure as what it already is; without the Center the Expanse would be a heap, not a set of Provinces with topology and relations"
+          ],
+          "range": [
+            "Infinon-many Expanses have one Center between them: the same in every Instantiation, because instantiation-identity makes no difference at the point of convergence"
+          ],
+          "stamina": [
+            "From the Center, all Letters exist as Cradles; the five Antrum Founts stand there as the joints of the OPS"
+          ],
+          "intelligence": [
+            "Whatever is fixed at the Center is fixed for every Instantiation at once; a being that reaches it reaches every Instantiation"
+          ],
+          "hax": [
+            "The convergence of Symbolism, Abstract-Ness and Individuality makes an Antrum's acts reach all Expanses"
+          ],
+          "resist": [
+            "Does not create mathematical structures, cause them to exist, or determine what they are; it fixes them as what they already are"
+          ],
+          "weakness": "It is the first layer's one Center and its mode, not a rank above the higher layers; later layers do not inherit it as their organizing center.",
+          "depth": "OPS, Part Four (Sections XIV-XVII); reflected in The_Ideation_Realm_First_Edition.md.",
+          "notes": "It is in the OPS and it is the OPS's mode — the Ideation Realm is ordered immanently as a centerless field and does not take the Unvoided Realm as its Center.",
           "image": "assets/img/placeholder.svg"
         }
       ]

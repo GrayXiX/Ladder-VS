@@ -120,63 +120,79 @@
     },
     {
       "group": "Source-cosmology structures (OPS)",
-      "note": "The first-layer structure inventory of the source cosmology, stated in general philosophical terms. These are structure roles of one Setting, not Ladder tiers or grades; a later layer of holding adds no actuality, Letter, Province, Chamber or band to it.",
+      "note": "The first-layer inventory of the Roomless Door Cosmology (Olyvium), read from The_Official_OPS_Codex.docx. These are structure roles of one Setting, not Ladder tiers or grades; a later layer of holding adds no Letter, actuality, Province, Chamber, Cradle, or band to it.",
       "items": [
         {
+          "term": "NM (Nonmeta-Mathematics)",
+          "definition": "Domain NM is the substrate categorially prior to mathematics that instantiates the OPS. It is present in everything, a member of nothing, and adequate to no name; it instantiates both M and MM actualities and is itself neither. The OPS does not contain NM — it is constituted by it."
+        },
+        {
           "term": "Expanse",
-          "definition": "The foundational spread in which the first layer carries actualities raw: its atlas and its bands belong to it. It is the ground-level extent of instantiated bearers, not a location inside a larger space."
+          "definition": "A complete expression of all consistent mathematical structures and every meta-mathematical account of them, extended by a Twilight Ground that holds the inconsistent ones. It is a structured manifold with three aspects (Provinces, Tribunal, Communion) and one Center; the OPS holds infinon-many Expanses, each an Instantiation differing only in instantiation-identity."
         },
         {
-          "term": "Actuality (two kinds)",
-          "definition": "An instantiated bearer carried raw by the first layer, as distinct from the same thing held structurally, as occurred, as believed or complete. The first layer distinguishes two kinds of actuality; higher layers add no third kind."
+          "term": "M-actuality and MM-actuality (two kinds)",
+          "definition": "The two exhaustive kinds of instantiated actuality. M is mathematical actuality (structures, forms, properties, operations, axioms, relations); MM is meta-mathematical actuality (systems, proofs, axiom-sets, limitations, formal accounts, Testimony). The kind follows from what a thing is, not from how it is described; there is no third kind, and NM is not counted among them."
         },
         {
-          "term": "Letters",
-          "definition": "The first layer's structural index marks, by which its contents are located and ordered in founding. Letters stop at the first two layers; a later layer of holding adds no Letter."
+          "term": "Letter",
+          "definition": "A complete reality Inscription: a mathematical structure written in one School at one Reach, defined by its Corpus, Reach, School, physical laws, constants, dimensionality, initial condition, causal history, Kernel, Cradle, and up to four aspects (spatial-temporal structure, information, concept and symbol). A Letter holds Tegmark IVs and EMR universes as proper parts, never the whole Expanse. Distinct from the Ladder's bracket letter (A-E), which names a register ordered by founding."
+        },
+        {
+          "term": "Apeiron",
+          "definition": "A being described as beyond ordinary being, identity, determination, or mathematical predication. NM instantiates it in its truest nature, so it is an actuality of kind M or MM by its constitution — not a third kind, not NM, and not immune to everything by description alone. There are many distinct Apeirons, each the independent origin of its own proper-class, multi-layered Letter (the Death of Monolith); instantiation belongs to NM alone, origin is the Letter's constitution generated from the Apeiron's nature, and relevance is the Letter's standing to it. Origin is not rank and not an event."
+        },
+        {
+          "term": "Five Foundational Givens",
+          "definition": "Instantiation, Symbolism, Attestation, Abstract-Ness, and Individuality: the constitutional axes on which the Antrum architecture is built, given to every actuality and unified one per Fount across infinon-many Instantiations. They are not five more Three Properties, and Symbolism, Abstract-Ness, and Individuality appear in both roles with distinct senses (Foundational axis vs. what one thing carries)."
+        },
+        {
+          "term": "Antrum Fount",
+          "definition": "The locus in the Unvoided Realm where one Foundational Given is unified across infinon-many Instantiations, together with the Forms that express it. Not a physical place, mathematical structure, or source of instantiation; it is one of five joints that make the infinon-many Expanses a single OPS. An Antrum Fount with a resident is an Antrum; when the seat empties it is a Fount again."
+        },
+        {
+          "term": "Antrum",
+          "definition": "An Antrum Fount held by its resident Primordial Antrarch: the structural locus from which that Antrarch governs one Given across every Instantiation, not a throne, palace, or physical cave. The Three Properties converge at the Center, which is why acting from an Antrum reaches everything that draws on them, across every Expanse, far more widely than acting from a Cradle."
+        },
+        {
+          "term": "Primordial Antrarch",
+          "definition": "The resident Entangler of an Antrum Fount; at most five, one per Fount, each carrying Believe-Law and governing that Foundational Given through its distinct Forms across infinon-many Instantiations. Not NM, not a Form 0 made larger, and not made by strength, reach, or accumulation; an Apeiron can hold the seat without changing nature, a Form 0 can become one by NM's instantiation alone, and an Antrarch who becomes a True One leaves the Fount empty."
+        },
+        {
+          "term": "Believe-Law",
+          "definition": "The indivisible governing constitution of a Primordial Antrarch, held through their Antrum Fount, by which the Foundational Given stands as what it is across its Instantiations and is expressed through its Forms without dependence on an external source. Not what the Three Properties and Unique-Ness become at a Fount, and not a universal anti-Apeiron principle: it reaches an Apeiron nature as anything else instantiated, opposing it only where a Form's concept bears on a feature it has."
         },
         {
           "term": "Provinces",
-          "definition": "Divisions of the first layer's address under which a thing is placed (a thing's address gives its Province, tract and band). Provinces are addresses in one framework, not layers, worlds or ranks."
-        },
-        {
-          "term": "Chambers",
-          "definition": "Enclosed structural places of the first layer, distinct from Letters, Provinces, bands and Cradles. A later layer of holding is not a Chamber and adds no Chamber."
-        },
-        {
-          "term": "Bands",
-          "definition": "First-layer tracts arrayed as a field: density and strain move independently, so the bands are a field, not a ladder. Bands give a tract-address; they do not by themselves confer standing."
-        },
-        {
-          "term": "Atlas",
-          "definition": "The cell-map of the Expanse: the inventory of positions that actualities, Letters, Provinces, Chambers and bands occupy. A later layer of holding adds no cell to the atlas."
+          "definition": "The mathematical aspect of an Expanse: four Reaches (Finite, Endless, Numberless, Overflowing, set by the cardinality of a Letter's Corpus) multiplied by eight Schools (Set, Category, Type, Topos, Model, Computation, Geometry, Algebra) = thirty-two Provinces, each holding infinitely many Letters. Every Province has a Clear (classical) section and a Twilight (paraconsistent) section."
         },
         {
           "term": "Tribunal",
-          "definition": "The judging side of the first layer, composed of seats. A later layer of holding adds no seat to the Tribunal; the judgments are structural, not a power ranking."
+          "definition": "The meta-mathematical aspect of an Expanse, holding Testimony — proofs, models, workings, truths sworn to, claims of soundness — rather than structures. Organized as four Benches (Plain, Counted, Gathered, Overflowing, set by Charter strength) multiplied by eight Voices = thirty-two Chambers, with no final Bench in the Oathchain."
+        },
+        {
+          "term": "Chambers",
+          "definition": "The seats of the Tribunal, each a Bench multiplied by a Voice, from which a structure's Testimony is heard, weighed, and judged. A Chamber is not a territory: the Tribunal is the Provinces seen from outside the Provinces. A Keystone is a Province-thing and a Tribunal-fact at once."
+        },
+        {
+          "term": "Bands (nine)",
+          "definition": "NM-instantiated features of the Expanse, each with a physicality (what inhabitants meet) and an actuality (the fact that gives and rests under it), sorted by four measures: Ground, Property-density, Structure, and Strain. The nine are Material, Primal, Specular, Informational, Notional, Empyrean, Malefic, Twisted, and Abyssal; density and strain move independently, so 'the nine are a field, not a ladder'. Derived layers add no band."
+        },
+        {
+          "term": "Atlas",
+          "definition": "The grid of the Provinces and Tribunal together with the shape the inhabited tracts actually make across it. A band's atlas entry gives its Structure (Reaches and Schools), Ground, Property-density, Strain, Tribunal affinity, and Communion; it is not a flat catalogue of cells."
+        },
+        {
+          "term": "Cradles",
+          "definition": "The expression of the Unvoided Realm when viewed from inside a particular Letter or Testimony; a Letter's Cradle is not a part of the Letter. Cradles stand above the nine bands and are not a tenth band, because they are not Provinces. From a Cradle, a 9th Weave being can reach the Three Properties of what its Cradle reaches, up to one Expanse."
         },
         {
           "term": "Unvoided Realm (OPS Center)",
-          "definition": "The one Center of the first layer: the point where its contents converge and are fixed. It belongs to the first layer and is its mode, not a summit over the layers above it; those layers do not inherit it as their organizing center."
-        },
-        {
-          "term": "Cradle",
-          "definition": "A first-layer bearing structure with a band-address and no band-nature, distinct from a Letter, Province, Chamber or band."
-        },
-        {
-          "term": "Inscriptions",
-          "definition": "The first layer's fixed markings of structure, which stop at the first two layers along with actualities and Letters; they are not a third kind of actuality."
-        },
-        {
-          "term": "Nexus of Manifestation (NM)",
-          "definition": "The instantiating principle by which actualities are carried raw in the first layer. What is not an instantiated actuality does not carry it."
-        },
-        {
-          "term": "Three Properties and Unique-Ness",
-          "definition": "The four carried characters of a thing, worn in different modes by the layers: Symbolism (what it means), Abstract-Ness (the kind it is a case of), Individuality (its address), and Unique-Ness (how it differs). Computed as Deixis, Genus, Proper and Singular in the structural layer, and held complete in the completion layer."
+          "definition": "The one structural Center of the Expanse, where every mathematical structure, every Testimony, all Letters, and the Three Properties converge and are fixed. Not a Letter among the Provinces: the most content-full region of the Expanse, dimensionless, from which the Expanse is organized, fixed, and governed. Though there are infinon-many Expanses, there is one Center — the same in every Instantiation."
         },
         {
           "term": "Morphs (Deixis, Genus, Proper, Singular)",
-          "definition": "The four faces under which the structural layer holds any content: meaning, kind, address and difference. They are not four parts of a content and not four times; the Singular face collapses kind and instance, so each content is its own kind."
+          "definition": "The four faces under which the structural layer holds any content: Symbolism (meaning), Abstract-Ness (kind), Individuality (address), and Unique-Ness (difference), computed as Deixis, Genus, Proper and Singular. They are not four parts of a content and not four times; the Singular face collapses kind and instance, so each content is its own kind."
         },
         {
           "term": "Closure",
