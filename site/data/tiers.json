@@ -66,14 +66,14 @@
         },
         {
           "id": "2-D",
-          "name": "Four aspects",
-          "plain": "the most a world is drafted with",
+          "name": "Full aspect set",
+          "plain": "a world drafted with its full aspect set",
           "low": "bounded",
           "high": "uncountable",
-          "plus": "a four-aspect world whose content is a proper class and which holds its own multiverses"
+          "plus": "a full-aspect world whose content is a proper class and which holds its own multiverses"
         }
       ],
-      "detail": "A Setting is one complete world: its laws, constants, dimensionality, history, inside, and whatever centers it. The brackets count aspects, up to four. The grades run by size: bounded, uncountable, and + for a world whose content is a proper class and which holds its own multiverses. A Setting is a whole, not a collection."
+      "detail": "A Setting is one complete world: its laws, constants, dimensionality, history, inside, and whatever centers it. The brackets count aspects (2-A one, 2-B two, 2-C three, 2-D a full aspect set; four is common, but the Ladder does not cap the number of aspects). The grades run by size: bounded, uncountable, and + for a world whose content is a proper class and which holds its own multiverses. A Setting is a whole, not a collection."
     },
     {
       "n": 3,
@@ -235,13 +235,13 @@
         {
           "id": "6-E",
           "name": "Complete",
-          "plain": "the whole as a finished blueprint",
-          "low": "one blueprint",
-          "high": "every blueprint",
+          "plain": "the whole held as one complete mode",
+          "low": "one complete mode",
+          "high": "every complete mode",
           "plus": "at the limit of completion"
         }
       ],
-      "detail": "A Mode is how a totality is held: actual, structural, historical, doxastic or complete. The letters are the order of founding, not a strength order. A complete mode is not stronger than an actual one; it stands on more. This is the tier where a cosmology's layers of holding are placed."
+      "detail": "A Mode is how a totality is held: actual, structural, historical, doxastic or complete. The letters are the order of founding, not a strength order. A complete mode is not stronger than an actual one; it stands on more. This is the tier where a cosmology's layers of holding are placed. Mode and standing are not the same: a Mode is founded on the totality (it reaches the totality in one mode of holding), while Upper Orders are founded above the totality's definition or depth, and the Limit stands outside every framework. 'Above' never means 'more powerful than'."
     },
     {
       "n": 7,
@@ -265,7 +265,7 @@
           "plus": "all depths as one"
         }
       ],
-      "detail": "An Upper Order stands above the totality's definition or depth. The brackets are definition and depth, and their relative order is Open. This is where a total lattice of definitions, or a depth that passes through it, is placed."
+      "detail": "Upper Orders stand over a frame, not over a collection of settings. The brackets name what is above: a definition, an authoring, a ruling, or the final depth of content. The grades record what share of that upper order is taken. Upper Orders are an order of founding, not of rank: an Upper Order is founded above the totality's definition or depth, but it is not 'more powerful than' the whole it stands over on a common force scale. Only an explicit force/capacity feat makes a force claim."
     },
     {
       "n": 8,
@@ -289,7 +289,7 @@
           "plus": ""
         }
       ],
-      "detail": "The Limit is what stands outside every framework: outside non-relation, or the absolute a cosmology names. It has no grades beyond the two brackets. A + here would claim something beyond the absolute, and the Ladder does not."
+      "detail": "The Limit is outside the framework. Grades do not apply: Low/plain/High/+ belong to 8-A and to Tiers 1-7, not to 8-B. The limit has two positions only: Relative (8-A, supreme within one Setting/Frame) and Absolute (8-B, the one that has no framework over it; the name for what is one and unrelated). An immanent named ultimate inside one Setting is 8-A, not 8-B. 8-B is not reached by adding force, scope, layers, or degrees."
     }
   ]
 }

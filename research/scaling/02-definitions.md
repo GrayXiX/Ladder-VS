@@ -125,10 +125,9 @@ a part that could be removed.
 and not a division of things - and Spinoza's attributes, where one substance is
 considered under more than one attribute.
 
-**What the grain gives as examples.** Spatial and temporal structure,
-information, and concept and symbol, overlapping inside one whole. The text that
-lists them allows up to four and names three there; the fourth is not named in
-that passage.
+**Examples.** Spatial and temporal structure, information, and concept and
+symbol, overlapping inside one whole. These are illustrative, not a limit: the
+Ladder does not cap the number of Aspects a Setting can have.
 
 **Not:** a version of the thing (a version is another thing); a layer (a layer
 is another whole); a perspective (a perspective is someone's view, while an
@@ -200,7 +199,7 @@ have more than one temporal axis: separate times inside one time.
 | The grammar layer | nothing sequential: an address is not a moment | the faces are not times |
 | The occurrence layer | occurrence, not time: what happened, with weight | each being's occurrence is its own; there is no global now |
 | The belief layer | no count, and no clock: belief is weighed | beliefs have no time of their own |
-| The completion layer | now, updating: each thing as it is | no before and after; a blueprint is current, not dated |
+| The completion layer | now, updating: each thing as it is | no before and after; a complete holding is current, not dated |
 
 **Not:** one universal timeline containing every fiction (the corrupted sense);
 a time dimension that by itself makes something higher (another corrupted

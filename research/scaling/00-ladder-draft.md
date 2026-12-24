@@ -78,10 +78,12 @@ and inside. It is the first thing on the ladder that is a whole and not a part.
 | 2-A One aspect | a world with one aspect | bounded | uncountable | at the limit of one aspect, touching 2-B |
 | 2-B Two aspects | two aspects overlapping in one world | bounded | uncountable | touching 2-C |
 | 2-C Three aspects | three aspects | bounded | uncountable | touching 2-D |
-| 2-D Four aspects | the most a world is drafted with | bounded | uncountable | a four-aspect world whose content is a proper class and which holds its own multiverses, touching 3 |
+| 2-D Full aspect set | a world drafted with its full aspect set | bounded | uncountable | a full-aspect world whose content is a proper class and which holds its own multiverses, touching 3 |
+
+The Ladder does not cap the number of aspects; 2-A to 2-D are common brackets (four aspects is common), and a setting with more aspects is read by the same bracket/grade logic.
 
 What it is not: not a collection of worlds (3); not a layer above them (6); not
-its own blueprint - the blueprint is a complete mode, at 6-E.
+its own complete specification - a complete mode belongs to 6-E.
 
 ### Tier 3 - Collection
 
@@ -136,10 +138,12 @@ whole can be held, not one cosmology's list.
 | 6-B Structural | the whole as structure, under its faces | one face | every face | the whole under every face at once, touching 6-C |
 | 6-C Historical | the whole as what occurred, with weight | one occurrence | every occurrence | the whole carried, touching 6-D |
 | 6-D Doxastic | the whole as what is believed, weighed | one belief | every belief | the whole weighed, touching 6-E |
-| 6-E Complete | the whole as a finished blueprint | one blueprint | every blueprint | at the limit of completion, touching 7 |
+| 6-E Complete | the whole held as one complete mode | one complete mode | every complete mode | at the limit of completion, touching 7 |
 
 The letters are the order of founding, not a strength order. 6-E is not more
 powerful than 6-A; it stands on more.
+
+**Ladder vs. field tension (important):** Tiers 6 and 7 are read as an order of founding, never as a rank of power. A Mode (Tier 6) is founded on the totality - it reaches the totality in one mode of holding - so it is not "below" the totality in strength. An Upper Order (Tier 7) is founded above the totality's definition or depth, but "above" is not "more powerful than" on a common force scale. The Limit (Tier 8) stands outside every framework. A higher founding order does not imply greater force, and a lower one does not imply lesser force; only an explicit force/capacity feat makes a force claim.
 
 ### Tier 7 - Upper Orders
 
@@ -197,10 +201,10 @@ Hax is the kind of act a thing can perform on what it reaches. It is a second pr
 | Hax family | Acts on | Typical reach | What resists it |
 |---|---|---|---|
 | Force | matter, energy, processes | Local and Setting | durability, range, speed |
-| Form-hax | borders, relations, internal constitution, generative patterns | the Form's reachable expression | another Form's concept, a Ward, a higher standing |
-| Weave-hax | perception, holding, rewriting, being | a run or a whole frame | a higher Weave, a Ward, a Bound Word |
-| Property-hax | the properties everything carries, and their uniqueness | 9th Weave or a Form 0 | a Form 0, a Given's governance, property-independence |
-| Structural-hax | Counts: parse, Bind | the grammar's layer | another holder's hold, a gap |
+| Pattern-hax | borders, relations, internal constitution, generative patterns | a pattern's reachable expression | a stronger concept, a resisting constitution, a higher standing |
+| Rewriting-hax | perception, holding, rewriting, being | a run or a whole frame | a higher standing, a resistant hold, a counter-binding |
+| Property-hax | the properties everything carries, and their uniqueness | the property layer | property-governance, property-independence, a higher standing |
+| Condition-hax | structural conditions: what holds and what has no parse | the structural/grammar layer | another holder's hold, a gap |
 | Definition-hax | definitions: define, erase | the definitional lattice | sufficient conceptual density, the outside |
 
 **Resistance** is not a power level. It is what a thing's constitution refuses. A physical law refuses a contradiction; a statement refuses an untrue word by being nothing; a bound content refuses a second binding.
@@ -232,8 +236,26 @@ arithmetic of power: a higher tier is not "more" of a lower one, it is another
 framework reached. So Low / High / + can be defined inside a tier, and no `+`
 reaches the next tier by accumulation.
 
-## 9. Open
+## 9. Source-cosmology structure inventory (OPS)
+
+The source cosmology's first layer of holding (its OPS) has a structure inventory that the general Ladder must not silently inherit. It is recorded here in general philosophical terms; the full definitions are on the site's Terms page and the structure profile is in `site/data/entities.json`.
+
+- **Expanse**: the foundational spread carrying actualities raw, with its atlas and bands. Two kinds of actuality are instantiated by NM; higher layers add no third kind.
+- **Letters, Provinces, Chambers, Cradles, Inscriptions**: first-layer index marks, address divisions, enclosures, bearing structures and fixed markings. They stop at the first two layers; a later layer of holding is none of these and adds none.
+- **Bands**: first-layer tracts arrayed as a field, not a ladder; density and strain move independently.
+- **Atlas and Tribunal**: the cell-map of positions and the judging side with seats. A later layer adds no cell to the atlas and no seat to the Tribunal.
+- **Unvoided Realm**: the first layer's one Center. It is in the OPS and is the OPS's mode; later layers do not inherit it as their organizing center.
+- **Structural layer (PTL)**: grammar, the four Morphs (Deixis, Genus, Proper, Singular), Closure, and the conditions Free, Bound, True One, Null and Elided, with gaps where no parse exists.
+- **Occurrence layer (Wake)**: occurrence as substance, with weight and territory; Fore Spirits, Erasure, Residual, Court, Bleeds and Calcification.
+- **Belief layer (SCS)**: collective belief weighed and not counted, Lingering, Formed, Hollow and the moral stratum.
+
+**How this bears on Ladder placement.** These are structure roles inside one Setting and its modes of holding. They do not by themselves raise a Standing: a band is a tract, not a tier; a Center is structural, not a ruler; a Tribunal seat is a judging position, not a power ranking. Placement comes from what a thing reaches as a whole (Tiers 1-8), and from explicit force or hax feats where force is claimed. The bracket letters A/B/C/D/E name registers ordered by founding; they are not a strength order, and the Absolute (8-B) has no grades.
+
+**Open:** Apeirons, antrums, givens and Primordial Antrarchs have no definitions in the available repo text; they are not placed on the Ladder until their source definitions are supplied.
+
+## 10. Open
 
 - The per-tier criteria are drafted, not final.
 - The full hax index is not written.
 - The tier names are working names.
+- Apeirons, antrums, givens and Primordial Antrarchs: definitions needed.

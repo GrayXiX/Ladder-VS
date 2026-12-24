@@ -490,7 +490,7 @@ is and does, without the grain's proper nouns.
 An entry is a block:
 
 > **Name.** Standing `4-A`. Force: Solar-System level. Speed: transfinite. Range:
-> one frame. Stamina: endless. Intelligence: super-genius. Hax: Form-hax
+> one frame. Stamina: endless. Intelligence: super-genius. Hax: Pattern-hax
 > (Death), Property-hax (Individuality). Resistances: mind, soul. Weakness: none
 > at this standing. Depth/Type: none.
 

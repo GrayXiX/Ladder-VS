@@ -9,17 +9,29 @@
           "id": "lotm-original-creator",
           "name": "Original Creator (Oldest One, Primordial Chaos)",
           "kind": "character",
-          "standing": ["2-C+"],
+          "standing": [
+            "2-C+"
+          ],
           "force": [
             "Ultimate within its one Setting: 'No existence can surpass this level, and this level can only have one being' (Cite Book|2|1090) - within-Setting ultimacy, not a Tier 8 Limit",
             "Creator and destroyer of its universe; the Exception to all rules, able to make the impossible happen (Cite Book|1|1261, 2|1089)",
             "Tears apart Sefirot and Uniquenesses that normally cannot be divided, copied or destroyed, and unmakes even the Indestructible (Cite Book|2|1089, 2|1161)"
           ],
-          "speed": ["Omnipresent by imprint within its Setting"],
-          "durability": ["Indestructible spiritual imprint; cannot be surpassed within its Setting"],
-          "range": ["One Setting: the whole universe, its Reality, Spirit World and Astral World"],
-          "stamina": ["Eternal while in slumber; its will can weaken, its spirit does not"],
-          "intelligence": ["All concepts and symbols: nigh-omniscient within its Setting, and mad"],
+          "speed": [
+            "Omnipresent by imprint within its Setting"
+          ],
+          "durability": [
+            "Indestructible spiritual imprint; cannot be surpassed within its Setting"
+          ],
+          "range": [
+            "One Setting: the whole universe, its Reality, Spirit World and Astral World"
+          ],
+          "stamina": [
+            "Eternal while in slumber; its will can weaken, its spirit does not"
+          ],
+          "intelligence": [
+            "All concepts and symbols: nigh-omniscient within its Setting, and mad"
+          ],
           "hax": [
             "All Authorities and all Pathways",
             "All Sefirot",
@@ -48,7 +60,9 @@
           "id": "lotm-universe",
           "name": "Lord of Mysteries Universe",
           "kind": "cosmology",
-          "standing": ["2-C-High"],
+          "standing": [
+            "2-C-High"
+          ],
           "force": [
             "One universe founded from Primordial Chaos by the Original Creator, who fused himself into it and made up all of existence (Cite Book|1|18, 1|1261, 1|1262)",
             "The Original Creator is its maker and destroyer and can make the impossible happen (Cite Book|2|1089)",
@@ -99,7 +113,9 @@
           "id": "tensura-rimuru-tempest",
           "name": "Rimuru Tempest (Ultimate Slime, Chaos Creator)",
           "kind": "character",
-          "standing": ["2-C-High"],
+          "standing": [
+            "2-C-High"
+          ],
           "force": [
             "Information-destroying ultimate energy that destroys information itself (LN Vol 16 Ch 2); the same energy Veldanava used to create worlds (Vol 21 Epilogue)",
             "Abyss Annihilation can tear down dimensions and wipe out stars if miscontrolled (Vol 15 Ch 5)",
@@ -162,7 +178,10 @@
           "id": "tensura-central-world",
           "name": "Central World and Veldanava's Many Worlds",
           "kind": "cosmology",
-          "standing": ["4-A+", "3-B-High"],
+          "standing": [
+            "4-A+",
+            "3-B-High"
+          ],
           "force": [
             "Veldanava used Nihility Collapse in the initial act of world creation and Beginning Eden to found the Central World, after which he created other Dimensions, their Worlds and their laws without the exact mechanism stated; he then established the Seven Angels of Origin to manage that Order (Veldanava Background, LN Vol 21 Epilogue, Vol 23 Ch 4, Vol 16 Epilogue)",
             "Central World's main planet withstands attacks that would destroy a star system (Central World, LN Vol 23 Ch 2)"
@@ -198,6 +217,43 @@
           "depth": "Frame: many Settings with a judging side (laws, Seven Angels of Origin, Mediators, Samsara) and a Center (Veldanava, Heavenly Star Palace); 4-C is also readable from the Center, and no 5 or 8 is claimed",
           "notes": "Scaled from the Tensei Shitara Slime Datta Ken Fandom wiki pages 'World', 'Central World', 'Heavenly Star Palace', 'Veldanava', 'Beginning Eden', 'Seven Angels of Origin' and 'True Dragon'. 4-A+ ('both as one': the settings and what judges them) is our Ladder reading of the whole architecture, gathering the 3-B-High collection of Veldanava's worlds; it is not a wiki tier. No Tier 8: the primordial formless Will was omnipotent/omniscient 'essentially the world itself' but gave that up on creating, and Veldanava is permanently dead. Full write-up: research/scaling/03-rimuru-tempest.md.",
           "image": "assets/img/central-world.webp"
+        },
+        {
+          "id": "grain-ops-first-layer",
+          "name": "The Grain — First Layer (OPS)",
+          "kind": "cosmology",
+          "standing": [],
+          "force": [
+            "Carries raw: the layer of actualities, not a force scale"
+          ],
+          "speed": [
+            "Nothing sequential in its structural index: an address is not a moment"
+          ],
+          "durability": [
+            "Two kinds of actuality; no third kind is added by higher layers of holding"
+          ],
+          "range": [
+            "The Expanse: actualities, the atlas and the bands; Provinces, tracts, Chambers, Letters, Cradles and Inscriptions"
+          ],
+          "stamina": [
+            "Sustained by the Nexus of Manifestation (NM), which instantiates actualities"
+          ],
+          "intelligence": [
+            "Three Properties and Unique-Ness carried raw: Symbolism, Abstract-Ness, Individuality, Unique-Ness"
+          ],
+          "hax": [
+            "Atlas and Tribunal: a cell-map of positions and a judging side with seats",
+            "Bands: first-layer tracts arrayed as a field, not a ladder (density and strain move independently)",
+            "Unvoided Realm: the first layer's one Center, structural and not a ruler"
+          ],
+          "resist": [
+            "Actualities, Inscriptions and Letters stop at the first two layers",
+            "Higher layers of holding add no cell to the atlas and no seat to the Tribunal"
+          ],
+          "weakness": "No standing is assigned here: this is a structure-inventory entry read from codex citations, not a scaled feat set. The exact definitions of Apeirons, antrums, givens and Primordial Antrarchs are not present in the available repo text and remain Open.",
+          "depth": "First of five layers of holding (OPS, PTL, Occurrence, Belief, Completion); 'above' is founding, never rank. See the Terms page for the general philosophical definitions of each structure.",
+          "notes": "Structure inventory of the source cosmology's first layer, collected from citations in The_Ideation_Realm_First_Edition.md and research/ideation-realm/06-four-layers-reading.md: Expanse (actualities, atlas, bands), actualities (two kinds), Letters, Provinces, Chambers, Cradles, Inscriptions, NM, the Tribunal and the Unvoided Realm (the OPS's one Center). The Ideation Realm codex rules that a later layer is not a Letter, Province, Chamber, band or Cradle, adds no cell to the atlas and no seat to the Tribunal, and that the Unvoided Realm is in the OPS and is the OPS's mode, not a later layer's Center. Apeirons, antrums, givens and Primordial Antrarchs are tracked as unverified pending source definitions.",
+          "image": "assets/img/placeholder.svg"
         }
       ]
     }
