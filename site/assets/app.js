@@ -9,6 +9,7 @@
     );
 
   let TIERS = [];
+  let FRAMEWORK = null;
   let HAX = [];
   let PSW = [];
   let VSBW = [];
@@ -43,6 +44,7 @@
         fetch("data/entities.json").then((r) => r.json()).catch(() => ({ groups: [] })),
       ]);
       TIERS = tiers.tiers;
+      FRAMEWORK = tiers.framework || null;
       HAX = hax.groups;
       PSW = psw.tiers;
       VSBW = vsbw.groups;
@@ -57,6 +59,7 @@
       return;
     }
     renderLadder();
+    renderFramework();
     renderRefs();
     renderTerms();
     renderHax("");
@@ -97,6 +100,26 @@
           .join("")}
       </details>`
     ).join("");
+  }
+
+  function renderFramework() {
+    const box = $("#framework");
+    if (!FRAMEWORK || !box) return;
+    box.innerHTML = `
+      <details class="ref">
+        <summary>${esc(FRAMEWORK.title)}</summary>
+        <p class="muted">${esc(FRAMEWORK.note)}</p>
+        <table>
+          <thead><tr><th>Tier</th><th>What it holds in the OPS</th><th>Structures at this level</th></tr></thead>
+          <tbody>
+            ${FRAMEWORK.tiers.map(
+              (r) => `<tr><td>${esc(r.tier)} · ${esc(r.name)}</td><td>${esc(r.holds)}</td><td>${esc(r.structures)}</td></tr>`
+            ).join("")}
+          </tbody>
+        </table>
+        <h3>Are the tiers enough?</h3>
+        <ul>${FRAMEWORK.limits.map((l) => `<li>${esc(l)}</li>`).join("")}</ul>
+      </details>`;
   }
 
   function renderRefs() {

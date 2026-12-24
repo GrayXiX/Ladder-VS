@@ -274,22 +274,82 @@
       "brackets": [
         {
           "id": "8-A",
-          "name": "Outside",
-          "plain": "outside every framework, absolute non-relation",
-          "low": "outside one framework",
-          "high": "absolute non-relation",
+          "name": "Relative",
+          "plain": "supreme within one Setting or Frame: no framework over it inside that whole",
+          "low": "supreme within one Setting",
+          "high": "supreme within one Frame or totality",
           "plus": ""
         },
         {
           "id": "8-B",
           "name": "Absolute",
-          "plain": "the absolute, where a cosmology names one",
+          "plain": "the one that has no framework over it; the name for what is one and unrelated",
           "low": "",
           "high": "",
           "plus": ""
         }
       ],
-      "detail": "The Limit is outside the framework. Grades do not apply: Low/plain/High/+ belong to 8-A and to Tiers 1-7, not to 8-B. The limit has two positions only: Relative (8-A, supreme within one Setting/Frame) and Absolute (8-B, the one that has no framework over it; the name for what is one and unrelated). An immanent named ultimate inside one Setting is 8-A, not 8-B. 8-B is not reached by adding force, scope, layers, or degrees."
+      "detail": "The Limit is outside the framework. Grades do not apply: Low/plain/High/+ belong to 8-A and to Tiers 1-7, not to 8-B. The limit has two positions only: Relative (8-A, supreme within one Setting or Frame) and Absolute (8-B, the one that has no framework over it; the name for what is one and unrelated). An immanent named ultimate inside one Setting is 8-A, not 8-B. 8-B is not reached by adding force, scope, layers, or degrees."
     }
-  ]
+  ],
+  "framework": {
+    "title": "The OPS framework inside the Ladder",
+    "note": "The source cosmology (Roomless Door Cosmology / Olyvium, read from The_Official_OPS_Codex.docx) sits inside Tiers 1-8 as a framework, not as a profile or a separate ladder. Structural positions are not standings: a band is a tract, a Center is structural, a Tribunal seat is a judging position, and 'above' is founding, never rank. Infinon-many is a Nonmeta-Mathematics plurality for which 'how many?' is a category error, not a larger cardinal, so grades above Tier 2 are read by how much of the architecture is taken, never by quantity or force.",
+    "tiers": [
+      {
+        "tier": 1,
+        "name": "Local",
+        "holds": "Type I-IV civilizations and local structures inside one Letter: planet, star, galaxy, and the energy of one Letter's matter.",
+        "structures": "The physicality side of the nine bands as inhabitants meet it."
+      },
+      {
+        "tier": 2,
+        "name": "Setting",
+        "holds": "One Letter: a complete reality Inscription with Corpus, Reach, School, physical laws, constants, dimensionality, initial condition, causal history, Kernel, Cradle and aspects (2-D+ for a proper-class, multi-layered Letter that holds its own Tegmark IVs and EMR universes as proper parts).",
+        "structures": "Letter, Kernel, Cradle, Reach (Finite/Endless/Numberless/Overflowing), School; an Apeiron's maximal relevance is at the scope of one Letter (8-A)."
+      },
+      {
+        "tier": 3,
+        "name": "Collection",
+        "holds": "Many Letters sharing one foundation: one Province (one Reach x one School, infinitely many Letters), a run of Provinces, a School across all four Reaches (Type VI), and the whole Province array.",
+        "structures": "Provinces, Reaches, Schools; Letters as the lexicon that the PTL grammar holds."
+      },
+      {
+        "tier": 4,
+        "name": "Frame",
+        "holds": "One Expanse: 32 Provinces plus 32 Tribunal Chambers, the Communion and one Center.",
+        "structures": "4-A Provinces + Tribunal; 4-B Communion; 4-C Unvoided Realm; 4-D whole Expanse. The nine bands (Material, Primal, Specular, Informational, Notional, Empyrean, Malefic, Twisted, Abyssal) are patterns across this atlas by Ground, Property-density, Structure and Strain - 'the nine are a field, not a ladder'. Cradles are the Center viewed from inside a Letter."
+      },
+      {
+        "tier": 5,
+        "name": "Totality",
+        "holds": "The OPS as one thing: infinon-many complete Expanses held by one Center and five Antrum Founts.",
+        "structures": "5-B the frames held by one joint (Antrum Founts); 5-C the one Unvoided Realm; 5-D the full OPS. A Primordial Antrarch reaches every Instantiation from the Antrum (5-C/5-D by reach); Believe-Law is constitutional authority, not force."
+      },
+      {
+        "tier": 6,
+        "name": "Modes",
+        "holds": "The four layers of holding founded on the totality: how the whole is held, not a stronger whole.",
+        "structures": "6-A Actual (OPS raw M and MM actualities, NM instantiation, Letters, Provinces, Tribunal, bands); 6-B Structural (PTL grammar, four Morphs, Closure, conditions Free/Bound/True One/Null/Elided and parse gaps); 6-C Historical (Wake occurrence with weight and territory); 6-D Doxastic (SCS collective belief weighed); 6-E Complete (Ideation Realm finished blueprints). Letters A-E are founding, not rank."
+      },
+      {
+        "tier": 7,
+        "name": "Upper Orders",
+        "holds": "What is founded above the totality's definition or depth.",
+        "structures": "7-A the VMO's total definition; 7-B the depth above the Ideation Realm and the ten Aeonwells. 'Above' is founding, never rank."
+      },
+      {
+        "tier": 8,
+        "name": "Limit",
+        "holds": "What is relative to one whole, or outside every framework.",
+        "structures": "8-A Relative: an Apeiron as the independent origin of its own Letter, absolute at that Letter's scope and not an Antrarch's superior (origin is not rank); NM is not one of the Apeirons. 8-B Absolute: reserved for what has no framework over it, 'one and unrelated'; NM is the codex's non-actual substrate of instantiation (present in everything, a member of nothing, named adequately by no name), and no named OPS being is 8-B."
+      }
+    ],
+    "limits": [
+      "Yes - the eight tiers can hold the OPS, provided the grades are not read as size or power. Infinon-many is a category mistake for 'how many?', not a largest cardinal; the OPS's plurality is NM, not Domain M.",
+      "The two senses of 'letter' stay apart: a Letter is a complete reality Inscription (Tier 2), while a bracket letter A-E is a register ordered by founding (Tiers 1-7).",
+      "An Apeiron is an instantiated M or MM actuality, never a third kind and never NM; its absoluteness is relative to its own Letter (8-A), not the tier-free Absolute (8-B).",
+      "A band, Province, Chamber, Cradle, Center, Given, Antrum, Antrarch, atlas or Tribunal is a structural role inside a framework - not a tier of its own and not a power ranking."
+    ]
+  }
 }

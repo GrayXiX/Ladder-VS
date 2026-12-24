@@ -258,7 +258,7 @@ not exact translations.
 
 ## 9. Source-cosmology structure inventory (OPS)
 
-The source cosmology's first layer of holding (its OPS) has a structure inventory that the general Ladder must not silently inherit. It is read from `The_Official_OPS_Codex.docx` (Parts One to Twenty-Four); the full definitions are on the site's Terms page under "Source-cosmology structures (OPS)", and each structure has a profile card in `site/data/entities.json`.
+The source cosmology's first layer of holding (its OPS) has a structure inventory that the general Ladder must not silently inherit. It is read from `The_Official_OPS_Codex.docx` (Parts One to Twenty-Four); the full definitions live in the site's Terms under "Source-cosmology structures (OPS)" (`site/data/terms.json`), and the tier-by-tier placement lives in the Ladder's framework (`site/data/tiers.json`, `framework`). These are framework structures, not entity profiles.
 
 - **NM and the Expanse**: NM (Nonmeta-Mathematics) is the substrate categorially prior to mathematics that instantiates the OPS; it is present in everything, a member of nothing, and constitutes rather than is contained by the OPS. An Expanse is a complete expression of all consistent mathematical structures and every meta-mathematical account of them, plus the Twilight Ground holding the inconsistent ones; the OPS holds infinon-many Expanses, each an Instantiation differing only in NM instantiation-identity.
 - **Two kinds of actuality**: Domain M (mathematical structures, forms, properties, axioms, relations) and Domain MM (meta-mathematical systems, proofs, accounts, Testimony). NM instantiates both in their truest nature, with no third kind; an actuality is not its account.
@@ -273,6 +273,21 @@ The source cosmology's first layer of holding (its OPS) has a structure inventor
 - **Higher layers of holding**: PTL grammar (four Morphs Deixis/Genus/Proper/Singular, Closure, conditions Free/Bound/True One/Null/Elided, parse gaps), Wake occurrence (weight, territory, Fore Spirits, Erasure, Residual, Court, Bleeds, Calcification), SCS belief (weighed, Lingering, Formed, Hollow, moral stratum), and Completion. A derived layer adds no Letter, actuality, Province, Chamber, Cradle or band.
 
 **How this bears on Ladder placement.** These are structure roles inside one Setting and its modes of holding. They do not by themselves raise a Standing: a band is a tract, not a tier; a Center is structural, not a ruler; a Tribunal seat is a judging position, not a power ranking; an Apeiron is an origin, not a rank over an Antrarch. Placement comes from what a thing reaches as a whole (Tiers 1-8), and from explicit force or hax feats where force is claimed. The bracket letters A/B/C/D/E name registers ordered by founding; they are not a strength order, and the Absolute (8-B) has no grades.
+
+**Are the tiers enough to hold it?** Yes, structurally, provided the grades are not read as size or power:
+
+| Tier | What holds the OPS |
+|---|---|
+| 1 Local | Type I-IV civilizations and local structures inside one Letter; the physicality side of the bands |
+| 2 Setting | One Letter (complete reality Inscription, 2-D+ for a proper-class multi-layered Letter); an Apeiron's maximal relevance at one Letter's scope (8-A) |
+| 3 Collection | Many Letters in one Province, a run, a School across Reaches (Type VI), the Province array |
+| 4 Frame | One Expanse: 32 Provinces + 32 Tribunal Chambers + Communion + one Center; the nine bands as a field across the atlas; Cradles |
+| 5 Totality | The OPS as one: infinon-many Expanses held by one Center and five Antrum Founts; Primordial Antrarchs reach every Instantiation from the Antrum |
+| 6 Modes | 6-A OPS raw actualities, 6-B PTL, 6-C Wake, 6-D SCS, 6-E Ideation Realm — founding order, not rank |
+| 7 Upper Orders | 7-A VMO's total definition, 7-B depth above the Ideation Realm and the ten Aeonwells — founding, not rank |
+| 8 Limit | 8-A Relative: Apeirons as each Letter's own origin (origin is not rank); 8-B Absolute: no framework over it, 'one and unrelated' — NM is the non-actual substrate of instantiation, and no named OPS being is 8-B |
+
+Three boundaries keep this from breaking the scale: (1) `infinon-many` is a Domain NM plurality for which "how many?" is a category error, not a larger cardinal, so grades above Tier 2 are read by how much of the architecture is taken, never by quantity or force; (2) the two senses of "letter" stay apart — a Letter is a complete reality Inscription, while a bracket letter A-E is a register ordered by founding; (3) an Apeiron is an instantiated M or MM actuality, not a third kind and not NM, so its absoluteness is relative to its own Letter (8-A), never the tier-free Absolute (8-B).
 
 ## 10. Open
 
