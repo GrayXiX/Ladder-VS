@@ -212,6 +212,16 @@ th { color: var(--muted); font-weight: 600; font-size: .9rem; }
 
 .hax-group li b { color: var(--text); }
 
+.group-intro { margin: 0 0 .8rem; color: var(--muted); line-height: 1.55; }
+
+.termlist { margin: 0 0 .8rem; }
+.termlist dt { font-weight: 700; color: var(--text); margin: .9rem 0 .2rem; }
+.termlist dd { margin: 0 0 .6rem; color: var(--muted); line-height: 1.55; }
+.termlist dd p { margin: .25rem 0; }
+.termlist dd .def { color: var(--text); margin: 0 0 .35rem; }
+.termlist dd .detail b, .termlist dd .source b { color: var(--accent); }
+.termlist dd .source { font-size: .88rem; }
+
 .typebox {
   margin: .35rem 0 .2rem 1rem;
   border-left: 2px solid var(--line);

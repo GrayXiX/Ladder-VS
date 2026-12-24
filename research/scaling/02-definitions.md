@@ -218,8 +218,9 @@ sense).
 
 - **Upper Order.** What stands above a Totality's definition or depth: a total
   lattice of definitions, or a depth that passes through it.
-- **Limit.** What stands outside every framework. Bracket A: outside, absolute
-  non-relation. Bracket B: the absolute, where a cosmology names one.
+- **Limit.** What stands outside every framework. Bracket A: Relative, supreme
+  within one Setting or Frame, with no framework over it inside that whole.
+  Bracket B: Absolute, the one that has no framework over it, 'one and unrelated'.
 - **Absolute.** The one that has no framework over it. It is not a tier above
   "outside"; it is the name for what is one and unrelated.
 
@@ -249,3 +250,41 @@ sense).
   It is what destruction itself participates in, with the Good beyond being.
 - **Logical Space** is not a tier. It is all logical regions, including
   contradictory ones, held with equal claim to being.
+
+## 9. The OPS framework: philosophical reading
+
+The extensive per-term explanations now live on the site's Terms page under
+"Source-cosmology structures (OPS)" (`site/data/terms.json`), with a group intro,
+a philosophy paragraph, a "Not" clause and a codex section citation for each of
+the 24 terms. The four theses that hold the framework together are:
+
+1. **Categorial priority of NM.** Nonmeta-Mathematics is prior to both Domain M
+   (mathematical actuality) and Domain MM (meta-mathematical actuality), so it
+   instantiates both and is a member of neither. "Infinon-many" is an NM
+   plurality for which "how many?" is a category error, not a larger cardinal.
+   This is why the Ladder's grades above Tier 2 read how much of an architecture
+   is taken, never quantity or force.
+2. **Actuality is not its account.** A description of something as beyond being,
+   identity or predication is an account, not the referent. NM instantiates the
+   referent in its truest nature, so an Apeiron is an M or MM actuality by
+   constitution — never a third kind, never NM, and not immune to Believe-Law by
+   description alone. Proof, model, computation and name are relations to an
+   actuality, not its source.
+3. **Many origins, one Center.** There is no single monolithic ultimate
+   foundation (the Death of Monolith): many distinct Apeirons, each the origin
+   of its own proper-class multi-layered Letter, with Instantiation belonging to
+   NM alone, Origin generating the Letter's constitution, and Relevance being
+   the Letter's standing to it. The infinon-many Expanses are held as one OPS by
+   one Center (the Unvoided Realm) and five Antrum Founts, one per Foundational
+   Given; each Fount with its resident Primordial Antrarch is an Antrum. A
+   Given is a constitutional axis, not one more content, and Believe-Law is the
+   Antrarch's governing constitution, not what the Three Properties become.
+4. **Founding, not rank.** Origin is not rank (an Apeiron is not above an
+   Antrarch), "above" is founding (Modes and Upper Orders are not power ranks),
+   and a band, Province, Chamber, Cradle, Center, atlas or Tribunal is a
+   structural role inside a framework, not a tier of its own. An Apeiron's
+   absoluteness is relative to its own Letter (8-A); 8-B is reserved for what
+   has no framework over it, "one and unrelated".
+
+The full tier-by-tier placement is in `tiers.json` under `framework`, rendered
+on the Ladder page; `00-ladder-draft.md` section 9 carries the same mapping.

@@ -160,8 +160,16 @@
       (g) => `
       <details class="hax-group" open>
         <summary>${esc(g.group)} <span class="count">${g.items.length}</span></summary>
+        ${g.intro ? `<p class="muted group-intro">${esc(g.intro)}</p>` : ""}
         <dl class="termlist">
-          ${g.items.map((it) => `<dt>${esc(it.term)}</dt><dd>${esc(it.definition)}</dd>`).join("")}
+          ${g.items.map((it) => `
+            <dt>${esc(it.term)}</dt>
+            <dd>
+              <p class="def">${esc(it.definition)}</p>
+              ${it.philosophy ? `<p class="detail"><b>Philosophy.</b> ${esc(it.philosophy)}</p>` : ""}
+              ${it.not ? `<p class="detail"><b>Not.</b> ${esc(it.not)}</p>` : ""}
+              ${it.source ? `<p class="muted source"><b>Source.</b> ${esc(it.source)}</p>` : ""}
+            </dd>`).join("")}
         </dl>
       </details>`
     ).join("");

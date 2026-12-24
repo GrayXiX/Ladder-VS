@@ -7,116 +7,192 @@
       "items": [
         {
           "term": "World / Setting",
-          "definition": "A maximal whole with its own laws, contents and inside, and nothing of its kind outside it that would be part of it. It is a unit of what there is, not a location in a larger world. Two Settings are distinguished by their laws, constants, history and contents, not by coordinates in one space."
+          "definition": "A maximal whole with its own laws, contents and inside, and nothing of its kind outside it that would be part of it. It is a unit of what there is, not a location in a larger world. Two Settings are distinguished by their laws, constants, history and contents, not by coordinates in one space.",
+          "philosophy": "Maximality does the work that size cannot. A Setting is a unit of what there is, individuated by its laws, constants, dimensionality, initial condition and history — not by coordinates in a space that would already have to contain it. Two Settings can therefore be wholly separate without being 'far apart', and none is a part of another.",
+          "not": "A location in a larger world (that is a part, Tier 1); a franchise, canon or brand; a Collection of many Settings.",
+          "source": "Modal metaphysics: Lewis's maximal spatiotemporal whole, Plantinga's maximal state of affairs, Stalnaker's way things could be. The Ladder keeps maximality and own laws/contents without requiring modal realism."
         },
         {
           "term": "Part / Local",
-          "definition": "A proper part of one Setting. It is not a smaller Setting: the relation is part to whole, not small to large."
+          "definition": "A proper part of one Setting. It is not a smaller Setting: the relation is part to whole, not small to large.",
+          "philosophy": "Mereology distinguishes a proper part from a lesser whole of the same kind. A city inside a world is not a smaller world: the relation is part-to-whole, so what a part can reach is measured against the whole it belongs to.",
+          "not": "A smaller Setting. Small-to-large is not the same relation as part-to-whole.",
+          "source": "Mereology: the proper-part relation (Fine, Simons)."
         },
         {
           "term": "Collection",
-          "definition": "A plurality of Settings under a common foundation, with no center or judge of its own. It is a many considered as a range, not a one with an inside."
+          "definition": "A plurality of Settings under a common foundation, with no center or judge of its own. It is a many considered as a range, not a one with an inside.",
+          "philosophy": "A plurality is not automatically a whole. Many Settings can share a foundation and still have no inside, no center and no judging aspect of their own — a many considered as a range, the way a heap is not a further object over its stones.",
+          "not": "A Setting (it has no inside of its own); a Frame (it adds a judging side and a Center).",
+          "source": "The many-one distinction in mereology and the philosophy of plurality."
         },
         {
           "term": "Frame",
-          "definition": "The least whole with many Settings, a judging aspect (what can be said or proved about them), and a center where they converge and are fixed. It is an architecture, not a world: it has no inside of its own, and it is not one of its Settings."
+          "definition": "The least whole with many Settings, a judging aspect (what can be said or proved about them), and a center where they converge and are fixed. It is an architecture, not a world: it has no inside of its own, and it is not one of its Settings.",
+          "philosophy": "A Frame is the least architecture that makes a plurality one thing: many Settings, a judging aspect (what can be said, proved or worked about them), and a center where their contents converge and are fixed. The point is structural rather than epistemological — a framework of conditions, not another object inside the world.",
+          "not": "A Setting; a Collection (it adds the judge and the Center); a Mode (the Mode is how the whole is held).",
+          "source": "Kant's conditions of possible experience and Floridi's level of abstraction, used only for the structural core (many, judged, centered)."
         },
         {
           "term": "Totality",
-          "definition": "Every Frame taken as one: the whole of a domain held as one by a joint that makes it one. It is not a member of itself and not the set of its members."
+          "definition": "Every Frame taken as one: the whole of a domain held as one by a joint that makes it one. It is not a member of itself and not the set of its members.",
+          "philosophy": "A whole with no outside cannot be one more item inside itself, nor the set of its members. A Totality holds every Frame as one by a joint that makes it one. This is why it is the top of what is contained, and why no mode or upper order is just a larger member of it.",
+          "not": "A Frame (it holds every Frame); a Mode (the Mode is how it is held); 'all fiction' as a set.",
+          "source": "Hegel's 'the true is the whole', Spinoza's substance, and the set-theoretic universe as a proper class; the Ladder takes the structural point without any one dialectic."
         },
         {
           "term": "Mode",
-          "definition": "A determination of how a content is held, not of what it is. Modes are ordered by founding, not by degree, and a later mode is not stronger. The five: actual, structural, historical, doxastic, complete."
+          "definition": "A determination of how a content is held, not of what it is. Modes are ordered by founding, not by degree, and a later mode is not stronger. The five: actual, structural, historical, doxastic, complete.",
+          "philosophy": "A Mode answers 'how is this content held?', not 'what is it?'. The same content can be held as it stands, structurally, as occurred, as believed, or complete, and no one of those is a part of the content or a stronger version of another. Modes are ordered by founding — which stands on which — and that order is not a rank.",
+          "not": "A rank, a part, or a viewpoint on a hidden thing. A Mode is a register of holding.",
+          "source": "The mode/attribute distinction in Aristotle and Spinoza, and Kant's modality, taken only for the form 'how held, not what held'."
         }
-      ]
+      ],
+      "intro": "The units ask what kind of whole a thing is: a part, a world, a many, an architecture, a totality, or a mode of holding. The distinction is structural, not a matter of size or power."
     },
     {
       "group": "Structure",
       "items": [
         {
           "term": "Aspect",
-          "definition": "A respect in which one whole is intelligible, distinguished formally and not really. Two Aspects of one thing are not two things and not two copies; they overlap in the same thing, and neither is a removable part. Examples: spatial and temporal structure, information, concept and symbol."
+          "definition": "A respect in which one whole is intelligible, distinguished formally and not really. Two Aspects of one thing are not two things and not two copies; they overlap in the same thing, and neither is a removable part. Examples: spatial and temporal structure, information, concept and symbol.",
+          "philosophy": "An Aspect is a respect in which one whole is intelligible, distinguished formally and not really. Two Aspects overlap in the same thing: the whole is present under each, and neither can be removed as a part. This is why two aspects of one world are not two worlds and not two copies of it.",
+          "not": "A version of the thing, a layer, a copy, or a perspective (a perspective belongs to a knower; an Aspect belongs to the thing).",
+          "source": "Scotus's formal distinction (real in thought, not a division of things) and Spinoza's attributes."
         },
         {
           "term": "Register",
-          "definition": "One of the four faces under which a content is held: meaning, kind, address, difference. A register is not a part of the content; it is the face under which a count takes it."
+          "definition": "One of the four faces under which a content is held: meaning, kind, address, difference. A register is not a part of the content; it is the face under which a count takes it.",
+          "philosophy": "A Register is one of the faces under which a content is held: meaning, kind, address, difference. It is not a component of the content but the face a structural holding takes the content under, generalizing the four Morphs of the source cosmology's grammar layer.",
+          "not": "A part of the content; a time or a sequence of moments.",
+          "source": "The Ladder's own; generalizes the PTL's four Morphs (Deixis, Genus, Proper, Singular)."
         },
         {
           "term": "Bracket",
-          "definition": "The letter in a label: the register inside a tier, as in 2-D. Letters mark the order of founding among the registers of a tier, not a strength order: 6-E is not more powerful than 6-A, it stands on more. 8-B has no bracket letters; the Absolute has no grades."
+          "definition": "The letter in a label: the register inside a tier, as in 2-D. Letters mark the order of founding among the registers of a tier, not a strength order: 6-E is not more powerful than 6-A, it stands on more. 8-B has no bracket letters; the Absolute has no grades.",
+          "philosophy": "The letter in a label names the register inside a tier, and the letters mark the order of founding among those registers. Founding is not strength: 6-E is founded on more than 6-A, but that does not make it more powerful. 8-B has no bracket letters, because the Absolute has no grades.",
+          "not": "A power rank; a distinct Ladder 'Letter' (a complete reality Inscription in the OPS, a different sense of the word).",
+          "source": "The Ladder's own labeling convention; contrasted with OPS, Section VI."
         },
         {
           "term": "Grade",
-          "definition": "Low, plain, High or +: the position inside a bracket. + is the bracket's limit, not a rank above High. Grades apply to 8-A and to Tiers 1-7; 8-B has no grades."
+          "definition": "Low, plain, High or +: the position inside a bracket. + is the bracket's limit, not a rank above High. Grades apply to 8-A and to Tiers 1-7; 8-B has no grades.",
+          "philosophy": "Low, plain, High and + are positions inside a bracket, spread over what that bracket can give. '+' is the limit of the bracket — the point where a thing has all the bracket can give and begins to be read as the next — not a rank above High. No addition of lower things reaches a higher tier; the jump is a new framework.",
+          "not": "A measure of force or a step toward the next tier by accumulation; grades do not apply to 8-B.",
+          "source": "The Ladder's own convention, adapted from the know-how of VSBW/PSW tier grading."
         },
         {
           "term": "Reach",
-          "definition": "The size of a Setting's fundamental domain, counted by what can hold it: bounded, countable, uncountable but set-sized, or a proper class. It is a coordinate, not power."
+          "definition": "The size of a Setting's fundamental domain, counted by what can hold it: bounded, countable, uncountable but set-sized, or a proper class. It is a coordinate, not power.",
+          "philosophy": "Reach counts the size of a Setting's fundamental domain by what can hold it: bounded, countable, uncountable but set-sized, or a proper class. It is a coordinate of a Collection, not a measure of what a being can do.",
+          "not": "Power. A larger fundamental domain is not a stronger thing.",
+          "source": "Cardinality and proper-class size in set theory, used as a coordinate rather than a rank."
         },
         {
           "term": "Instantiation",
-          "definition": "One complete occurrence of a structure, individuated by something the structure itself does not carry. Two instantiations can hold the same structure and differ only in identity."
+          "definition": "One complete occurrence of a structure, individuated by something the structure itself does not carry. Two instantiations can hold the same structure and differ only in identity.",
+          "philosophy": "If two occurrences have the same structure, what makes this one this one? Instantiation answers that identity is not a structural property: an occurrence is individuated by the instantiating substrate, not by anything the structure carries inside itself. This is how the OPS holds infinon-many complete Expanses with the same content.",
+          "not": "A copy, a variant, or a different mathematical structure. Identical structures can differ in instantiation-identity alone.",
+          "source": "The problem of structural universals and the principle of the identity of indiscernibles; OPS, Sections I-II."
         },
         {
           "term": "School",
-          "definition": "The foundation a structure is written in: its primitive objects and relations. It is a language of inscription, not an axis of reality; one structure can be written in several."
+          "definition": "The foundation a structure is written in: its primitive objects and relations. It is a language of inscription, not an axis of reality; one structure can be written in several.",
+          "philosophy": "A School is the foundation in which a structure is written — the primitive objects and relations chosen as fundamental. It is a language of inscription rather than an axis of reality: one structure can be written in several Schools and have several addresses in the atlas.",
+          "not": "A separate reality, a dimension, or a rank of foundations.",
+          "source": "The foundational-systems debate in mathematics (set, category, type, topos, model, computation, geometry, algebra); OPS, Section VIII."
         }
-      ]
+      ],
+      "intro": "The structural terms say how one whole is articulated: in overlapping aspects, under faces, by register and grade, and by reach, instantiation and foundation."
     },
     {
       "group": "Time",
       "items": [
         {
           "term": "Sequence",
-          "definition": "The order of before and after. It is not in the content as such; it is what holding one thread of history adds to a whole."
+          "definition": "The order of before and after. It is not in the content as such; it is what holding one thread of history adds to a whole.",
+          "philosophy": "Before-and-after is not in a content as such; it is what holding one thread of history as the only history adds. The structural layer has addresses, not moments, and the completion layer is current rather than dated.",
+          "not": "A universal clock running through every layer or Setting.",
+          "source": "OPS, Section XVIII (Manifestation, Fixation, Dissolution) and the Time tables in 02-definitions.md."
         },
         {
           "term": "Duration",
-          "definition": "How long a process takes, measured in a Setting's own time."
+          "definition": "How long a process takes, measured in a Setting's own time.",
+          "philosophy": "How long a process takes is measured inside a Setting's own time, by its own held thread. There is no external measure that tells duration across separate Settings.",
+          "not": "A cross-Setting comparison or a rank.",
+          "source": "Structure-relative time; 02-definitions.md, section 4."
         },
         {
           "term": "Occurrence",
-          "definition": "The event held as substance. It is not in time: the layer that carries it has no time of its own to put it in."
+          "definition": "The event held as substance. It is not in time: the layer that carries it has no time of its own to put it in.",
+          "philosophy": "Occurrence is the event held as conceptual substance, with weight and territory rather than a date. The layer that carries occurrence has no time of its own in which to place it, so 'when' is replaced by 'how much it carries' and 'what causal ground it holds'.",
+          "not": "A timestamp, a memory, or an event located in a global timeline.",
+          "source": "All of History (Wake), Sections III-V; The_Ideation_Realm_First_Edition.md, layer table."
         },
         {
           "term": "Separate times",
-          "definition": "Each Setting has its own time, because time is an Aspect of its own spatiotemporal structure and its history is its own thread. Two times are separate when they belong to different maximal wholes, and no third time contains both. Within one Setting, the dimensionality can be transfinite, so one world can have several temporal axes."
+          "definition": "Each Setting has its own time, because time is an Aspect of its own spatiotemporal structure and its history is its own thread. Two times are separate when they belong to different maximal wholes, and no third time contains both. Within one Setting, the dimensionality can be transfinite, so one world can have several temporal axes.",
+          "philosophy": "Time is an Aspect of a Setting's spatiotemporal structure, and its history is its own held thread. Two times are separate when they belong to different maximal wholes and no third time contains both; within one Setting the temporal basis can itself be transfinite, so one world can have several temporal axes. The layers of holding are also untimed in different ways: the grammar layer has addresses not moments, occurrence has weight not clocks, belief is weighed, and completion is current.",
+          "not": "One universal timeline containing every fiction, or a time dimension that by itself makes something higher.",
+          "source": "02-definitions.md, section 4; OPS, Sections VI, XVIII; All of History and SCS layer rules."
         },
         {
           "term": "Now",
-          "definition": "For a Setting, the position on its held thread. For the completion layer, not a moment in a sequence but the current state of each thing, updated when the thing changes."
+          "definition": "For a Setting, the position on its held thread. For the completion layer, not a moment in a sequence but the current state of each thing, updated when the thing changes.",
+          "philosophy": "For a Setting, 'now' is a position on the thread Fixation holds as its history. For the completion layer, it is not a moment in a sequence but the current state of each finished whole: each thing as it is, updating without a before and after.",
+          "not": "A global present shared by all Settings or layers.",
+          "source": "OPS, Section XVIII; Ideation Realm codex (blueprint is current, not dated)."
         }
-      ]
+      ],
+      "intro": "Time is not one universal line. Each maximal whole carries its own sequence and history, and the higher modes of holding are not timed at all."
     },
     {
       "group": "Order and limit",
       "items": [
         {
           "term": "Field",
-          "definition": "An order with several independent axes and no rank. Two things can be near on one axis and far on another."
+          "definition": "An order with several independent axes and no rank. Two things can be near on one axis and far on another.",
+          "philosophy": "A field is an order with several independent axes and no rank. Nearness is read per axis, so two things can be near on one and far on another; the Ideation Realm and the OPS's nine bands are fields in this sense, not ladders.",
+          "not": "A hierarchy, a chain of being, or a scale of strength.",
+          "source": "Multidimensional order; Ideation Realm codex ('each blueprint has a complete position and no position is a rank'); OPS, Section XXII ('the nine are a field, not a ladder')."
         },
         {
           "term": "Center",
-          "definition": "A point where a Frame's contents converge and are fixed. It is structural, not spatial, and it is not a ruler."
+          "definition": "A point where a Frame's contents converge and are fixed. It is structural, not spatial, and it is not a ruler.",
+          "philosophy": "A Center is a structural point where a Frame's contents converge and are fixed — not a spatial middle and not a ruler. What is fixed there is fixed for the whole architecture; it is a locus of convergence, not a throne.",
+          "not": "A spatial location, a summit, or a being that rules by force.",
+          "source": "OPS, Sections XIV-XVI (the Unvoided Realm as one Center); 02-definitions.md, section 5."
         },
         {
           "term": "Nearness / Distance",
-          "definition": "Nearness is the overlap of complete positions; distance is the cost of translating between them. Neither is travel."
+          "definition": "Nearness is the overlap of complete positions; distance is the cost of translating between them. Neither is travel.",
+          "philosophy": "Nearness is the overlap of complete positions; distance is the cost of translating between them. Both are structural relations between positions in a field, not travel across space.",
+          "not": "Physical travel, temporal gap, or power difference.",
+          "source": "Ideation Realm codex (ordering as a centerless field); 02-definitions.md, section 5."
         },
         {
           "term": "Upper Order",
-          "definition": "What stands above a Totality's definition or depth: a total lattice of definitions, or a depth passing through it."
+          "definition": "What stands above a Totality's definition or depth: a total lattice of definitions, or a depth passing through it.",
+          "philosophy": "An Upper Order stands above a Totality's definition or depth: a total lattice of definitions, or a depth passing through it. It is an order of founding, not of rank — 'above' does not mean 'more powerful than', and only an explicit force/capacity feat makes a force claim.",
+          "not": "A stronger totality or a bigger collection of Settings.",
+          "source": "The Ladder's founding-vs-rank reading; 02-definitions.md, section 6; VMO and Aeonwells in the Ideation Realm codex."
         },
         {
           "term": "Limit",
-          "definition": "What stands outside every framework: outside (absolute non-relation), or the absolute (the one a cosmology names)."
+          "definition": "What stands outside every framework: outside (absolute non-relation), or the absolute (the one a cosmology names).",
+          "philosophy": "The Limit stands outside every framework, and has two positions: Relative (8-A, supreme within one Setting or Frame) and Absolute (8-B, what has no framework over it). It is not reached by adding force, scope, layers or degrees, because it is a change of framework, not a maximum of quantity.",
+          "not": "A tier above everything else, or a reward for accumulating power.",
+          "source": "02-definitions.md, section 6; tiers.json, Tier 8."
         },
         {
           "term": "Absolute",
-          "definition": "The one that has no framework over it. It is not a tier above outside; it is the name for what is one and unrelated."
+          "definition": "The one that has no framework over it. It is not a tier above outside; it is the name for what is one and unrelated.",
+          "philosophy": "The Absolute is 'the one that has no framework over it — the name for what is one and unrelated'. It is not a tier above 'outside', not a strongest being inside a Setting, and has no grades. An immanent named ultimate inside one Setting is 8-A, not 8-B.",
+          "not": "A supreme inhabitant of a cosmology, or the top rung of a power ladder.",
+          "source": "Strict Tier 8 reading; OPS Section I (Death of Monolith: many Apeirons, no single all-encompassing foundation)."
         }
-      ]
+      ],
+      "intro": "Founding, not rank: field, center and nearness describe how positions relate inside a framework, while Upper Orders and the Limit describe what stands above or outside it."
     },
     {
       "group": "Source-cosmology structures (OPS)",
@@ -124,101 +200,174 @@
       "items": [
         {
           "term": "NM (Nonmeta-Mathematics)",
-          "definition": "Domain NM is the substrate categorially prior to mathematics that instantiates the OPS. It is present in everything, a member of nothing, and adequate to no name; it instantiates both M and MM actualities and is itself neither. The OPS does not contain NM — it is constituted by it."
+          "definition": "Domain NM is the substrate categorially prior to mathematics that instantiates the OPS. It is present in everything, a member of nothing, and adequate to no name; it instantiates both M and MM actualities and is itself neither. The OPS does not contain NM — it is constituted by it.",
+          "philosophy": "NM answers a categorial, not a quantitative, question: what makes mathematical and meta-mathematical structures actual at all? Because NM is prior to both domains, it can instantiate an actuality in its truest nature without forcing a formless or propertyless thing into a conventional form. It is present in everything and a member of nothing, so it is neither a substance among substances nor a supreme being: it is the instantiating substrate, the presupposition of every account, and no account of it is it.",
+          "not": "Domain M, Domain MM, a third kind of actuality, an Apeiron, or a being inside the OPS. The OPS is constituted by NM, not a container holding NM.",
+          "source": "The_Official_OPS_Codex.docx, Preface and Section I (NM-Constituted Foundation; The Law of the Unsaid); Section II."
         },
         {
           "term": "Expanse",
-          "definition": "A complete expression of all consistent mathematical structures and every meta-mathematical account of them, extended by a Twilight Ground that holds the inconsistent ones. It is a structured manifold with three aspects (Provinces, Tribunal, Communion) and one Center; the OPS holds infinon-many Expanses, each an Instantiation differing only in instantiation-identity."
+          "definition": "A complete expression of all consistent mathematical structures and every meta-mathematical account of them, extended by a Twilight Ground that holds the inconsistent ones. It is a structured manifold with three aspects (Provinces, Tribunal, Communion) and one Center; the OPS holds infinon-many Expanses, each an Instantiation differing only in instantiation-identity.",
+          "philosophy": "An Expanse is not a multiverse of universes but a complete expression of all consistent mathematical structures together with every account of them, extended by a Twilight Ground for inconsistent ones. Its 'infinon-many' plurality is a NM plurality for which 'how many?' is a category error — cardinality is a Domain M predicate and does not apply. What makes the Expanse one structured manifold rather than a heap is its topology of Provinces, its Tribunal, its Communion, and one Center.",
+          "not": "A Tegmark IV, an EMR multiverse, a flat set of mathematical objects, or a single universe. Those multiverses are proper parts inside Letters.",
+          "source": "OPS, Section VI (What an Expanse Is; The Expanse Is Not a Tegmark IV) and Section II (What Infinon-Many Means)."
         },
         {
           "term": "M-actuality and MM-actuality (two kinds)",
-          "definition": "The two exhaustive kinds of instantiated actuality. M is mathematical actuality (structures, forms, properties, operations, axioms, relations); MM is meta-mathematical actuality (systems, proofs, axiom-sets, limitations, formal accounts, Testimony). The kind follows from what a thing is, not from how it is described; there is no third kind, and NM is not counted among them."
+          "definition": "The two exhaustive kinds of instantiated actuality. M is mathematical actuality (structures, forms, properties, operations, axioms, relations); MM is meta-mathematical actuality (systems, proofs, axiom-sets, limitations, formal accounts, Testimony). The kind follows from what a thing is, not from how it is described; there is no third kind, and NM is not counted among them.",
+          "philosophy": "The distinction is between kinds of constitution, not kinds of description or tools. A structure is M because of what it is, before any proof or formalism finds it; a proof as a thing in its own right is MM, while the ink marks or a person's written argument are only accounts of it. Because the two kinds are exhaustive of what NM instantiates, a being beyond ordinary predication is still M or MM by constitution — never a third, 'ineffable' domain.",
+          "not": "Two sets of tools, two levels of reality, or a hierarchy with MM above M; neither kind includes NM, the Three Properties, Unique-Ness, Believe-Law, or the Untallied.",
+          "source": "OPS, Section I (Two Kinds of Instantiated Actuality, and No Third; Actuality Is Not Its Account; What Is Not an Actuality in This Count)."
         },
         {
           "term": "Letter",
-          "definition": "A complete reality Inscription: a mathematical structure written in one School at one Reach, defined by its Corpus, Reach, School, physical laws, constants, dimensionality, initial condition, causal history, Kernel, Cradle, and up to four aspects (spatial-temporal structure, information, concept and symbol). A Letter holds Tegmark IVs and EMR universes as proper parts, never the whole Expanse. Distinct from the Ladder's bracket letter (A-E), which names a register ordered by founding."
+          "definition": "A complete reality Inscription: a mathematical structure written in one School at one Reach, defined by its Corpus, Reach, School, physical laws, constants, dimensionality, initial condition, causal history, Kernel, Cradle, and up to four aspects (spatial-temporal structure, information, concept and symbol). A Letter holds Tegmark IVs and EMR universes as proper parts, never the whole Expanse. Distinct from the Ladder's bracket letter (A-E), which names a register ordered by founding.",
+          "philosophy": "The shift from 'universe' to 'Letter' is a shift from thinking of space as the primary thing to thinking of a complete written reality as the primary thing. A Letter is the exact unit a lexicon gives to grammar: one whole Inscription with laws, constants, history, Kernel and Cradle, held by the PTL as one. Its Kernel is not a part among parts but what makes its parts belong to one Letter; its 'up to four aspects' is a feature of this source cosmology's definition, not a cap on the Ladder's Aspects.",
+          "not": "A location, a multiverse member, a man/dragon/law (those are Inscriptions but not Letters), or the Ladder's bracket letter A-E (a founding register in a tier label).",
+          "source": "OPS, Section VI (What a Letter in a Province Is, I-IV); 'Scholars say Letter, poets say Monad'."
         },
         {
           "term": "Apeiron",
-          "definition": "A being described as beyond ordinary being, identity, determination, or mathematical predication. NM instantiates it in its truest nature, so it is an actuality of kind M or MM by its constitution — not a third kind, not NM, and not immune to everything by description alone. There are many distinct Apeirons, each the independent origin of its own proper-class, multi-layered Letter (the Death of Monolith); instantiation belongs to NM alone, origin is the Letter's constitution generated from the Apeiron's nature, and relevance is the Letter's standing to it. Origin is not rank and not an event."
+          "definition": "A being described as beyond ordinary being, identity, determination, or mathematical predication. NM instantiates it in its truest nature, so it is an actuality of kind M or MM by its constitution — not a third kind, not NM, and not immune to everything by description alone. There are many distinct Apeirons, each the independent origin of its own proper-class, multi-layered Letter (the Death of Monolith); instantiation belongs to NM alone, origin is the Letter's constitution generated from the Apeiron's nature, and relevance is the Letter's standing to it. Origin is not rank and not an event.",
+          "philosophy": "The codex separates the referent from the account made about it: 'beyond being, identity, determination or predication' is a description, and a negative description does not establish a non-actual or immune being. NM instantiates the referent in its truest nature, so it is an M or MM actuality and is reached by Believe-Law like anything else. The Death of Monolith replaces the assumption of one all-encompassing ultimate foundation with many distinct Apeirons, each the origin of its own proper-class multi-layered Letter; Origin (generation of a Letter's constitution), Relevance (the Letter's standing to it) and Instantiation (NM's alone) are three different relations, and origin is neither rank nor event.",
+          "not": "NM, a third kind of actuality, a single monolithic first principle, a being above an Antrarch, or something outside the two actuality kinds by virtue of being called ineffable.",
+          "source": "OPS, Section I (The Apeiron, and Actuality; More Than One Apeiron; The Death of Monolith; What the Death of Monolith Does Not Touch; Which Letters Have an Apeiron); Section LXXIII."
         },
         {
           "term": "Five Foundational Givens",
-          "definition": "Instantiation, Symbolism, Attestation, Abstract-Ness, and Individuality: the constitutional axes on which the Antrum architecture is built, given to every actuality and unified one per Fount across infinon-many Instantiations. They are not five more Three Properties, and Symbolism, Abstract-Ness, and Individuality appear in both roles with distinct senses (Foundational axis vs. what one thing carries)."
+          "definition": "Instantiation, Symbolism, Attestation, Abstract-Ness, and Individuality: the constitutional axes on which the Antrum architecture is built, given to every actuality and unified one per Fount across infinon-many Instantiations. They are not five more Three Properties, and Symbolism, Abstract-Ness, and Individuality appear in both roles with distinct senses (Foundational axis vs. what one thing carries).",
+          "philosophy": "The Givens are constitutional axes rather than items of content: they state what it is for a thing to be instantiated, to stand for something, to be answerable to an account, to admit of abstract and concrete, and to be this thing and not another. Their shared names with three of the Properties are not a merger: as a Given, Symbolism is one foundational axis unified at a Fount across all Instantiations; as a Property, it is what one particular thing carries. Unique-Ness is kept separate again — a carrier-specific trait, not universal.",
+          "not": "Five additional Three Properties, five kinds of content, or a replacement for the Three Properties and Unique-Ness.",
+          "source": "OPS, Section V (The Five Givens; A Given and a Property Are Not the Same Role; The Three Categories Kept Apart) and Section XX."
         },
         {
           "term": "Antrum Fount",
-          "definition": "The locus in the Unvoided Realm where one Foundational Given is unified across infinon-many Instantiations, together with the Forms that express it. Not a physical place, mathematical structure, or source of instantiation; it is one of five joints that make the infinon-many Expanses a single OPS. An Antrum Fount with a resident is an Antrum; when the seat empties it is a Fount again."
+          "definition": "The locus in the Unvoided Realm where one Foundational Given is unified across infinon-many Instantiations, together with the Forms that express it. Not a physical place, mathematical structure, or source of instantiation; it is one of five joints that make the infinon-many Expanses a single OPS. An Antrum Fount with a resident is an Antrum; when the seat empties it is a Fount again.",
+          "philosophy": "A Fount solves a problem of unity: infinon-many Expanses share content but are individuated by NM, so what makes them a single OPS rather than a heap of parallel realities? Each Fount is a joint where one Given is the same across every Instantiation, like a spring where one water wells up before running into many channels. It unifies the foundation, not the identities of its Forms — Death and Time remain distinct expressions of Instantiation.",
+          "not": "A physical spring or cave, a mathematical structure, a Testimony, a source of instantiation (NM alone instantiates), or fourteen separate Founts.",
+          "source": "OPS, Section XX (The Antrum Founts; What a Fount Is; What a Fount Unifies; What Holds the OPS Together)."
         },
         {
           "term": "Antrum",
-          "definition": "An Antrum Fount held by its resident Primordial Antrarch: the structural locus from which that Antrarch governs one Given across every Instantiation, not a throne, palace, or physical cave. The Three Properties converge at the Center, which is why acting from an Antrum reaches everything that draws on them, across every Expanse, far more widely than acting from a Cradle."
+          "definition": "An Antrum Fount held by its resident Primordial Antrarch: the structural locus from which that Antrarch governs one Given across every Instantiation, not a throne, palace, or physical cave. The Three Properties converge at the Center, which is why acting from an Antrum reaches everything that draws on them, across every Expanse, far more widely than acting from a Cradle.",
+          "philosophy": "An Antrum is the same Fount under a resident: the structural locus where a Primordial Antrarch is anchored to govern one Given across every Instantiation. Its power relative to a Cradle follows from convergence — the Three Properties of everything in every Expanse meet at the Center, so a change made at the source reaches everything that draws on them, whereas a Cradle reaches at most one Expanse where the properties are carried. Even perceiving that convergence is gated: an 8th Weave being can see the Center from a Cradle, but interaction begins at the 9th Weave.",
+          "not": "A throne, palace, physical cave, seat of political power, or a second kind of place over the Fount.",
+          "source": "OPS, Sections XVII, XX (Fount and Antrum), LXX (What the Antrum Looks Like; Why an Antrum Is More Powerful Than a Cradle)."
         },
         {
           "term": "Primordial Antrarch",
-          "definition": "The resident Entangler of an Antrum Fount; at most five, one per Fount, each carrying Believe-Law and governing that Foundational Given through its distinct Forms across infinon-many Instantiations. Not NM, not a Form 0 made larger, and not made by strength, reach, or accumulation; an Apeiron can hold the seat without changing nature, a Form 0 can become one by NM's instantiation alone, and an Antrarch who becomes a True One leaves the Fount empty."
+          "definition": "The resident Entangler of an Antrum Fount; at most five, one per Fount, each carrying Believe-Law and governing that Foundational Given through its distinct Forms across infinon-many Instantiations. Not NM, not a Form 0 made larger, and not made by strength, reach, or accumulation; an Apeiron can hold the seat without changing nature, a Form 0 can become one by NM's instantiation alone, and an Antrarch who becomes a True One leaves the Fount empty.",
+          "philosophy": "An Antrarch is defined by constitutional office, not by magnitude. At most five stand, one per Fount, each governing a Given through its distinct Forms everywhere that Given stands; that office is not built by conquest, accumulation of Forms, or greater reach. Being constituted by NM is not being NM, and an Apeiron who takes the seat keeps its nature while gaining the seat's authority — so no 'strongest being' reading follows. Leaving the seat to become a True One is a change of founding order, not a promotion in rank.",
+          "not": "NM, a Form 0 made larger, a holder of one Form singly, a governor of every aspect of every structure, or a being above an Apeiron.",
+          "source": "OPS, Section XXI (The Primordial Antrarchs); Part Fifteen, Sections LXX-LXXIII."
         },
         {
           "term": "Believe-Law",
-          "definition": "The indivisible governing constitution of a Primordial Antrarch, held through their Antrum Fount, by which the Foundational Given stands as what it is across its Instantiations and is expressed through its Forms without dependence on an external source. Not what the Three Properties and Unique-Ness become at a Fount, and not a universal anti-Apeiron principle: it reaches an Apeiron nature as anything else instantiated, opposing it only where a Form's concept bears on a feature it has."
+          "definition": "The indivisible governing constitution of a Primordial Antrarch, held through their Antrum Fount, by which the Foundational Given stands as what it is across its Instantiations and is expressed through its Forms without dependence on an external source. Not what the Three Properties and Unique-Ness become at a Fount, and not a universal anti-Apeiron principle: it reaches an Apeiron nature as anything else instantiated, opposing it only where a Form's concept bears on a feature it has.",
+          "philosophy": "Believe-Law is the governing constitution by which a Given stands as what it is with nothing external vouching for it: 'Believe' is how it stands in the one who carries it, 'Law' how it stands where no one carries it. Because a Given is not content, its law is of the type of the Givens and has no Charter or Bench above it — an Antrarch is not placed at the top of the Oathchain. It is also not a universal anti-Apeiron principle: it finds an Apeiron nature as it finds anything NM instantiated, opposing it only where a Form's concept bears on a feature that nature has.",
+          "not": "What the Three Properties and Unique-Ness turn into at a Fount (that earlier reading was retired), a universal Charter, or a weapon against anything called ultimate.",
+          "source": "OPS, Section XXI (The Properties and Unique-Ness at a Fount), Section LXXIII (Believe-Law; What Believe-Law Is Not)."
         },
         {
           "term": "Provinces",
-          "definition": "The mathematical aspect of an Expanse: four Reaches (Finite, Endless, Numberless, Overflowing, set by the cardinality of a Letter's Corpus) multiplied by eight Schools (Set, Category, Type, Topos, Model, Computation, Geometry, Algebra) = thirty-two Provinces, each holding infinitely many Letters. Every Province has a Clear (classical) section and a Twilight (paraconsistent) section."
+          "definition": "The mathematical aspect of an Expanse: four Reaches (Finite, Endless, Numberless, Overflowing, set by the cardinality of a Letter's Corpus) multiplied by eight Schools (Set, Category, Type, Topos, Model, Computation, Geometry, Algebra) = thirty-two Provinces, each holding infinitely many Letters. Every Province has a Clear (classical) section and a Twilight (paraconsistent) section.",
+          "philosophy": "Provinces are the mathematical aspect of an Expanse: Reaches (measured by the cardinality of a Letter's Corpus) crossed with Schools (the foundational language a structure is written in). Each Province holds infinitely many Letters, and every Province has both a Clear classical section and a Twilight paraconsistent section — contradiction is not banished to a separate second grid, but presented within the same Provinces under a weaker logic.",
+          "not": "Countries or places to walk in, a hierarchy of worlds, or thirty-two separate Expanses. They are an atlas of coordinates.",
+          "source": "OPS, Section VII (The Clear Ground and the Twilight Ground), Section VIII (The Provinces)."
         },
         {
           "term": "Tribunal",
-          "definition": "The meta-mathematical aspect of an Expanse, holding Testimony — proofs, models, workings, truths sworn to, claims of soundness — rather than structures. Organized as four Benches (Plain, Counted, Gathered, Overflowing, set by Charter strength) multiplied by eight Voices = thirty-two Chambers, with no final Bench in the Oathchain."
+          "definition": "The meta-mathematical aspect of an Expanse, holding Testimony — proofs, models, workings, truths sworn to, claims of soundness — rather than structures. Organized as four Benches (Plain, Counted, Gathered, Overflowing, set by Charter strength) multiplied by eight Voices = thirty-two Chambers, with no final Bench in the Oathchain.",
+          "philosophy": "The Tribunal is the meta-mathematical aspect of the same Expanse: it holds Testimony — proofs, models, workings, sworn truths — rather than structures. A Chamber's Bench is set by the strength of its Charter, and no Bench swears itself true: each Charter is sound because a higher Bench swore to it, in an Oathchain with no final top inside the OPS. The Tribunal is the Provinces seen from outside the Provinces, which is why a structure cannot hold what looks at it from outside.",
+          "not": "A court of persons, a second Expanse, a final authority at the top of the Oathchain, or a place where structures stand instead of being heard.",
+          "source": "OPS, Section IX (The Tribunal; The Oathchain), Section XI (Two Aspects, One Expanse), Section X (Keystones)."
         },
         {
           "term": "Chambers",
-          "definition": "The seats of the Tribunal, each a Bench multiplied by a Voice, from which a structure's Testimony is heard, weighed, and judged. A Chamber is not a territory: the Tribunal is the Provinces seen from outside the Provinces. A Keystone is a Province-thing and a Tribunal-fact at once."
+          "definition": "The seats of the Tribunal, each a Bench multiplied by a Voice, from which a structure's Testimony is heard, weighed, and judged. A Chamber is not a territory: the Tribunal is the Provinces seen from outside the Provinces. A Keystone is a Province-thing and a Tribunal-fact at once.",
+          "philosophy": "Each Chamber is one Bench multiplied by one Voice: the Charter-strength under which a Testimony is sworn, and the mode in which it is heard. A Chamber is a seat of hearing, weighing and judging, not a territory — the Province is where the structure stands, the Chamber is where its Testimony is attested. A Keystone is the rare point where the two aspects are one thing: a Province-thing and a Tribunal-fact at once.",
+          "not": "A Province, a physical room, or a rank of beings. There are thirty-two Chambers, no final Bench, and later layers add no seat.",
+          "source": "OPS, Section IX and Section X (The Six Workings of the Tribunal)."
         },
         {
           "term": "Bands (nine)",
-          "definition": "NM-instantiated features of the Expanse, each with a physicality (what inhabitants meet) and an actuality (the fact that gives and rests under it), sorted by four measures: Ground, Property-density, Structure, and Strain. The nine are Material, Primal, Specular, Informational, Notional, Empyrean, Malefic, Twisted, and Abyssal; density and strain move independently, so 'the nine are a field, not a ladder'. Derived layers add no band."
+          "definition": "NM-instantiated features of the Expanse, each with a physicality (what inhabitants meet) and an actuality (the fact that gives and rests under it), sorted by four measures: Ground, Property-density, Structure, and Strain. The nine are Material, Primal, Specular, Informational, Notional, Empyrean, Malefic, Twisted, and Abyssal; density and strain move independently, so 'the nine are a field, not a ladder'. Derived layers add no band.",
+          "philosophy": "The bands answer a question the grid cannot: which coordinates are actually lived in, and how? Each band is NM-instantiated rather than an observer's classification, and has two sides — physicality (what inhabitants meet) and actuality (the fact that gives and underlies it). Four measurable properties sort a tract into a band: Ground (classical or paraconsistent), Property-density (how much of a thing consists of the properties it carries), Structure (dominant Reaches and Schools), and Strain (how near its content brings the Ground to its Brim). Because density and strain move independently, the nine are a field, not a ladder; their actuality sides have no extent, sequence or self-recognition, so entering one is to act as a feature of it, not to visit a place.",
+          "not": "Nine tiers, nine levels of power, nine separate Expanses, or a tenth band of Cradles. Derived bands add no new band.",
+          "source": "OPS, Sections XXII-XXIII (The Frame the Bands Fill; The Criterion), XXIX-XXXV (The Atlas), Part Eight (The Nine Bands)."
         },
         {
           "term": "Atlas",
-          "definition": "The grid of the Provinces and Tribunal together with the shape the inhabited tracts actually make across it. A band's atlas entry gives its Structure (Reaches and Schools), Ground, Property-density, Strain, Tribunal affinity, and Communion; it is not a flat catalogue of cells."
+          "definition": "The grid of the Provinces and Tribunal together with the shape the inhabited tracts actually make across it. A band's atlas entry gives its Structure (Reaches and Schools), Ground, Property-density, Strain, Tribunal affinity, and Communion; it is not a flat catalogue of cells.",
+          "philosophy": "The atlas is not a flat catalogue: the Provinces and Tribunal supply the grid, while the bands show the shape the inhabited country actually makes across it. A tract is located by Ground, Property-density, Structure and Strain together with its Tribunal affinity and Communion; density and strain are independent, so position in the atlas is not a rank along one axis.",
+          "not": "A ladder, a map of physical places, or a complete inventory of every cell. A later layer of holding adds no cell to it.",
+          "source": "OPS, Atlas principle, Section XXII and Part Seven (XXXIII-XXXV)."
         },
         {
           "term": "Cradles",
-          "definition": "The expression of the Unvoided Realm when viewed from inside a particular Letter or Testimony; a Letter's Cradle is not a part of the Letter. Cradles stand above the nine bands and are not a tenth band, because they are not Provinces. From a Cradle, a 9th Weave being can reach the Three Properties of what its Cradle reaches, up to one Expanse."
+          "definition": "The expression of the Unvoided Realm when viewed from inside a particular Letter or Testimony; a Letter's Cradle is not a part of the Letter. Cradles stand above the nine bands and are not a tenth band, because they are not Provinces. From a Cradle, a 9th Weave being can reach the Three Properties of what its Cradle reaches, up to one Expanse.",
+          "philosophy": "A Cradle is the Center as felt from inside one address: the expression of the Unvoided Realm viewed from within a Letter or Testimony, and what makes a Letter's parts belong to one whole. It stands above the nine bands without being a tenth, because it is not a Province. From a Cradle a 9th Weave being can reach the properties of what its Cradle reaches up to one Expanse — widely, but still short of the convergence at the Antrum.",
+          "not": "A tenth band, a region of the Expanse anything is native to, or the Center itself as seen from outside.",
+          "source": "OPS, Section XIX (The Cradles), Section VI (Letter definition), Part Eleven (above the bands)."
         },
         {
           "term": "Unvoided Realm (OPS Center)",
-          "definition": "The one structural Center of the Expanse, where every mathematical structure, every Testimony, all Letters, and the Three Properties converge and are fixed. Not a Letter among the Provinces: the most content-full region of the Expanse, dimensionless, from which the Expanse is organized, fixed, and governed. Though there are infinon-many Expanses, there is one Center — the same in every Instantiation."
+          "definition": "The one structural Center of the Expanse, where every mathematical structure, every Testimony, all Letters, and the Three Properties converge and are fixed. Not a Letter among the Provinces: the most content-full region of the Expanse, dimensionless, from which the Expanse is organized, fixed, and governed. Though there are infinon-many Expanses, there is one Center — the same in every Instantiation.",
+          "philosophy": "The name is precise: where 'void' suggests absence, this is the most content-full region of the Expanse, where every structure, Testimony, Letter and the Three Properties are present together as a convergence, not a collection. It fixes what each thing already is — it does not create or determine structures. Because instantiation-identity makes no difference at the point of convergence, infinon-many Expanses have one Center between them, and whatever is fixed there is fixed for every Instantiation at once. It is the first layer's one Center and its mode, not a summit over the layers founded above it.",
+          "not": "A Letter in the Provinces, a spatial center, a creator of mathematical structures, or the Ideation Realm's organizing Center.",
+          "source": "OPS, Sections XIV-XVII; Ideation Realm codex ('in the OPS and it is the OPS's mode'; 'does not inherit the OPS's Center')."
         },
         {
           "term": "Morphs (Deixis, Genus, Proper, Singular)",
-          "definition": "The four faces under which the structural layer holds any content: Symbolism (meaning), Abstract-Ness (kind), Individuality (address), and Unique-Ness (difference), computed as Deixis, Genus, Proper and Singular. They are not four parts of a content and not four times; the Singular face collapses kind and instance, so each content is its own kind."
+          "definition": "The four faces under which the structural layer holds any content: Symbolism (meaning), Abstract-Ness (kind), Individuality (address), and Unique-Ness (difference), computed as Deixis, Genus, Proper and Singular. They are not four parts of a content and not four times; the Singular face collapses kind and instance, so each content is its own kind.",
+          "philosophy": "The four faces are not four parts of a content or four times: they are the registers under which the structural layer holds any content as a whole (meaning, kind, address, difference). The singular face is the crucial one — it collapses kind and instance, so each content is its own kind — which is why a grammar of four faces is not a hierarchy of genera.",
+          "not": "Four components of a thing, four sequential moments, or four ranks of being.",
+          "source": "FoF, Sections VI-IX; The_Ideation_Realm_First_Edition.md, layer table and ordering notes."
         },
         {
           "term": "Closure",
-          "definition": "The structural layer's completion of a parse: a content has a total parse with one face, while the conditions under which it is held can be Free, Bound, True One, Null or Elided, with gaps where the grammar has no parse."
+          "definition": "The structural layer's completion of a parse: a content has a total parse with one face, while the conditions under which it is held can be Free, Bound, True One, Null or Elided, with gaps where the grammar has no parse.",
+          "philosophy": "Closure is the grammar's completion of a parse: a content is held under one face with a total parse, while the conditions of holding can be Free, Bound, True One, Null or Elided. Where the grammar has no parse, a gap is carried rather than filled — a structural fact, not a defect or a hidden entity.",
+          "not": "A physical boundary, an ending in time, or the absence of content.",
+          "source": "FoF, Sections I and XIV; ordering notes in research/ideation-realm/10-ordering.md."
         },
         {
           "term": "Occurrence, weight, territory",
-          "definition": "The occurrence layer's mode: an event carried as conceptual substance with weight (how much it carries) and territory (the topology of causal entanglement). Occurrence is not in time; there is no global now."
+          "definition": "The occurrence layer's mode: an event carried as conceptual substance with weight (how much it carries) and territory (the topology of causal entanglement). Occurrence is not in time; there is no global now.",
+          "philosophy": "The occurrence layer carries the event as conceptual substance rather than as a dated point. Weight is how much the event carries; territory is the topology of causal entanglement it holds. Since this layer has no time of its own, 'what happened' is structured by weight and territory, not by a global now.",
+          "not": "Chronology, memory, or a location in one universal timeline.",
+          "source": "All of History (Wake), Sections III-V; The_Ideation_Realm_First_Edition.md, layer table."
         },
         {
           "term": "Fore Spirit",
-          "definition": "The NM-prior aspect of causal existence, connected to the occurrence layer and carrying causal weight. At death it is what goes to that layer."
+          "definition": "The NM-prior aspect of causal existence, connected to the occurrence layer and carrying causal weight. At death it is what goes to that layer.",
+          "philosophy": "The Fore Spirit is the NM-prior aspect of causal existence connected to the occurrence layer, carrying causal weight. Its placement explains the death-relations in the four-layer reading: the Fore Spirit goes to the Wake, while the Fore Soul goes to the SCS and the Fore Mind's place remains Open.",
+          "not": "A soul in the belief layer, a ghost, or a created entity.",
+          "source": "All of History and The Workings, cited in research/ideation-realm/06-four-layers-reading.md."
         },
         {
           "term": "Erasure, Residual, Court, Bleeds, Calcification",
-          "definition": "Occurrence-layer structures: Erasure takes a being out of that layer while leaving its complete holding intact; Residual is what persists of a dead occurrence; Court is the standing in which it is held; Bleeds are cross-layer category failures; Calcification is the layer's fixing of what occurred."
+          "definition": "Occurrence-layer structures: Erasure takes a being out of that layer while leaving its complete holding intact; Residual is what persists of a dead occurrence; Court is the standing in which it is held; Bleeds are cross-layer category failures; Calcification is the layer's fixing of what occurred.",
+          "philosophy": "These are the occurrence layer's own structures, distinct from the complete holding of a thing: Erasure removes a being from occurrence while leaving its finished holding intact; Residual is what persists of a dead occurrence; Court is the standing in which it is held; Bleeds are cross-layer category failures (a rare, devastating Bleed from the completion layer into the Wake is a failure of category, not a blueprint prescribing events); Calcification fixes what occurred.",
+          "not": "Ordinary destruction, a category of the belief layer, or a violation of the one-way blueprint relation.",
+          "source": "All of History, Section XV (Bleeds) and the Wake inventory in research/ideation-realm/06-four-layers-reading.md."
         },
         {
           "term": "Belief, Lingering, Formed, Hollow",
-          "definition": "Belief-layer structures: collective belief is weighed and not counted; Lingering is what persists of a dead identity-substance; a Formed being is inner life built from belief about a concept; Hollow is the state of a Formed being whose belief has thinned without restoring it."
+          "definition": "Belief-layer structures: collective belief is weighed and not counted; Lingering is what persists of a dead identity-substance; a Formed being is inner life built from belief about a concept; Hollow is the state of a Formed being whose belief has thinned without restoring it.",
+          "philosophy": "In the belief layer, collective belief is weighed rather than counted — quantification does not apply to it, and ideas are entities while consciousness is substance. Lingering is what persists of a dead identity-substance; a Formed being is inner life built from belief about a concept; Hollow is the thinning of that belief without restoring the being.",
+          "not": "A count of believers, a physical body, or a layer of occurrence.",
+          "source": "SCS, Sections III-VI; The_Ideation_Realm_First_Edition.md, layer table."
         },
         {
           "term": "Moral stratum",
-          "definition": "The level of moral ordering in which a Formed being stands; the belief layer leaves its full account Open."
+          "definition": "The level of moral ordering in which a Formed being stands; the belief layer leaves its full account Open.",
+          "philosophy": "The moral stratum is the level of moral ordering in which a Formed being stands. The belief layer names it while leaving its full account Open, so no ranking of strata or moral hierarchy is asserted here.",
+          "not": "A tier of power or a completed moral cosmology.",
+          "source": "SCS, cited in research/ideation-realm/06-four-layers-reading.md."
         }
-      ]
+      ],
+      "intro": "The first-layer inventory of the Roomless Door Cosmology (Olyvium), read from The_Official_OPS_Codex.docx, with its philosophical grounding. The spine is four theses: (1) NM is categorially prior to mathematics, so it instantiates both mathematical and meta-mathematical actualities without being one of them; (2) an actuality is not its account, so what is beyond ordinary predication is not thereby outside actuality; (3) the many Letters and Expanses are held as one by one Center and five Founts, not by a single supreme monolith; (4) 'above' is founding or origin, never rank or force. These are structure roles of one Setting and its modes of holding — not Ladder tiers, grades, or profile standings."
     }
   ]
 }
