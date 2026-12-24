@@ -236,6 +236,26 @@ arithmetic of power: a higher tier is not "more" of a lower one, it is another
 framework reached. So Low / High / + can be defined inside a tier, and no `+`
 reaches the next tier by accumulation.
 
+**Confirmed approximate reading against the VS Battles Wiki tiers** (published on
+the site as a comparison, not a translation):
+
+| The Ladder | VSBW range | What lines up |
+|---|---|---|
+| Tier 1 - Local | 11-C to 3-C | Parts of one setting |
+| Tier 2 - Setting | Low 2-C to High 3-A | One complete world with its own laws and aspects |
+| Tier 3 - Collection | 2-A to Low 1-C | Many settings under one foundation |
+| Tier 4 - Frame | Low 1-C to 1-A | Many settings plus a judging aspect and a center |
+| Tier 5 - Totality | 1-A to High 1-A | Every Frame taken as one |
+| Tier 6 - Modes | 1-A range | Modes of holding founded on the totality; founding order, not rank |
+| Tier 7 - Upper Orders | High 1-A+ | Founded above the totality's definition or depth |
+| Tier 8 - Limit | Tier 0 | 8-A relative; 8-B absolute only under the strict caveat |
+
+The strict 8-B caveat: the wiki's Tier 0 is read against 8-B only when the thing
+is the one that has no framework over it, "one and unrelated". An immanent named
+ultimate inside one Setting is 8-A, not 8-B, and 8-B has no grades. The Ladder's
+founding order is not the wiki's enlargement order, so these are adjacent ranges,
+not exact translations.
+
 ## 9. Source-cosmology structure inventory (OPS)
 
 The source cosmology's first layer of holding (its OPS) has a structure inventory that the general Ladder must not silently inherit. It is recorded here in general philosophical terms; the full definitions are on the site's Terms page and the structure profile is in `site/data/entities.json`.

@@ -12,6 +12,8 @@
   let HAX = [];
   let PSW = [];
   let VSBW = [];
+  let VSBW_COMPARISON = [];
+  let VSBW_COMPARISON_NOTE = "";
   let TYPES = {};
   let TERMS = [];
   let ENTITIES = [];
@@ -44,6 +46,8 @@
       HAX = hax.groups;
       PSW = psw.tiers;
       VSBW = vsbw.groups;
+      VSBW_COMPARISON = vsbw.comparison || [];
+      VSBW_COMPARISON_NOTE = vsbw.comparison_note || "";
       TYPES = types.types || {};
       TERMS = terms.groups || [];
       ENTITIES = (entities.groups || []).flatMap((g) => g.items);
@@ -111,6 +115,16 @@
         <tbody>
           ${VSBW.map(
             (t) => `<tr><td>${esc(t.tier)}</td><td>${t.labels.map((l) => `<span class="chip">${esc(l)}</span>`).join(" ")}</td></tr>`
+          ).join("")}
+        </tbody>
+      </table>
+      <h3>Approximate reading against the VS Battles Wiki tiers</h3>
+      <p class="muted">${esc(VSBW_COMPARISON_NOTE)}</p>
+      <table>
+        <thead><tr><th>The Ladder</th><th>VSBW range</th><th>What lines up</th></tr></thead>
+        <tbody>
+          ${VSBW_COMPARISON.map(
+            (r) => `<tr><td>${esc(r.ladder)}</td><td>${esc(r.vsbw)}</td><td>${esc(r.note)}</td></tr>`
           ).join("")}
         </tbody>
       </table>`;
